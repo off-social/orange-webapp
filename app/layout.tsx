@@ -1,4 +1,5 @@
 import ConsultationModal from "@/components/ConsultationModal";
+import JsonLd from "@/components/JsonLd";
 import Footer from "@/components/layout/Footer";
 import Navbar from "@/components/layout/Navbar";
 import SmoothScroll from "@/components/layout/SmoothScroll";
@@ -7,6 +8,7 @@ import { allProductLinks } from "@/data/products";
 import { staticPageSeo } from "@/data/seo/pages";
 import { buildPageMetadata } from "@/lib/seo";
 import { getSiteUrl } from "@/lib/seo/site";
+import { organizationSchema } from "@/lib/seo/structured-data";
 import { AppRouterCacheProvider } from "@mui/material-nextjs/v16-appRouter";
 import type { Metadata } from "next";
 import { Architects_Daughter, Stack_Sans_Headline } from "next/font/google";
@@ -46,6 +48,7 @@ export default function RootLayout({
       className={`${stackSansHeadline.variable} ${architectsDaughter.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+        <JsonLd data={organizationSchema()} />
         <AppRouterCacheProvider options={{ enableCssLayer: true }}>
           <SmoothScroll>
             <ConsultationProvider>

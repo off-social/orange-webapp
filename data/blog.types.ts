@@ -23,6 +23,8 @@ export type BlogPostListItem = {
   slug: string;
   excerpt?: string;
   publishedAt: string;
+  /** Sanity _updatedAt. */
+  updatedAt?: string;
   section: PostSection;
   category?: BlogCategory;
   featured: boolean;

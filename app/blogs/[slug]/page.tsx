@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { POST_SECTION_LABELS, type PostSection } from "@/data/blog.types";
 import { buildBlogPostMetadata } from "@/lib/sanity/metadata";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
+import JsonLd from "@/components/JsonLd";
+import { articleSchema } from "@/lib/seo/structured-data";
 import RelatedLinks from "@/components/RelatedLinks";
 import { getCoverImageAlt, getCoverImageUrl } from "@/lib/sanity/image";
 import {
@@ -115,6 +117,17 @@ export default async function BlogPostPage({
           { name: "Blogs", path: "/blogs/" },
           { name: post.title, path: `/blogs/${post.slug}/` },
         ]}
+      />
+      <JsonLd
+        data={articleSchema({
+          headline: post.title,
+          description: post.metaDescription?.trim() || post.excerpt?.trim(),
+          path: `/blogs/${post.slug}/`,
+          image: getCoverImageUrl(post.coverImage, 1200),
+          datePublished: post.publishedAt,
+          dateModified: post.updatedAt,
+          authorName: post.author?.name,
+        })}
       />
       <BlogArticle post={post} categoryLabel={categoryLabel} />
       <RelatedLinks

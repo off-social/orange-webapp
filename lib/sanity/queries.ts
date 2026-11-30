@@ -12,6 +12,7 @@ const postListFields = `
   "slug": slug.current,
   excerpt,
   publishedAt,
+  "updatedAt": _updatedAt,
   "section": coalesce(section, "insights"),
   category,
   featured,

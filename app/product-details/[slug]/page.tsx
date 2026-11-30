@@ -4,6 +4,8 @@ import { buildPageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
+import JsonLd from "@/components/JsonLd";
+import { productSchema } from "@/lib/seo/structured-data";
 import RelatedLinks from "@/components/RelatedLinks";
 import { getRelatedProducts } from "@/data/products/related";
 import ProductDetails from "./ProductDetails";
@@ -50,6 +52,7 @@ export default async function ProductDetailsPage({
   }
 
   const related = getRelatedProducts(slug);
+  const seo = productSeo[slug as keyof typeof productSeo];
 
   return (
     <>
@@ -59,6 +62,14 @@ export default async function ProductDetailsPage({
           { name: "Products", path: "/products/" },
           { name: product.name, path: `/product-details/${slug}/` },
         ]}
+      />
+      <JsonLd
+        data={productSchema({
+          name: product.name,
+          description: seo?.description ?? `${product.name} by Orange O Tec: ${product.tagline}.`,
+          path: `/product-details/${slug}/`,
+          images: [product.heroImage.desktop, product.heroImage.mobile],
+        })}
       />
       <ProductDetails product={product} />
       <RelatedLinks

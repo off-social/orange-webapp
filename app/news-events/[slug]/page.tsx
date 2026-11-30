@@ -1,8 +1,11 @@
 import { notFound } from "next/navigation";
 
 import BlogArticle from "@/app/blogs/BlogArticle";
+import JsonLd from "@/components/JsonLd";
 import { POST_SECTION_LABELS } from "@/data/blog.types";
+import { getCoverImageUrl } from "@/lib/sanity/image";
 import { buildBlogPostMetadata } from "@/lib/sanity/metadata";
+import { articleSchema } from "@/lib/seo/structured-data";
 import { getPostBySlug, getPostSlugsBySection } from "@/lib/sanity/queries";
 
 const BUILD_PLACEHOLDER_SLUG = "__build_placeholder__";
@@ -60,11 +63,25 @@ export default async function NewsArticlePage({
   }
 
   return (
-    <BlogArticle
-      post={post}
-      backHref="/news-events/"
-      backLabel="Back to News & Events"
-      categoryLabel={POST_SECTION_LABELS.news}
-    />
+    <>
+      <JsonLd
+        data={articleSchema({
+          type: "NewsArticle",
+          headline: post.title,
+          description: post.metaDescription?.trim() || post.excerpt?.trim(),
+          path: `/news-events/${post.slug}/`,
+          image: getCoverImageUrl(post.coverImage, 1200),
+          datePublished: post.publishedAt,
+          dateModified: post.updatedAt,
+          authorName: post.author?.name,
+        })}
+      />
+      <BlogArticle
+        post={post}
+        backHref="/news-events/"
+        backLabel="Back to News & Events"
+        categoryLabel={POST_SECTION_LABELS.news}
+      />
+    </>
   );
 }

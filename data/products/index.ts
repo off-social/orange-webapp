@@ -65,7 +65,7 @@ export const productSlugs = Object.keys(products);
 const SLUG_OVERRIDES: Record<string, string> = {
   "position-pro": "position-printing-machine",
   "mas-vertical": "mas-vertical-double-sided-digital-textile-printer",
-  "jetixlab": "jetixlab-hybrid-digital-label-printer",
+  jetixlab: "jetixlab-hybrid-digital-label-printer",
   k24: "k24-head-digital-textile-printer",
   k32: "k32-head-digital-textile-printer",
   k64: "64-head-digital-textile-printer",
@@ -121,12 +121,14 @@ export function productSlug(name: string): string {
  * shared `Product` template. Keyed by the exact catalog name used in the
  * section components, mapped to the route that page lives at.
  *
- * FOUND is processing machinery (pretreatment, washing, finishing), so it has
+ * FOUND and BEIFA are processing machinery (washing, steaming), so they have
  * none of the printer-shaped data the template needs — ink compatibility,
- * printheads, LM/day speed tables — and gets its own page.
+ * printheads, LM/day speed tables — and get their own pages.
  */
 const CUSTOM_PRODUCT_PAGES: Record<string, string> = {
   "FOUND Textile Processing Range": "/product-details/found/",
+  "BEIFA BF1778 Digital Steamer":
+    "/product-details/beifa-bf1778-digital-steamer/",
 };
 
 /** Registry slug for a catalog name, or undefined if it has no template page. */
@@ -181,5 +183,9 @@ export function allProductLinks(): { name: string; href: string }[] {
       href: `/product-details/${slug}/`,
     })),
     { name: "FOUND Textile Processing", href: "/product-details/found/" },
+    {
+      name: "BEIFA BF1778 Digital Steamer",
+      href: "/product-details/beifa-bf1778-digital-steamer/",
+    },
   ];
 }

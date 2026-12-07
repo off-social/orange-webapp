@@ -199,6 +199,19 @@ export const productSeo = {
     keywords: "textile washing machine",
     path: "/product-details/found/",
   },
+  beifa: {
+    title: "Beifa BF1778 Digital Steamer | Anti-Staining Textile Steamer",
+    description:
+      "Beifa BF1778 intelligent all-in-one digital loop steamer for anti-staining steaming of reactive, disperse and acid prints. Up to 450 m capacity. Book a demo.",
+    keywords: [
+      "digital textile steamer",
+      "loop steamer for digital printing",
+      "anti-staining steamer",
+      "fabric steamer machine for reactive printing",
+      "Beifa steamer India",
+    ],
+    path: "/product-details/beifa-bf1778-digital-steamer/",
+  },
   "foiljet-16": {
     title: "Foil Printing Machine for Textile Production",
     description:

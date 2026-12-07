@@ -6,9 +6,13 @@ import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import { Box, Button, Typography } from "@mui/material";
 import Image from "next/image";
 import Link from "next/link";
+import { useState } from "react";
 
-type Product = { src: string; name: string; desc: string };
-type Brand = { name: string; logo: string; products: Product[] };
+/** `thumb` is the brand-card image; give one when `src` is cropped tighter
+ *  than the other brands' so the cards look the same size. */
+type Product = { src: string; thumb?: string; name: string; desc: string };
+/** `logo` is optional: without artwork the brand name is shown as text. */
+type Brand = { name: string; logo?: string; products: Product[] };
 
 const BRANDS: Brand[] = [
   {
@@ -22,13 +26,25 @@ const BRANDS: Brand[] = [
       },
     ],
   },
+  {
+    name: "BEIFA",
+    logo: "/BeifaLogo.webp",
+    products: [
+      {
+        src: "/BeifaBF1778.webp",
+        thumb: "/BeifaBF1778-thumb.webp",
+        name: "BEIFA BF1778 Digital Steamer",
+        desc: "Anti-Staining Digital Textile Steamer for Reactive, Disperse and Acid Printing.",
+      },
+    ],
+  },
 ];
 
 const FADE_ANIM = "fadeSlideUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards";
 
 const TextileProcessing = () => {
   const { openModal } = useConsultation();
-  const selectedBrand = 0;
+  const [selectedBrand, setSelectedBrand] = useState(0);
   const activeImg = 0;
 
   const currentProducts = BRANDS[selectedBrand].products;
@@ -64,7 +80,13 @@ const TextileProcessing = () => {
         {BRANDS.map((brand, index) => (
           <Box
             key={brand.name}
+            component="button"
+            type="button"
+            aria-pressed={selectedBrand === index}
+            onClick={() => setSelectedBrand(index)}
             sx={{
+              cursor: "pointer",
+              font: "inherit",
               flex: { xs: "0 0 auto", md: "0 1 200px" },
               minWidth: { xs: "160px", md: 0 },
               display: "flex",
@@ -89,7 +111,7 @@ const TextileProcessing = () => {
               }}
             >
               <Image
-                src={brand.products[0].src}
+                src={brand.products[0].thumb ?? brand.products[0].src}
                 alt={brand.products[0].name}
                 fill
                 style={{ objectFit: "contain" }}
@@ -103,12 +125,33 @@ const TextileProcessing = () => {
                 position: "relative",
               }}
             >
-              <Image
-                src={brand.logo}
-                alt={brand.name}
-                fill
-                style={{ objectFit: "contain" }}
-              />
+              {brand.logo ? (
+                <Image
+                  src={brand.logo}
+                  alt={brand.name}
+                  fill
+                  style={{ objectFit: "contain" }}
+                />
+              ) : (
+                // No logo artwork yet: show the brand name as a wordmark.
+                <Typography
+                  component="span"
+                  sx={{
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    height: "100%",
+                    color: "#111",
+                    fontFamily: "Inter, sans-serif",
+                    fontSize: { xs: "14px", md: "15px" },
+                    fontWeight: 700,
+                    letterSpacing: "1px",
+                    lineHeight: 1,
+                  }}
+                >
+                  {brand.name}
+                </Typography>
+              )}
             </Box>
           </Box>
         ))}
@@ -229,7 +272,9 @@ const TextileProcessing = () => {
           variant="contained"
           endIcon={
             <ArrowForwardIcon
-              sx={{ fontSize: { xs: "14px !important", md: "16px !important" } }}
+              sx={{
+                fontSize: { xs: "14px !important", md: "16px !important" },
+              }}
             />
           }
           sx={{

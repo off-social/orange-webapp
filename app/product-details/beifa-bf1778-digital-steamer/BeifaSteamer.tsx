@@ -13,7 +13,7 @@ import { Box, Typography } from "@mui/material";
 
 /** Catalog name — the key in CUSTOM_PRODUCT_PAGES and the ConsultationModal
  *  dropdown, so enquiries from this page land on the right machine. */
-const BEIFA_PRODUCT_NAME = "BEIFA BF1778 Digital Steamer";
+const BEIFA_PRODUCT_NAME = "BEIFA Digital Textile Steamer";
 
 const KEY_SPECIFICATION: Product["keySpecification"] = {
   description:
@@ -308,10 +308,10 @@ export default function BeifaSteamer() {
   return (
     <TextileMachinePage
       machineName="BEIFA Intelligent All-in-One Steamer"
-      machineModel="(BF1778)"
       tagline="Anti-Staining Digital Textile Steamer for Reactive, Disperse and Acid Printing"
       supportingLine="Engineered for cleaner steaming. Built for better production. Brought to India by Orange O Tec in partnership with Beifa."
       productName={BEIFA_PRODUCT_NAME}
+      brochure={{ url: "/brochures/BEIFA.pdf", fileName: "BEIFA-Brochure.pdf" }}
       image={{
         src: "/BeifaBF1778.webp",
         alt: "BEIFA BF1778 intelligent all-in-one digital loop steamer",

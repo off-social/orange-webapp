@@ -127,7 +127,7 @@ export function productSlug(name: string): string {
  */
 const CUSTOM_PRODUCT_PAGES: Record<string, string> = {
   "FOUND Textile Processing Range": "/product-details/found/",
-  "BEIFA BF1778 Digital Steamer":
+  "BEIFA Digital Textile Steamer":
     "/product-details/beifa-bf1778-digital-steamer/",
 };
 
@@ -184,7 +184,7 @@ export function allProductLinks(): { name: string; href: string }[] {
     })),
     { name: "FOUND Textile Processing", href: "/product-details/found/" },
     {
-      name: "BEIFA BF1778 Digital Steamer",
+      name: "BEIFA Digital Textile Steamer",
       href: "/product-details/beifa-bf1778-digital-steamer/",
     },
   ];

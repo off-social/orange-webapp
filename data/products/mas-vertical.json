@@ -188,7 +188,9 @@
     "description": "Access product videos, brochures, and technical information to explore the full capabilities of printers",
     "brochure": {
       "title": "Product Brochure",
-      "desc": "Full technical specifications, synchronized double-sided printing details, yarn-dye replication overview, ink system description, and installation requirements for the MAS Vertical."
+      "desc": "Full technical specifications, synchronized double-sided printing details, yarn-dye replication overview, ink system description, and installation requirements for the MAS Vertical.",
+      "coverImage": "/ProductBrochure.webp",
+      "brochureUrl": "/brochures/MAS-Vertical.pdf"
     }
   },
   "showcase": {

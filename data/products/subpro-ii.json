@@ -208,7 +208,8 @@
     "brochure": {
       "title": "Product Brochure",
       "desc": "Full technical specifications, head configuration details, drying system overview, media handling description, and installation requirements for the SubPro II.",
-      "coverImage": "/ProductBrochure.webp"
+      "coverImage": "/ProductBrochure.webp",
+      "brochureUrl": "/brochures/SubPro-II.pdf"
     }
   },
   "showcase": {

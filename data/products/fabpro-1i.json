@@ -266,8 +266,8 @@
     "brochure": {
       "title": "Product Brochure",
       "desc": "Complete technical specifications, engineering details, installation requirements, and component overview for the FabPro 1i.",
-      "coverImage": "/ProductBrochure.webp",
-      "brochureUrl": "/brochures/FabPro-1i.pdf"
+      "coverImage": "/brochures/FabPro-Series-cover.webp",
+      "brochureUrl": "/brochures/FabPro-Series.pdf"
     }
   },
   "seoContent": {

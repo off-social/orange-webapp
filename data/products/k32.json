@@ -205,7 +205,8 @@
     "brochure": {
       "title": "Product Brochure",
       "desc": "Full technical specifications, engineering details, pass mode configurations, and installation requirements for the K32.",
-      "coverImage": "/ProductBrochure.webp"
+      "coverImage": "/ProductBrochure.webp",
+      "brochureUrl": "/brochures/K24-K32.pdf"
     }
   },
   "seoContent": {

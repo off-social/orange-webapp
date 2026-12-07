@@ -45,7 +45,8 @@ const PRINTERS = [
   "MAS Digital Textile Printer",
   "MAS Vertical",
   "MAS Twelve",
-  "FOUND Textile Processing Range"
+  "FOUND Textile Processing Range",
+  "BEIFA BF1778 Digital Steamer"
 ];
 
 /**

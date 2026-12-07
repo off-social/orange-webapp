@@ -6,9 +6,12 @@ import { Box, Typography } from "@mui/material";
 
 export default function KeySpecification({
   data,
+  title = "Key Specification",
 }: {
   /** Overrides ProductContext. Required on pages rendered outside a provider. */
   data?: Product["keySpecification"];
+  /** Section heading. Lets the same label/value layout serve other tables. */
+  title?: string;
 }) {
   const fromContext = useOptionalProduct();
   const keySpecification = data ?? fromContext?.keySpecification;
@@ -61,7 +64,7 @@ export default function KeySpecification({
               letterSpacing: { xs: "0", md: "-1px" },
             }}
           >
-            Key Specification
+            {title}
           </Typography>
           <Typography
             sx={{

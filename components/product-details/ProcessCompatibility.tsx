@@ -9,8 +9,10 @@ export type ProcessStep = {
 
 const DIVIDER = "1px solid #E0E0E0";
 
+type Columns = { xs: number; sm: number; md: number; lg?: number };
+
 /** Cards per row at each breakpoint: 1 on phones, 2 on tablets, 4 on desktop. */
-const COLUMNS = { xs: 1, sm: 2, md: 4 };
+const COLUMNS: Columns = { xs: 1, sm: 2, md: 4 };
 
 /**
  * Numbered process cards laid out in a single row, split by vertical rules.
@@ -21,10 +23,14 @@ const COLUMNS = { xs: 1, sm: 2, md: 4 };
 export default function ProcessCompatibility({
   description,
   steps,
+  columns = COLUMNS,
 }: {
   description: string;
   steps: ProcessStep[];
+  /** Cards per row per breakpoint, e.g. 5 on wide screens for five steps. */
+  columns?: Columns;
 }) {
+  const lg = columns.lg ?? columns.md;
   return (
     <Box
       sx={{
@@ -99,9 +105,10 @@ export default function ProcessCompatibility({
           sx={{
             display: "grid",
             gridTemplateColumns: {
-              xs: "1fr",
-              sm: "repeat(2, minmax(0, 1fr))",
-              md: `repeat(${COLUMNS.md}, minmax(0, 1fr))`,
+              xs: `repeat(${columns.xs}, minmax(0, 1fr))`,
+              sm: `repeat(${columns.sm}, minmax(0, 1fr))`,
+              md: `repeat(${columns.md}, minmax(0, 1fr))`,
+              lg: `repeat(${lg}, minmax(0, 1fr))`,
             },
             alignSelf: "stretch",
           }}
@@ -121,14 +128,16 @@ export default function ProcessCompatibility({
                 // the first row. Derived per breakpoint from the column count so
                 // it stays correct for any number of steps.
                 borderLeft: {
-                  xs: "none",
-                  sm: index % COLUMNS.sm !== 0 ? DIVIDER : "none",
-                  md: index % COLUMNS.md !== 0 ? DIVIDER : "none",
+                  xs: index % columns.xs !== 0 ? DIVIDER : "none",
+                  sm: index % columns.sm !== 0 ? DIVIDER : "none",
+                  md: index % columns.md !== 0 ? DIVIDER : "none",
+                  lg: index % lg !== 0 ? DIVIDER : "none",
                 },
                 borderTop: {
-                  xs: index >= COLUMNS.xs ? DIVIDER : "none",
-                  sm: index >= COLUMNS.sm ? DIVIDER : "none",
-                  md: index >= COLUMNS.md ? DIVIDER : "none",
+                  xs: index >= columns.xs ? DIVIDER : "none",
+                  sm: index >= columns.sm ? DIVIDER : "none",
+                  md: index >= columns.md ? DIVIDER : "none",
+                  lg: index >= lg ? DIVIDER : "none",
                 },
               }}
             >

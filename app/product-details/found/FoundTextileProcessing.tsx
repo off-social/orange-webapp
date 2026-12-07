@@ -5,7 +5,8 @@ import SectionTabs from "@/components/product-details/SectionTabs";
 import { useConsultation } from "@/data/ConsultationContext";
 import type { Product } from "@/data/product.types";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
-import { Box, Button, Typography } from "@mui/material";
+import FileDownloadOutlinedIcon from "@mui/icons-material/FileDownloadOutlined";
+import { Box, Button, Link, Typography } from "@mui/material";
 import Image from "next/image";
 import { useState } from "react";
 import EngineeringFeaturesSection from "./sections/EngineeringFeaturesSection";
@@ -32,6 +33,8 @@ const TAGLINE =
 /** Catalog name — must match the key in CUSTOM_PRODUCT_PAGES and the
  *  ConsultationModal dropdown so the enquiry lands on the right machine. */
 const PRODUCT_NAME = "FOUND Textile Processing Range";
+
+const BROCHURE_URL = "/brochures/FOUND.pdf";
 
 /**
  * The shared ContactCTA reads from ProductContext, but FOUND has no entry in
@@ -145,30 +148,71 @@ export default function FoundTextileProcessing() {
             </Typography>
           </Box>
 
-          <Button
-            variant="contained"
-            endIcon={
-              <ArrowForwardIcon sx={{ fontSize: { xs: "15px", sm: "18px" } }} />
-            }
-            onClick={() => openModal(PRODUCT_NAME)}
+          <Box
             sx={{
-              color: "#fff",
-              bgcolor: "#111",
-              borderRadius: "12px",
-              textTransform: "none",
-              fontFamily: "Inter, sans-serif",
-              fontSize: { xs: "12px", sm: "14px" },
-              fontWeight: 500,
-              whiteSpace: "nowrap",
-              px: { xs: "16px", sm: "20px" },
-              py: { xs: "11px", sm: "13px" },
-              boxShadow: "none",
-              width: { xs: "100%", sm: "200px" },
-              "&:hover": { bgcolor: "#333", boxShadow: "none" },
+              display: "flex",
+              flexDirection: { xs: "column", sm: "row" },
+              alignItems: "center",
+              gap: "12px",
+              width: { xs: "100%", sm: "auto" },
             }}
           >
-            Book a Consultation
-          </Button>
+            <Button
+              component={Link}
+              href={BROCHURE_URL}
+              download="FOUND-Brochure.pdf"
+              variant="outlined"
+              endIcon={
+                <FileDownloadOutlinedIcon
+                  sx={{ fontSize: { xs: "15px", sm: "18px" } }}
+                />
+              }
+              sx={{
+                color: "#111",
+                bgcolor: "#FFF",
+                borderColor: "#111",
+                borderRadius: "12px",
+                textTransform: "none",
+                fontFamily: "Inter, sans-serif",
+                fontSize: { xs: "12px", sm: "14px" },
+                fontWeight: 500,
+                whiteSpace: "nowrap",
+                px: { xs: "16px", sm: "20px" },
+                py: { xs: "10px", sm: "12px" },
+                width: { xs: "100%", sm: "200px" },
+                "&:hover": { bgcolor: "#F5F5F5", borderColor: "#111" },
+              }}
+            >
+              Download Brochure
+            </Button>
+
+            <Button
+              variant="contained"
+              endIcon={
+                <ArrowForwardIcon
+                  sx={{ fontSize: { xs: "15px", sm: "18px" } }}
+                />
+              }
+              onClick={() => openModal(PRODUCT_NAME)}
+              sx={{
+                color: "#fff",
+                bgcolor: "#111",
+                borderRadius: "12px",
+                textTransform: "none",
+                fontFamily: "Inter, sans-serif",
+                fontSize: { xs: "12px", sm: "14px" },
+                fontWeight: 500,
+                whiteSpace: "nowrap",
+                px: { xs: "16px", sm: "20px" },
+                py: { xs: "11px", sm: "13px" },
+                boxShadow: "none",
+                width: { xs: "100%", sm: "200px" },
+                "&:hover": { bgcolor: "#333", boxShadow: "none" },
+              }}
+            >
+              Book a Consultation
+            </Button>
+          </Box>
         </Box>
       </Box>
 

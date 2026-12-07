@@ -200,7 +200,8 @@
     "brochure": {
       "title": "Product Brochure",
       "desc": "Full technical specifications, engineering details, configuration options, and installation requirements for the K24.",
-      "coverImage": "/ProductBrochure.webp"
+      "coverImage": "/ProductBrochure.webp",
+      "brochureUrl": "/brochures/K24-K32.pdf"
     }
   },
   "seoContent": {

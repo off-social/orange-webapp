@@ -266,7 +266,8 @@
     "brochure": {
       "title": "Product Brochure",
       "desc": "Full technical specifications, single-pass engineering details, drying system integration, installation requirements, and component overview for the Rocket.",
-      "coverImage": "/ProductBrochure.webp"
+      "coverImage": "/ProductBrochure.webp",
+      "brochureUrl": "/brochures/Rocket.pdf"
     }
   },
   "showcase": {

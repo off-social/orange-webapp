@@ -13,7 +13,7 @@ import { Box, Typography } from "@mui/material";
 
 /** Catalog name — the key in CUSTOM_PRODUCT_PAGES and the ConsultationModal
  *  dropdown, so enquiries from this page land on the right machine. */
-const BEIFA_PRODUCT_NAME = "BEIFA BF1778 Digital Steamer";
+const BEIFA_PRODUCT_NAME = "BEIFA Digital Textile Steamer";
 
 const KEY_SPECIFICATION: Product["keySpecification"] = {
   description:

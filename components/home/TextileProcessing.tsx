@@ -33,7 +33,7 @@ const BRANDS: Brand[] = [
       {
         src: "/BeifaBF1778.webp",
         thumb: "/BeifaBF1778-thumb.webp",
-        name: "BEIFA BF1778 Digital Steamer",
+        name: "BEIFA Digital Textile Steamer",
         desc: "Anti-Staining Digital Textile Steamer for Reactive, Disperse and Acid Printing.",
       },
     ],

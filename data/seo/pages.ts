@@ -200,7 +200,7 @@ export const productSeo = {
     path: "/product-details/found/",
   },
   beifa: {
-    title: "Beifa BF1778 Digital Steamer | Anti-Staining Textile Steamer",
+    title: "BEIFA Digital Textile Steamer | Anti-Staining Loop Steamer",
     description:
       "Beifa BF1778 intelligent all-in-one digital loop steamer for anti-staining steaming of reactive, disperse and acid prints. Up to 450 m capacity. Book a demo.",
     keywords: [

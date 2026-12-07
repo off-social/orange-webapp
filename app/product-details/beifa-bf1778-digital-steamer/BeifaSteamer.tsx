@@ -311,6 +311,7 @@ export default function BeifaSteamer() {
       tagline="Anti-Staining Digital Textile Steamer for Reactive, Disperse and Acid Printing"
       supportingLine="Engineered for cleaner steaming. Built for better production. Brought to India by Orange O Tec in partnership with Beifa."
       productName={BEIFA_PRODUCT_NAME}
+      brochure={{ url: "/brochures/BEIFA.pdf", fileName: "BEIFA-Brochure.pdf" }}
       image={{
         src: "/BeifaBF1778.webp",
         alt: "BEIFA BF1778 intelligent all-in-one digital loop steamer",

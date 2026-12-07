@@ -308,7 +308,6 @@ export default function BeifaSteamer() {
   return (
     <TextileMachinePage
       machineName="BEIFA Intelligent All-in-One Steamer"
-      machineModel="(BF1778)"
       tagline="Anti-Staining Digital Textile Steamer for Reactive, Disperse and Acid Printing"
       supportingLine="Engineered for cleaner steaming. Built for better production. Brought to India by Orange O Tec in partnership with Beifa."
       productName={BEIFA_PRODUCT_NAME}

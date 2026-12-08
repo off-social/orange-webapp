@@ -23,6 +23,11 @@ const BRANDS: Brand[] = [
         desc: "Precision Positioning for High-Speed Fabric Printing.",
       },
       {
+        src: "/hyperjet/HyperJet-angle-home.webp",
+        name: "HYPER JET Carpet Printing Machine",
+        desc: "Industrial Digital Carpet and Thick Fabric Printer.",
+      },
+      {
         src: "/FabPro1i1.webp",
         name: "FabPro 1i Digital Textile Printer (Made in India)",
         desc: "Engineered for Vibrant Prints, Faster Production & Superior Quality",

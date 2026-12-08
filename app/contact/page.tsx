@@ -1,7 +1,7 @@
 "use client";
 
 import { FormError, FormSuccess } from "@/components/forms/FormStatus";
-import { useFormSubmit } from "@/hooks/useFormSubmit";
+import { useFormSubmit, type FieldErrors } from "@/hooks/useFormSubmit";
 import EmailOutlinedIcon from "@mui/icons-material/EmailOutlined";
 import PhoneOutlinedIcon from "@mui/icons-material/PhoneOutlined";
 import SendIcon from "@mui/icons-material/Send";
@@ -33,6 +33,13 @@ const inputSx = {
     "& fieldset": { borderColor: "#E0E0E0" },
     "&:hover fieldset": { borderColor: "#bbb" },
     "&.Mui-focused fieldset": { borderColor: "#F6891F" },
+    "&.Mui-error fieldset": { borderColor: "#C73F2C" },
+  },
+  "& .MuiFormHelperText-root.Mui-error": {
+    color: "#C73F2C",
+    fontFamily: "Inter, sans-serif",
+    marginLeft: 0,
+    marginRight: 0,
   },
   "& .MuiInputBase-input": {
     fontFamily: "Inter, sans-serif",
@@ -49,6 +56,7 @@ const inputSx = {
 
 function FormCard({
   form,
+  fieldErrors,
   submitting,
   submitted,
   error,
@@ -56,6 +64,7 @@ function FormCard({
   onSubmit,
 }: {
   form: { name: string; email: string; subject: string; message: string };
+  fieldErrors: FieldErrors<typeof EMPTY_FORM>;
   submitting: boolean;
   submitted: boolean;
   error: string;
@@ -126,6 +135,8 @@ function FormCard({
             name="name"
             value={form.name}
             onChange={onChange}
+            error={!!fieldErrors.name}
+            helperText={fieldErrors.name}
             required
             fullWidth
             size="small"
@@ -159,6 +170,8 @@ function FormCard({
             type="email"
             value={form.email}
             onChange={onChange}
+            error={!!fieldErrors.email}
+            helperText={fieldErrors.email}
             required
             fullWidth
             size="small"
@@ -253,14 +266,23 @@ function FormCard({
 }
 
 const EMPTY_FORM = { name: "", email: "", subject: "", message: "" };
+const REQUIRED = ["name", "email"] as const;
 
 export default function ContactPage() {
   // The card is rendered twice — in flow on mobile, floating on desktop — and
   // both instances have to share one piece of state.
-  const { form, submitting, submitted, error, handleChange, handleSubmit } =
-    useFormSubmit("contact", EMPTY_FORM);
+  const {
+    form,
+    fieldErrors,
+    submitting,
+    submitted,
+    error,
+    handleChange,
+    handleSubmit,
+  } = useFormSubmit("contact", EMPTY_FORM, REQUIRED);
   const cardProps = {
     form,
+    fieldErrors,
     submitting,
     submitted,
     error,

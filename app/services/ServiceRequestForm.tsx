@@ -22,6 +22,13 @@ const INPUT_SX = {
     "& fieldset": { borderColor: "#E0E0E0" },
     "&:hover fieldset": { borderColor: "#bdbdbd" },
     "&.Mui-focused fieldset": { borderColor: "#F6891F" },
+    "&.Mui-error fieldset": { borderColor: "#C73F2C" },
+  },
+  "& .MuiFormHelperText-root.Mui-error": {
+    color: "#C73F2C",
+    fontFamily: "Inter, sans-serif",
+    marginLeft: 0,
+    marginRight: 0,
   },
   "& .MuiInputLabel-root": {
     fontFamily: "Inter, sans-serif",
@@ -71,10 +78,18 @@ const contactItems = [
 ];
 
 const EMPTY_FORM = { name: "", email: "", message: "" };
+const REQUIRED = ["name", "email"] as const;
 
 export default function ServiceRequestForm() {
-  const { form, submitting, submitted, error, handleChange, handleSubmit } =
-    useFormSubmit("services", EMPTY_FORM);
+  const {
+    form,
+    fieldErrors,
+    submitting,
+    submitted,
+    error,
+    handleChange,
+    handleSubmit,
+  } = useFormSubmit("services", EMPTY_FORM, REQUIRED);
 
   return (
     <Box
@@ -185,6 +200,8 @@ export default function ServiceRequestForm() {
             placeholder="Full Name"
             value={form.name}
             onChange={handleChange}
+            error={!!fieldErrors.name}
+            helperText={fieldErrors.name}
             variant="outlined"
             size="small"
             sx={INPUT_SX}
@@ -203,6 +220,8 @@ export default function ServiceRequestForm() {
             placeholder="Email ID"
             value={form.email}
             onChange={handleChange}
+            error={!!fieldErrors.email}
+            helperText={fieldErrors.email}
             variant="outlined"
             size="small"
             type="email"

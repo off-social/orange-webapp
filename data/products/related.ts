@@ -7,7 +7,7 @@ import { products } from "./index";
  */
 const FAMILIES: string[][] = [
   // Colorix
-  ["position-printing-machine", "fabpro-1i", "fabpro-2i", "subpro-ii"],
+  ["position-printing-machine", "carpet-printing-machine", "fabpro-1i", "fabpro-2i", "subpro-ii"],
   // Homer
   [
     "k24-head-digital-textile-printer",

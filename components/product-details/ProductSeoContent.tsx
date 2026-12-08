@@ -175,12 +175,12 @@ function List({ title, intro, list, ordered, plainItems, footnote }: SeoList) {
           counterReset: "seo-list",
         }}
       >
-        {list.map((item) => {
+        {list.map((item, index) => {
           const split = plainItems ? -1 : item.indexOf(": ");
           return (
             <Box
               component="li"
-              key={item}
+              key={`${index}-${item}`}
               sx={{
                 display: "flex",
                 alignItems: "flex-start",

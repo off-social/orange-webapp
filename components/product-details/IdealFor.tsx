@@ -5,6 +5,19 @@ import { useProduct } from "@/data/ProductContext";
 import { Box, Typography } from "@mui/material";
 import Image from "next/image";
 
+/** Line icon for a card without a photo. Decorative: the title names the card. */
+function FabricIcon({ src }: { src: string }) {
+  return (
+    <Image
+      src={src}
+      alt=""
+      width={48}
+      height={48}
+      style={{ display: "block", flexShrink: 0 }}
+    />
+  );
+}
+
 export default function IdealFor() {
   const { idealFor } = useProduct();
   const FABRICS = idealFor.fabrics;
@@ -108,6 +121,7 @@ export default function IdealFor() {
                   />
                 </Box>
               )}
+              {!fabric.image && fabric.icon && <FabricIcon src={fabric.icon} />}
 
               {/* Text */}
               <Box
@@ -201,6 +215,7 @@ export default function IdealFor() {
                   />
                 </Box>
               )}
+              {!fabric.image && fabric.icon && <FabricIcon src={fabric.icon} />}
 
               <Box
                 sx={{

@@ -89,11 +89,17 @@ export default function InkCompatibility() {
         </Box>
 
         {/* Ink type cards — 2×2 on mobile, single row on desktop */}
+        {/* Grid with subgrid rows: every card shares one name row and one
+            fabrics row, so a name that wraps to two lines (e.g. "High-
+            temperature disperse") pushes all cards' fabrics down together
+            and the columns stay aligned whatever the copy length. */}
         <Box
           sx={{
-            display: "flex",
-            flexDirection: "row",
-            flexWrap: { xs: "wrap", md: "nowrap" },
+            display: "grid",
+            gridTemplateColumns: {
+              xs: "repeat(2, minmax(0, 1fr))",
+              md: `repeat(${INK_TYPES.length}, minmax(0, 1fr))`,
+            },
             alignSelf: "stretch",
             border: "1px solid #E0E0E0",
             borderRadius: "16px",
@@ -105,13 +111,13 @@ export default function InkCompatibility() {
             <Box
               key={ink.name}
               sx={{
-                display: "flex",
+                display: "grid",
+                gridRow: "span 2",
+                gridTemplateRows: "subgrid",
+                justifyItems: "center",
                 padding: { xs: "14px 10px", md: "16px" },
-                flexDirection: "column",
-                alignItems: "center",
-                justifyContent: "center",
-                gap: { xs: "4px", md: "8px" },
-                flex: { xs: "0 0 50%", md: 1 },
+                rowGap: { xs: "4px", md: "8px" },
+                minWidth: 0,
                 boxSizing: "border-box",
                 borderRight: {
                   xs: index % 2 === 0 ? "1px solid #E0E0E0" : "none",
@@ -134,6 +140,8 @@ export default function InkCompatibility() {
                   fontSize: { xs: "15px", md: "20px" },
                   fontWeight: 500,
                   lineHeight: { xs: "21px", md: "26px" },
+                  // Bottom of the shared name row, right above the fabrics.
+                  alignSelf: "end",
                 }}
               >
                 {ink.name}
@@ -147,6 +155,7 @@ export default function InkCompatibility() {
                   fontWeight: 500,
                   lineHeight: { xs: "17px", md: "20px" },
                   minHeight: { xs: "auto", md: "40px" },
+                  alignSelf: "start",
                 }}
               >
                 {ink.fabrics}

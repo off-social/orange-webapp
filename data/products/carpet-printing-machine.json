@@ -1,0 +1,458 @@
+{
+  "slug": "carpet-printing-machine",
+  "name": "HYPER JET",
+  "tagline": "Industrial digital carpet and thick fabric printer",
+  "heroImage": {
+    "desktop": "/hyperjet/HyperJet-front-details.webp",
+    "mobile": "/hyperjet/HyperJet-front-details-mobile.webp",
+    "alt": "HYPER JET industrial digital carpet printing machine"
+  },
+  "sidebar": {
+    "bullets": [
+      "StarFire SG1024 industrial printheads",
+      "Up to 300 lm/hr",
+      "Up to 1600 dpi"
+    ]
+  },
+  "keySpecification": {
+    "description": "Built for carpets, rugs, mats, blankets and other thick textiles, with industrial printheads, wide print widths and deep ink penetration for consistent colour on every run.",
+    "rows": [
+      [
+        {
+          "label": "Print Heads",
+          "value": "StarFire SG1024 industrial printheads"
+        },
+        {
+          "label": "Head Arrangement",
+          "value": "7×5 / 7×10 and 10×5 / 10×10"
+        }
+      ],
+      [
+        {
+          "label": "Print Width",
+          "value": "3 m and 4 m models"
+        },
+        {
+          "label": "Max Resolution",
+          "value": "Up to 1600 DPI"
+        }
+      ],
+      [
+        {
+          "label": "Production Speed",
+          "value": "Up to 300 lm/hr (1 pass), up to 170 lm/hr (2 pass)"
+        },
+        {
+          "label": "Media",
+          "value": "Coral fleece, flannel fleece, faux rabbit fur, faux mink fur, sherpa fleece, raschel and carpet"
+        }
+      ],
+      [
+        {
+          "label": "Ink Colours",
+          "value": "8 (C, M, Y, K, O, R, B, G), optional LM, LC, LK"
+        },
+        {
+          "label": "Ink Types",
+          "value": "High-temperature disperse, acid, pigment, reactive"
+        }
+      ],
+      [
+        {
+          "label": "Software",
+          "value": "NeoStampa RIP"
+        },
+        {
+          "label": "Power Supply",
+          "value": "AC 380 V ± 5%, 50/60 Hz, 3-phase, five-wire"
+        }
+      ]
+    ]
+  },
+  "inkCompatibility": {
+    "description": "CMYK for the 50-head machine; CMYK + orange, red, blue and green (8 colours) for the 70-head machine. Light magenta, light cyan and light black can be added for softer skin tones and gradients.",
+    "inkTypes": [
+      {
+        "name": "High-temperature disperse",
+        "fabrics": "Polyester fleece · Coral fleece · Flannel fleece · Sherpa · Faux fur · Polyester blankets"
+      },
+      {
+        "name": "Acid",
+        "fabrics": "Nylon carpets · Nylon rugs · Wool-blend floor coverings"
+      },
+      {
+        "name": "Pigment",
+        "fabrics": "Mixed-fibre and cotton-rich pieces where a simpler post-process is preferred"
+      },
+      {
+        "name": "Reactive",
+        "fabrics": "Cotton and viscose bath mats · Rugs · Home textiles"
+      }
+    ],
+    "colors": [
+      {
+        "name": "Cyan",
+        "short": "C",
+        "hex": "#28BEFE"
+      },
+      {
+        "name": "Magenta",
+        "short": "M",
+        "hex": "#FB2680"
+      },
+      {
+        "name": "Yellow",
+        "short": "Y",
+        "hex": "#FEE622"
+      },
+      {
+        "name": "Black",
+        "short": "K",
+        "hex": "#111111"
+      },
+      {
+        "name": "Orange",
+        "short": "O",
+        "hex": "#FC7017"
+      },
+      {
+        "name": "Red",
+        "short": "R",
+        "hex": "#D9423B"
+      },
+      {
+        "name": "Blue",
+        "short": "B",
+        "hex": "#2065BF"
+      },
+      {
+        "name": "Green",
+        "short": "G",
+        "hex": "#3B933D"
+      },
+      {
+        "name": "L. Mag.",
+        "short": "LM",
+        "hex": "#FC2E93"
+      },
+      {
+        "name": "L. Cyan",
+        "short": "LC",
+        "hex": "#7FD8FF"
+      },
+      {
+        "name": "L. Black",
+        "short": "LK",
+        "hex": "#6B6B6B"
+      }
+    ]
+  },
+  "features": {
+    "description": "Engineered to push ink deep into pile and fleece, keep every nozzle firing and hold accuracy across wide fabric and long runs.",
+    "items": [
+      {
+        "icon": "/hyperjet/printheads.svg",
+        "title": "StarFire SG1024 printheads",
+        "desc": "Industrial-grade heads with a coated, abrasion-resistant metal nozzle plate and high firing frequency."
+      },
+      {
+        "icon": "/hyperjet/print-distance.svg",
+        "title": "6 mm print distance",
+        "desc": "High drop velocity lets ink reach into deep pile and thick fabric without smudging."
+      },
+      {
+        "icon": "/hyperjet/versadrop.svg",
+        "title": "VersaDrop technology",
+        "desc": "Binary and greyscale printing modes, with four head models offering different drop sizes."
+      },
+      {
+        "icon": "/hyperjet/ink-recirculation.svg",
+        "title": "ReadyJet ink recirculation",
+        "desc": "Ink keeps moving through the head, which prevents nozzle clogging."
+      },
+      {
+        "icon": "/hyperjet/ink-management.svg",
+        "title": "Intelligent ink management",
+        "desc": "Continuous circulation, negative pressure control, multi-stage filtration and automatic temperature control."
+      },
+      {
+        "icon": "/hyperjet/auto-cleaning.svg",
+        "title": "Automatic cleaning and moisture retention",
+        "desc": "Keeps heads ready between jobs with less manual work."
+      },
+      {
+        "icon": "/hyperjet/rigid-frame.svg",
+        "title": "Rigid industrial frame",
+        "desc": "Reduces vibration and keeps carriage movement accurate across long runs."
+      },
+      {
+        "icon": "/hyperjet/smart-monitoring.svg",
+        "title": "Smart monitoring and remote diagnostics",
+        "desc": "Smart ink monitoring, production scheduling and remote diagnostics for planning and quick troubleshooting."
+      }
+    ]
+  },
+  "idealFor": {
+    "description": "Built for manufacturers who print on carpets, rugs, mats, blankets and other thick, deep-pile textiles.",
+    "fabrics": [
+      {
+        "icon": "/hyperjet/ideal-carpet.svg",
+        "title": "Nylon carpets",
+        "desc": "Nylon carpets and commercial flooring"
+      },
+      {
+        "icon": "/hyperjet/ideal-rug.svg",
+        "title": "Rugs",
+        "desc": "Area rugs and custom rugs"
+      },
+      {
+        "icon": "/hyperjet/ideal-mat.svg",
+        "title": "Mats",
+        "desc": "Door mats and bath mats"
+      },
+      {
+        "icon": "/hyperjet/ideal-blanket.svg",
+        "title": "Blankets",
+        "desc": "Coral fleece, flannel fleece and sherpa blankets"
+      },
+      {
+        "icon": "/hyperjet/ideal-upholstery.svg",
+        "title": "Faux fur and upholstery",
+        "desc": "Faux fur and upholstery fabrics"
+      },
+      {
+        "icon": "/hyperjet/ideal-hospitality.svg",
+        "title": "Hospitality projects",
+        "desc": "Hotel carpets, corridor runners and logo mats"
+      }
+    ]
+  },
+  "productionCapacity": {
+    "description": "Choose single-pass speed for volume or two-pass for finer detail. Designed for 24×7 continuous production.",
+    "maxSpeed": 300,
+    "regularMode": [
+      {
+        "res": "3 m and 4 m models",
+        "pass": "1 pass",
+        "speed": 300,
+        "label": "Up to 300 Lm/hr"
+      },
+      {
+        "res": "3 m and 4 m models",
+        "pass": "2 pass",
+        "speed": 170,
+        "label": "Up to 170 Lm/hr"
+      }
+    ],
+    "notes": [
+      "Designed for 24×7 continuous production."
+    ]
+  },
+  "globalComponents": {
+    "description": "Built with industrial printheads, professional RIP software and a heavy-duty frame for continuous production.",
+    "largeCard": {
+      "title": "StarFire SG1024",
+      "desc": "Industrial printheads"
+    },
+    "smallCards": [
+      {
+        "title": "RIP Software",
+        "desc": "NeoStampa"
+      },
+      {
+        "title": "Power and Air",
+        "desc": "Printing 20 kW, heating 20–80 kW · Air 0.6–0.8 MPa"
+      },
+      {
+        "title": "Operating Environment",
+        "desc": "25–30°C, 60–80% humidity"
+      },
+      {
+        "title": "Frame",
+        "desc": "Industrial heavy-duty frame built for 24×7 use"
+      }
+    ]
+  },
+  "resources": {
+    "heading": "Resources",
+    "description": "Access product videos, brochures, and technical information to explore the full capabilities of HYPER JET.",
+    "brochure": {
+      "title": "Product Brochure",
+      "desc": "Full specs, configurations, and print quality details for HYPER JET.",
+      "brochureUrl": "/brochures/Hyper-Jet.pdf"
+    }
+  },
+  "showcase": {
+    "keySpecificationOnly": true,
+    "headingIsPageH1": true,
+    "heading": "Digital Carpet Printing Machine",
+    "description": "The HYPER JET is built for manufacturers who print on carpets, rugs, mats, blankets and other thick textiles. Screen and tufting methods need long setups and large minimum orders. HYPER JET prints straight from the design file, so you can run short batches, custom designs and repeat orders on the same line, with consistent colour from the first metre to the last."
+  },
+  "seoContent": {
+    "sections": [
+      {
+        "type": "text",
+        "heading": "How a Digital Carpet Printing Machine Works",
+        "paragraphs": [
+          "Thick fabrics are harder to print than flat textiles. The pile is deep, the surface is uneven, and ink has to travel down into the fibre instead of sitting on top. HYPER JET handles this in four ways: a 6 mm print distance and high drop velocity push ink into the pile, greyscale drops control how much ink lands in each spot, constant ink recirculation keeps every nozzle firing, and a rigid frame keeps the carriage steady on wide 3 m and 4 m fabric. After printing, the fabric moves through drying and hot-air fixing to lock in the colour."
+        ]
+      },
+      {
+        "type": "table",
+        "heading": "What the Technology Means for Your Production",
+        "columns": [
+          "Technology",
+          "What It Does for You"
+        ],
+        "rows": [
+          [
+            "StarFire SG1024 printheads",
+            "Accurate drops and long head life in continuous production"
+          ],
+          [
+            "6 mm print distance",
+            "Good ink penetration into pile and fleece"
+          ],
+          [
+            "VersaDrop greyscale",
+            "Smooth gradients and fine detail"
+          ],
+          [
+            "ReadyJet recirculation",
+            "Fewer clogged nozzles and less downtime"
+          ],
+          [
+            "Intelligent ink management",
+            "Stable colour through long runs"
+          ],
+          [
+            "NeoStampa RIP",
+            "Accurate colour matching and easy job setup"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "heading": "Three Ways HYPER JET Adds Value",
+        "paragraphs": [
+          {
+            "ordered": true,
+            "list": [
+              "No screens, no setup waste: Print any design without making screens. Short runs and samples cost far less.",
+              "Unlimited designs: Switch patterns, colourways and custom orders in minutes. Personalised rugs and hotel logo mats become practical.",
+              "Lower running costs: Less material waste, less manual work and automated cleaning bring down the cost per square metre."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "heading": "Complete Production Line",
+        "paragraphs": [
+          {
+            "intro": "HYPER JET fits into a full digital line, from fabric loading to finished rolls:",
+            "ordered": true,
+            "list": [
+              "Let-off / sewing machine",
+              "Fabric storage rack",
+              "Centre guide",
+              "Penetration device",
+              "HYPER JET digital printing machine",
+              "Drying and hot-air fixing device",
+              "Tenter dryer or conveyor belt dryer",
+              "Fabric storage rack",
+              "Winding"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "qa",
+        "heading": "Buyer's Questions, Answered",
+        "items": [
+          {
+            "q": "Which fabrics can I print?",
+            "a": "Carpets, rugs, door mats, bath mats, coral fleece, flannel fleece, sherpa fleece, faux rabbit and mink fur, raschel blankets and upholstery fabrics."
+          },
+          {
+            "q": "Which ink should I choose?",
+            "a": "It depends on the fibre: disperse for polyester, acid for nylon, reactive for cotton and viscose, and pigment for mixed fibres."
+          },
+          {
+            "q": "How does a job run?",
+            "a": "Prepare the design in NeoStampa RIP. Load and guide the fabric. Run it through the penetration device. Print on HYPER JET. Dry and fix the colour. Wind the finished roll."
+          }
+        ]
+      },
+      {
+        "type": "points",
+        "heading": "Where HYPER JET Pays Off",
+        "items": [
+          {
+            "title": "Carpet manufacturing",
+            "desc": "custom and commercial carpets without screen costs."
+          },
+          {
+            "title": "Rug production",
+            "desc": "small-batch and personalised rugs for retail and export."
+          },
+          {
+            "title": "Home furnishing",
+            "desc": "blankets, throws, bath mats and upholstery."
+          },
+          {
+            "title": "Hospitality",
+            "desc": "hotel carpets, corridor runners and branded mats."
+          },
+          {
+            "title": "Commercial flooring",
+            "desc": "office and retail flooring in large volumes."
+          }
+        ]
+      }
+    ],
+    "faq": {
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "What is a digital carpet printing machine?",
+          "a": "It is an industrial inkjet printer that prints designs directly onto carpets, rugs and other thick fabrics from a digital file, without screens."
+        },
+        {
+          "q": "How is HYPER JET different from a regular textile printer?",
+          "a": "It is built for thick, deep-pile material. The 6 mm print distance, high drop velocity and greyscale drops help ink reach into the pile, which flat-fabric printers cannot do well."
+        },
+        {
+          "q": "Which materials can it print?",
+          "a": "Nylon carpet, rugs, door mats, bath mats, coral fleece, flannel fleece, sherpa fleece, faux fur, raschel blankets and upholstery fabrics."
+        },
+        {
+          "q": "Which inks does it support?",
+          "a": "High-temperature disperse, acid, pigment and reactive inks, in up to 8 colours with optional light colours."
+        },
+        {
+          "q": "What print widths are available?",
+          "a": "3 m and 4 m models."
+        },
+        {
+          "q": "What is its production capacity?",
+          "a": "Up to 300 lm/hr in 1 pass and up to 170 lm/hr in 2 pass, at up to 1600 DPI."
+        },
+        {
+          "q": "What is the price in India?",
+          "a": "Price depends on width, head setup and the rest of the production line. Contact our sales team for a quote."
+        },
+        {
+          "q": "Is installation and service support available?",
+          "a": "Yes. Our team handles installation, operator training, preventive maintenance, spare parts, remote assistance and machine upgrades."
+        }
+      ]
+    }
+  },
+  "contactCTA": {
+    "headingTop": "Ready for the future",
+    "headingBottom": "of carpet printing?",
+    "description": "Our specialists will help you choose the right width, head setup, ink and production line for your products.",
+    "phone": "+91 74900 43336"
+  }
+}

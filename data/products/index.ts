@@ -3,6 +3,7 @@ import alpha15 from "./alpha-15.json";
 import alpha16 from "./alpha-16.json";
 import alphaII from "./alpha-ii.json";
 import alphaIII from "./alpha-iii.json";
+import hyperJet from "./carpet-printing-machine.json";
 import fabPro1i from "./fabpro-1i.json";
 import fabPro2i from "./fabpro-2i.json";
 import foilJet8 from "./foiljet-8.json";
@@ -32,6 +33,7 @@ import vividPressE from "./vividpress-e.json";
  */
 export const products: Record<string, Product> = {
   "position-printing-machine": positionPro as Product,
+  "carpet-printing-machine": hyperJet as Product,
   "fabpro-1i": fabPro1i as Product,
   "fabpro-2i": fabPro2i as Product,
   "k24-head-digital-textile-printer": k24 as Product,
@@ -64,6 +66,8 @@ export const productSlugs = Object.keys(products);
  */
 const SLUG_OVERRIDES: Record<string, string> = {
   "position-pro": "position-printing-machine",
+  "hyper-jet-carpet": "carpet-printing-machine",
+  "hyper-jet": "carpet-printing-machine",
   "mas-vertical": "mas-vertical-double-sided-digital-textile-printer",
   jetixlab: "jetixlab-hybrid-digital-label-printer",
   k24: "k24-head-digital-textile-printer",

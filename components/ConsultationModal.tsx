@@ -22,6 +22,7 @@ import { useState } from "react";
 
 const PRINTERS = [
   "Position Pro",
+  "HYPER JET Carpet Printing Machine",
   "FabPro 1i",
   "FabPro 2i",
   "K24",

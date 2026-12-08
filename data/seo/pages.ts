@@ -52,6 +52,20 @@ export const productSeo = {
     keywords: "Position Printing Machine",
     path: "/product-details/position-printing-machine/",
   },
+  "carpet-printing-machine": {
+    title: "Digital Carpet Printing Machine for Rugs & Thick Fabrics",
+    description:
+      "HYPER JET industrial digital carpet printing machine for rugs, mats, blankets and fleece. 3 m and 4 m widths, up to 1600 DPI, StarFire SG1024 printheads.",
+    keywords: [
+      "carpet printing machine",
+      "digital carpet printer",
+      "rug printing machine",
+      "blanket printing machine",
+      "door mat printing machine",
+      "thick fabric printing machine",
+    ],
+    path: "/product-details/carpet-printing-machine/",
+  },
   "k24-head-digital-textile-printer": {
     title: "24 Head Digital Textile Printer | Orange O Tec",
     description:

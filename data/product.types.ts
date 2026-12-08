@@ -18,6 +18,11 @@ export type FeatureItem = {
 export type Fabric = {
   /** Path to an image under /public. Omit to render a text-only card. */
   image?: string;
+  /**
+   * Path to a small line icon under /public, shown above the title when the
+   * card has no `image`. Used only by the Ideal Applications cards.
+   */
+  icon?: string;
   title: string;
   desc: string;
 };

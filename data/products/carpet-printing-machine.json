@@ -196,32 +196,32 @@
     "description": "Built for manufacturers who print on carpets, rugs, mats, blankets and other thick, deep-pile textiles.",
     "fabrics": [
       {
-        "icon": "/hyperjet/ideal-carpet.svg",
+        "image": "/hyperjet/ideal-carpet-photo.webp",
         "title": "Nylon carpets",
         "desc": "Nylon carpets and commercial flooring"
       },
       {
-        "icon": "/hyperjet/ideal-rug.svg",
+        "image": "/hyperjet/ideal-rug-photo.webp",
         "title": "Rugs",
         "desc": "Area rugs and custom rugs"
       },
       {
-        "icon": "/hyperjet/ideal-mat.svg",
+        "image": "/hyperjet/ideal-mat-photo.webp",
         "title": "Mats",
         "desc": "Door mats and bath mats"
       },
       {
-        "icon": "/hyperjet/ideal-blanket.svg",
+        "image": "/hyperjet/ideal-blanket-photo.webp",
         "title": "Blankets",
         "desc": "Coral fleece, flannel fleece and sherpa blankets"
       },
       {
-        "icon": "/hyperjet/ideal-upholstery.svg",
+        "image": "/hyperjet/ideal-upholstery-photo.webp",
         "title": "Faux fur and upholstery",
         "desc": "Faux fur and upholstery fabrics"
       },
       {
-        "icon": "/hyperjet/ideal-hospitality.svg",
+        "image": "/hyperjet/ideal-hospitality-photo.webp",
         "title": "Hospitality projects",
         "desc": "Hotel carpets, corridor runners and logo mats"
       }

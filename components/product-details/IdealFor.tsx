@@ -184,15 +184,21 @@ export default function IdealFor() {
                 flexDirection: "column",
                 alignItems: "center",
                 gap: "12px",
-                cursor: "pointer",
-                "& img": {
-                  transition: "transform 0.45s cubic-bezier(0.16, 1, 0.3, 1)",
-                },
-                "&:hover img": { transform: "scale(1.1)" },
-                "& > div:first-of-type": { transition: "box-shadow 0.3s ease" },
-                "&:hover > div:first-of-type": {
-                  boxShadow: "0 8px 28px rgba(0,0,0,0.14)",
-                },
+                // The zoom and lift are for photo tiles only; an icon card
+                // (no photo) stays still on hover.
+                ...(fabric.image && {
+                  cursor: "pointer",
+                  "& img": {
+                    transition: "transform 0.45s cubic-bezier(0.16, 1, 0.3, 1)",
+                  },
+                  "&:hover img": { transform: "scale(1.1)" },
+                  "& > div:first-of-type": {
+                    transition: "box-shadow 0.3s ease",
+                  },
+                  "&:hover > div:first-of-type": {
+                    boxShadow: "0 8px 28px rgba(0,0,0,0.14)",
+                  },
+                }),
               }}
             >
               {fabric.image && (

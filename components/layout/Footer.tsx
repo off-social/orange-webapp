@@ -24,7 +24,6 @@ const EXPLORE_LINKS = [
   { label: "News & Events", href: "/news-events/" },
   { label: "Blogs", href: "/blogs/" },
   { label: "Career", href: "/career/" },
-  { label: "India ITME 2026", href: "/india-itme-2026/" },
 ];
 
 const HEADING_SX = {

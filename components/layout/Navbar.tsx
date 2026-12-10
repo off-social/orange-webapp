@@ -52,7 +52,6 @@ const navLinks: NavItem[] = [
     ],
   },
   { label: "Career", to: "/career/" },
-  { label: "IndiaITME", to: "/india-itme-2026/" },
 ];
 
 /** usePathname() may or may not carry the trailing slash; compare without it. */

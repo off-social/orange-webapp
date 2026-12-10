@@ -14,8 +14,7 @@ export type FormKind =
   | "contact"
   | "career"
   | "services"
-  | "about"
-  | "itme";
+  | "about";
 
 // Referenced literally, not through a variable or destructuring, because Next
 // only inlines NEXT_PUBLIC_ values into the browser bundle for literal lookups.

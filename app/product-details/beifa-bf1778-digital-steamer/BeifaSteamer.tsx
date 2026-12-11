@@ -9,67 +9,12 @@ import GlobalComponents from "@/components/textile-processing/GlobalComponents";
 import IdealFor from "@/components/textile-processing/IdealFor";
 import TextileMachinePage from "@/components/textile-processing/TextileMachinePage";
 import type { Product } from "@/data/product.types";
+import { BEIFA_KEY_SPECIFICATION } from "./specs";
 import { Box, Typography } from "@mui/material";
 
 /** Catalog name — the key in CUSTOM_PRODUCT_PAGES and the ConsultationModal
  *  dropdown, so enquiries from this page land on the right machine. */
 const BEIFA_PRODUCT_NAME = "BEIFA Digital Textile Steamer";
-
-const KEY_SPECIFICATION: Product["keySpecification"] = {
-  description:
-    "In digital printing, a print can look perfect on the printer and still be ruined in the steamer. When printed and unprinted areas rub, press or touch, colour migrates, reacts with the urea and moisture during steaming, and leaves stains that cannot be washed out. The Beifa BF1778 is a third-generation digital loop steamer built to stop this at the source. Fabric enters at middle height without tension, forms loops without air or steam blowing, and hangs with wide, adjustable spacing, so the printed face never touches machine parts or another loop.",
-  rows: [
-    [
-      {
-        label: "Machine Type",
-        value: "Intelligent all-in-one digital loop steamer (third generation)",
-      },
-    ],
-    [
-      { label: "Classic Model", value: "BEIFA" },
-      { label: "Fabric Capacity", value: "150 m / 250 m / 350 m / 450 m" },
-    ],
-    [
-      { label: "Fabric Running", value: "Single web, single layer" },
-      { label: "Steaming Time", value: "10–12 minutes" },
-    ],
-    [
-      { label: "First Loop Spacing", value: "960 mm" },
-      {
-        label: "Cloth Rod Spacing",
-        value: "Adjustable: 100 mm / 200 mm / 400 mm",
-      },
-    ],
-    [
-      {
-        label: "Looping Method",
-        value: "No air or steam blowing for about 90% of fabrics",
-      },
-      {
-        label: "Fabric Entry",
-        value: "Middle-height feed and exit, tension-free entry",
-      },
-    ],
-    [
-      {
-        label: "Fabric Inlet / Outlet",
-        value: "Front in, front out or front in, back out",
-      },
-      {
-        label: "Heat Source",
-        value:
-          "Thermal oil, medium-pressure steam, low-pressure steam or natural gas",
-      },
-    ],
-    [
-      {
-        label: "Overall Length",
-        value: "About 17.5 m (450 m capacity model)",
-      },
-      { label: "Patents", value: "Covered by 14 patents" },
-    ],
-  ],
-};
 
 const PROCESS_DESCRIPTION =
   "The BF1778 handles all the main digital printing chemistries and both woven and knitted fabrics, so one steamer can serve a mixed production floor.";
@@ -321,7 +266,7 @@ export default function BeifaSteamer() {
       tabs={[
         {
           label: "Key Specification",
-          panel: <KeySpecification data={KEY_SPECIFICATION} />,
+          panel: <KeySpecification data={BEIFA_KEY_SPECIFICATION} />,
         },
         {
           label: "Process Compatibility",

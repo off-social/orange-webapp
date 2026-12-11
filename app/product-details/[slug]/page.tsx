@@ -1,5 +1,6 @@
 import { getProduct, productSlugs } from "@/data/products";
 import { productSeo } from "@/data/seo/pages";
+import { productCategory, productSku } from "@/data/seo/product-schema";
 import { buildPageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -69,6 +70,9 @@ export default async function ProductDetailsPage({
           description: seo?.description ?? `${product.name} by Orange O Tec: ${product.tagline}.`,
           path: `/product-details/${slug}/`,
           images: [product.heroImage.desktop, product.heroImage.mobile],
+          sku: productSku(product.name),
+          category: productCategory(slug),
+          specs: product.keySpecification.rows,
         })}
       />
       <ProductDetails product={product} />

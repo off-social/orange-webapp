@@ -70,8 +70,20 @@ export default function SlideAdvanced({
       <Box
         sx={{
           position: "absolute",
-          top: { lg: "305px" },
-          bottom: { xs: "36px", sm: "48px", lg: "auto" },
+          // On desktop the text sits 305px down, as designed, but the frame's
+          // height follows its width (and browser zoom), so on a shorter frame
+          // that pushed the buttons off the bottom edge. The block now spans the
+          // frame down to a 40px bottom margin, and a spacer before the text
+          // holds the 305px while there is room and shrinks when there is not:
+          // the text stays put on a tall frame and rises only as far as needed.
+          top: { lg: 0 },
+          bottom: { xs: "36px", sm: "48px", lg: "40px" },
+          "&::before": {
+            content: '""',
+            display: { xs: "none", lg: "block" },
+            // 305px less the flex gap that follows it.
+            flex: "0 1 293px",
+          },
           left: { xs: "24px", sm: "48px", lg: "121px" },
           right: { xs: "24px", sm: "auto" },
           display: "flex",

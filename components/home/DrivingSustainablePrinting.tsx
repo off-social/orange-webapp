@@ -24,7 +24,7 @@ const DrivingSustainablePrinting = () => {
             src="/CRS.webp"
             alt="Driving Sustainable Printing"
             width={1440}
-            height={700}
+            height={799}
             style={{ width: "100%", height: "auto", display: "block" }}
           />
         </Box>

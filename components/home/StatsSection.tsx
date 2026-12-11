@@ -1,7 +1,7 @@
 "use client";
 
 import { Box, Typography } from "@mui/material";
-import { useEffect, useRef, useState } from "react";
+import CountUp from "./CountUp";
 
 const stats = [
   { value: 750, suffix: "+", label: "Machine Installed" },
@@ -9,38 +9,15 @@ const stats = [
   { value: 15, suffix: "+", label: "Years of Experience" },
 ];
 
-function useCountUp(target: number, duration = 1800, start = false) {
-  const [count, setCount] = useState(0);
-
-  useEffect(() => {
-    if (!start) return;
-    let startTime: number | null = null;
-    const step = (timestamp: number) => {
-      if (!startTime) startTime = timestamp;
-      const progress = Math.min((timestamp - startTime) / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      setCount(Math.floor(eased * target));
-      if (progress < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-  }, [start, target, duration]);
-
-  return count;
-}
-
 function StatItem({
   value,
   suffix,
   label,
-  started,
 }: {
   value: number;
   suffix: string;
   label: string;
-  started: boolean;
 }) {
-  const count = useCountUp(value, 1800, started);
-
   return (
     <Box
       sx={{
@@ -62,7 +39,7 @@ function StatItem({
           letterSpacing: "-1px",
         }}
       >
-        {count}
+        <CountUp value={value} />
         {suffix}
       </Typography>
 
@@ -83,23 +60,8 @@ function StatItem({
 }
 
 export default function StatsSection() {
-  const ref = useRef<HTMLDivElement>(null);
-  const [started, setStarted] = useState(false);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting && !started) setStarted(true);
-      },
-      { threshold: 0.3 },
-    );
-    if (ref.current) observer.observe(ref.current);
-    return () => observer.disconnect();
-  }, [started]);
-
   return (
     <Box
-      ref={ref}
       sx={{
         display: "flex",
         flexDirection: { xs: "column", md: "row" },
@@ -118,7 +80,6 @@ export default function StatsSection() {
           value={stat.value}
           suffix={stat.suffix}
           label={stat.label}
-          started={started}
         />
       ))}
     </Box>

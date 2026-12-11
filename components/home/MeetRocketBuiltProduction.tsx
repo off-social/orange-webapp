@@ -6,7 +6,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 const STATS = [
-  { top: "Up to 75,000", bottom: "LM/day Production" },
+  { top: "Up to 70,000", bottom: "LM/day Production" },
   { top: "4 to 8", bottom: "Color Modes" },
   { top: "Up to 1850 mm", bottom: "Print Width" },
   { top: "Designed for", bottom: "Continuous Industrial Use" },

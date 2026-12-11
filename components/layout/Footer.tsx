@@ -3,6 +3,7 @@
 import FacebookIcon from "@mui/icons-material/Facebook";
 import InstagramIcon from "@mui/icons-material/Instagram";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
+import type { ProductLinkGroup } from "@/data/products";
 import { Box, Typography } from "@mui/material";
 import Image from "next/image";
 import Link from "next/link";
@@ -47,12 +48,62 @@ const SMALL_LINK_SX = {
   "&:hover": { color: "#fff", textDecoration: "underline" },
 } as const;
 
+const GROUP_TITLE_SX = {
+  color: "#F6891F",
+  fontFamily: "Inter, sans-serif",
+  fontSize: "12px",
+  fontWeight: 600,
+  lineHeight: "18px",
+  mb: "12px",
+} as const;
+
+const LINK_LIST_SX = { listStyle: "none", p: 0, m: 0 } as const;
+
+/** One product group: its title and its links. */
+function ProductGroup({
+  group,
+  columns,
+}: {
+  group: ProductLinkGroup;
+  columns: { xs: number; sm: number; md: number };
+}) {
+  return (
+    <Box>
+      <Typography sx={GROUP_TITLE_SX}>{group.title}</Typography>
+      <Box
+        component="ul"
+        sx={{
+          ...LINK_LIST_SX,
+          display: "grid",
+          gridTemplateColumns: {
+            xs: `repeat(${columns.xs}, 1fr)`,
+            sm: `repeat(${columns.sm}, 1fr)`,
+            md: `repeat(${columns.md}, 1fr)`,
+          },
+          gap: "10px 24px",
+        }}
+      >
+        {group.links.map(({ name, href }) => (
+          <li key={href}>
+            <Box component={Link} href={href} sx={SMALL_LINK_SX}>
+              {name}
+            </Box>
+          </li>
+        ))}
+      </Box>
+    </Box>
+  );
+}
+
 type FooterProps = {
-  /** Every product details page; passed from the server layout. */
-  productLinks: { name: string; href: string }[];
+  /** Every product details page by group; passed from the server layout. */
+  productGroups: ProductLinkGroup[];
 };
 
-const Footer = ({ productLinks }: FooterProps) => {
+const Footer = ({ productGroups }: FooterProps) => {
+  // The long textile list gets its own multi-column block; the short groups
+  // stack beside it.
+  const [mainGroup, ...otherGroups] = productGroups;
   return (
     <Box
       component="footer"
@@ -387,27 +438,34 @@ const Footer = ({ productLinks }: FooterProps) => {
         <Box sx={{ flex: 1 }}>
           <Typography sx={{ ...HEADING_SX, mb: 2 }}>PRODUCTS</Typography>
           <Box
-            component="ul"
             sx={{
-              listStyle: "none",
-              p: 0,
-              m: 0,
-              display: "grid",
-              gridTemplateColumns: {
-                xs: "repeat(2, 1fr)",
-                sm: "repeat(3, 1fr)",
-                md: "repeat(4, 1fr)",
-              },
-              gap: "10px 24px",
+              display: "flex",
+              flexDirection: { xs: "column", md: "row" },
+              gap: { xs: "24px", md: 6 },
             }}
           >
-            {productLinks.map(({ name, href }) => (
-              <li key={href}>
-                <Box component={Link} href={href} sx={SMALL_LINK_SX}>
-                  {name}
-                </Box>
-              </li>
-            ))}
+            <Box sx={{ flex: 1 }}>
+              <ProductGroup
+                group={mainGroup}
+                columns={{ xs: 2, sm: 3, md: 3 }}
+              />
+            </Box>
+            <Box
+              sx={{
+                display: "flex",
+                flexDirection: "column",
+                gap: "24px",
+                minWidth: { md: "190px" },
+              }}
+            >
+              {otherGroups.map((group) => (
+                <ProductGroup
+                  key={group.title}
+                  group={group}
+                  columns={{ xs: 1, sm: 1, md: 1 }}
+                />
+              ))}
+            </Box>
           </Box>
         </Box>
         <Box sx={{ minWidth: { md: "200px" } }}>

@@ -58,7 +58,7 @@ export default function RootLayout({
               <BrochureProvider>
                 <Navbar />
                 <div style={{ paddingTop: "59px" }}>{children}</div>
-                <Footer productLinks={allProductLinks()} />
+                <Footer productGroups={allProductLinks()} />
                 <ConsultationModal />
                 <BrochureLeadModal />
                 <FloatingContact />

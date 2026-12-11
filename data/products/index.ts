@@ -176,20 +176,43 @@ export function productHref(name: string): string {
   return slug ? `/product-details/${slug}/` : "/products/";
 }
 
+export type ProductLink = { name: string; href: string };
+export type ProductLinkGroup = { title: string; links: ProductLink[] };
+
+/** Registry slugs that are not textile printers, by the group they sit in. */
+const LABEL_SLUGS = new Set(["jetixlab-hybrid-digital-label-printer"]);
+const PUBLICATION_SLUGS = new Set([
+  "vividpress-e-digital-inkjet-printing-machine",
+]);
+
 /**
- * Every product details page as { name, href }, for site-wide crawlable links
- * (footer, related products). Server-side only: it reads the full registry.
+ * Every product details page as { name, href }, grouped the way the home
+ * page's Digital Printing Ecosystem tabs group them, for site-wide crawlable
+ * links (the footer). Server-side only: it reads the full registry.
  */
-export function allProductLinks(): { name: string; href: string }[] {
+export function allProductLinks(): ProductLinkGroup[] {
+  const textile: ProductLink[] = [];
+  const label: ProductLink[] = [];
+  const publication: ProductLink[] = [];
+  for (const [slug, p] of Object.entries(products)) {
+    const link = { name: p.name, href: `/product-details/${slug}/` };
+    if (LABEL_SLUGS.has(slug)) label.push(link);
+    else if (PUBLICATION_SLUGS.has(slug)) publication.push(link);
+    else textile.push(link);
+  }
   return [
-    ...Object.entries(products).map(([slug, p]) => ({
-      name: p.name,
-      href: `/product-details/${slug}/`,
-    })),
-    { name: "FOUND Textile Processing", href: "/product-details/found/" },
+    { title: "Textile Printing", links: textile },
     {
-      name: "BEIFA Digital Textile Steamer",
-      href: "/product-details/beifa-bf1778-digital-steamer/",
+      title: "Textile Processing",
+      links: [
+        { name: "FOUND Textile Processing", href: "/product-details/found/" },
+        {
+          name: "BEIFA Digital Textile Steamer",
+          href: "/product-details/beifa-bf1778-digital-steamer/",
+        },
+      ],
     },
+    { title: "Label Printing", links: label },
+    { title: "Publication Printing", links: publication },
   ];
 }

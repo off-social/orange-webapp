@@ -1,3 +1,4 @@
+import BrochureGateButton from "@/components/BrochureGateButton";
 import { Box, Typography } from "@mui/material";
 
 const RESOURCES = [
@@ -113,12 +114,13 @@ function ResourceCard({
         </Box>
 
         {/* Download button — full width on mobile */}
-        <Box
-          component="a"
-          href={href}
-          download
+        <BrochureGateButton
+          url={href}
+          product="Green Edge Series"
           sx={{
             display: "inline-flex",
+            minWidth: 0,
+            textTransform: "none",
             padding: "12px 20px",
             justifyContent: "center",
             alignItems: "center",
@@ -144,7 +146,7 @@ function ResourceCard({
           >
             {btnLabel}
           </Typography>
-        </Box>
+        </BrochureGateButton>
       </Box>
     </Box>
   );

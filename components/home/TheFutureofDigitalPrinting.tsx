@@ -2,7 +2,7 @@
 
 import { Typography } from "@mui/material";
 import Image from "next/image";
-import { useEffect, useRef, useState } from "react";
+import CountUp from "./CountUp";
 
 const stats = [
   { value: 750, suffix: "+", text: "Machine Installed" },
@@ -10,46 +10,15 @@ const stats = [
   { value: 15, suffix: "+", text: "Years of Experience" },
 ];
 
-function useCountUp(target: number, duration = 1800, start = false) {
-  const [count, setCount] = useState(0);
-
-  useEffect(() => {
-    if (!start) return;
-
-    let startTime: number | null = null;
-    let rafId: number | null = null;
-
-    const step = (timestamp: number) => {
-      if (startTime === null) startTime = timestamp;
-      const progress = Math.min((timestamp - startTime) / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      setCount(Math.floor(eased * target));
-
-      if (progress < 1) rafId = requestAnimationFrame(step);
-    };
-
-    rafId = requestAnimationFrame(step);
-    return () => {
-      if (rafId !== null) cancelAnimationFrame(rafId);
-    };
-  }, [start, target, duration]);
-
-  return count;
-}
-
 function StatItem({
   value,
   suffix,
   text,
-  started,
 }: {
   value: number;
   suffix: string;
   text: string;
-  started: boolean;
 }) {
-  const count = useCountUp(value, 1800, started);
-
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: "4px" }}>
       <p
@@ -63,7 +32,7 @@ function StatItem({
           margin: 0,
         }}
       >
-        {count}
+        <CountUp value={value} />
         {suffix}
       </p>
       <p
@@ -83,21 +52,6 @@ function StatItem({
 }
 
 const TheFutureofDigitalPrinting = () => {
-  const ref = useRef<HTMLDivElement>(null);
-  const [started, setStarted] = useState(false);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) setStarted(true);
-      },
-      { threshold: 0.3 },
-    );
-
-    if (ref.current) observer.observe(ref.current);
-    return () => observer.disconnect();
-  }, []);
-
   return (
     <>
       {/* Section 1 - Heading + Image */}
@@ -231,7 +185,6 @@ const TheFutureofDigitalPrinting = () => {
 
           {/* Stats */}
           <div
-            ref={ref}
             className="flex flex-col gap-6 text-center md:text-left"
           >
             {stats.map((item) => (
@@ -240,7 +193,6 @@ const TheFutureofDigitalPrinting = () => {
                 value={item.value}
                 suffix={item.suffix}
                 text={item.text}
-                started={started}
               />
             ))}
           </div>

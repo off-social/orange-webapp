@@ -6,7 +6,8 @@ import { useConsultation } from "@/data/ConsultationContext";
 import type { Product } from "@/data/product.types";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import FileDownloadOutlinedIcon from "@mui/icons-material/FileDownloadOutlined";
-import { Box, Button, Link, Typography } from "@mui/material";
+import BrochureGateButton from "@/components/BrochureGateButton";
+import { Box, Button, Typography } from "@mui/material";
 import Image from "next/image";
 import { useState, type ReactNode } from "react";
 
@@ -173,10 +174,9 @@ export default function TextileMachinePage({
             }}
           >
             {brochure && (
-              <Button
-                component={Link}
-                href={brochure.url}
-                download={brochure.fileName}
+              <BrochureGateButton
+                url={brochure.url}
+                product={productName}
                 variant="outlined"
                 endIcon={
                   <FileDownloadOutlinedIcon
@@ -200,7 +200,7 @@ export default function TextileMachinePage({
                 }}
               >
                 Download Brochure
-              </Button>
+              </BrochureGateButton>
             )}
 
             <Button

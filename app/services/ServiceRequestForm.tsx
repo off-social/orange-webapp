@@ -61,11 +61,13 @@ const contactItems = [
     icon: <EmailOutlinedIcon sx={{ fontSize: "18px", color: "#707070" }} />,
     label: "Email Id",
     value: "info@orangeotec.com",
+    href: "mailto:info@orangeotec.com",
   },
   {
     icon: <PhoneOutlinedIcon sx={{ fontSize: "18px", color: "#707070" }} />,
     label: "Phone No.",
     value: "+91 74860 32990",
+    href: "tel:+917486032990",
   },
   {
     icon: (
@@ -160,6 +162,9 @@ export default function ServiceRequestForm() {
                 </Typography>
               </Box>
               <Typography
+                {...("href" in item && item.href
+                  ? { component: "a" as const, href: item.href }
+                  : {})}
                 sx={{
                   fontFamily: "Inter, sans-serif",
                   fontSize: "14px",
@@ -167,6 +172,8 @@ export default function ServiceRequestForm() {
                   color: "#333",
                   lineHeight: "22px",
                   pl: "24px",
+                  textDecoration: "none",
+                  "&[href]:hover": { textDecoration: "underline" },
                 }}
               >
                 {item.value}

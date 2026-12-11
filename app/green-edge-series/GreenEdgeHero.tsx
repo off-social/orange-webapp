@@ -1,5 +1,6 @@
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
-import { Box, Button, Link, Typography } from "@mui/material";
+import BrochureGateButton from "@/components/BrochureGateButton";
+import { Box, Typography } from "@mui/material";
 
 export default function GreenEdgeHero() {
   return (
@@ -105,10 +106,9 @@ export default function GreenEdgeHero() {
           </Box>
 
           {/* Button */}
-          <Button
-            component={Link}
-            href="/brochures/Greenedge-Series.pdf"
-            download="Greenedge-Series.pdf"
+          <BrochureGateButton
+            url="/brochures/Greenedge-Series.pdf"
+            product="Green Edge Series"
             variant="contained"
             endIcon={<ArrowForwardIcon sx={{ fontSize: "15px !important" }} />}
             sx={{
@@ -130,7 +130,7 @@ export default function GreenEdgeHero() {
             }}
           >
             Download Brochure
-          </Button>
+          </BrochureGateButton>
         </Box>
       </Box>
     </Box>

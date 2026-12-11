@@ -4,19 +4,36 @@ import HeroCarousel, { type HeroSlide } from "@/components/hero/HeroCarousel";
 import SlideAdvanced from "@/components/hero/SlideAdvanced";
 import SlideFabpro2i from "@/components/hero/SlideFabpro2i";
 import SlideRocket from "@/components/hero/SlideRocket";
-import { useConsultation } from "@/data/ConsultationContext";
 import { Box, Button } from "@mui/material";
 import Image from "next/image";
 import Link from "next/link";
 
+const BUTTON_SX = {
+  borderRadius: "8px",
+  textTransform: "none",
+  fontFamily: "Inter, sans-serif",
+  fontSize: { xs: "12px", sm: "13px" },
+  fontWeight: 500,
+  lineHeight: "20.8px",
+  // Wider than tall, and sized by its label rather than pinned to a fixed
+  // width that the text then fills edge to edge.
+  p: { xs: "11px 16px", md: "13px 24px" },
+  boxShadow: "none",
+  whiteSpace: "nowrap",
+  flex: { xs: "1 0 0", sm: "0 0 auto" },
+} as const;
+
 /**
  * Home page hero: a poster carousel at the shared hero size, cycling the
- * Advanced Textile Fabric Printer, Rocket and FabPro 2i slides. The site's two primary calls to action sit under the Advanced slide's
- * specification line.
+ * Advanced Textile Fabric Printer, Rocket and FabPro 2i slides. The site's two
+ * primary calls to action sit under the Advanced slide's specification line.
+ *
+ * "Book a Consultation" is the primary action, so it gets the filled orange
+ * style. It is a real link to the contact page rather than the consultation
+ * pop-up: a page visit shows up in analytics on its own, and the click also
+ * sends a `book_consultation_click` event tagged with where it came from.
  */
 export default function HomeHero() {
-  const { openModal } = useConsultation();
-
   const actions = (
     <Box
       // The extra top margin sets these apart from the specification line above;
@@ -30,37 +47,14 @@ export default function HomeHero() {
       }}
     >
       <Button
-        variant="outlined"
-        onClick={() => openModal()}
-        sx={{
-          color: "#111",
-          bgcolor: "#FFF",
-          borderColor: "#E0E0E0",
-          borderRadius: "8px",
-          textTransform: "none",
-          fontFamily: "Inter, sans-serif",
-          fontSize: { xs: "12px", sm: "13px" },
-          fontWeight: 500,
-          lineHeight: "20.8px",
-          // Wider than tall, and sized by its label rather than pinned to a
-          // fixed width that the text then fills edge to edge.
-          p: { xs: "11px 16px", md: "13px 24px" },
-          boxShadow: "none",
-          whiteSpace: "nowrap",
-          flex: { xs: "1 0 0", sm: "0 0 auto" },
-          "&:hover": {
-            bgcolor: "#F2F2F2",
-            borderColor: "#E0E0E0",
-            boxShadow: "none",
-          },
-        }}
-      >
-        Book a Consultation
-      </Button>
-      <Button
         component={Link}
-        href="/products"
+        href="/contact/"
         variant="contained"
+        onClick={() =>
+          window.gtag?.("event", "book_consultation_click", {
+            cta_location: "home_hero",
+          })
+        }
         endIcon={
           <Image
             src="/Arrow - Right.svg"
@@ -71,21 +65,30 @@ export default function HomeHero() {
           />
         }
         sx={{
+          ...BUTTON_SX,
           bgcolor: "#F6891F",
           color: "#fff",
-          borderRadius: "8px",
-          textTransform: "none",
-          fontFamily: "Inter, sans-serif",
-          fontSize: { xs: "12px", sm: "13px" },
-          fontWeight: 500,
-          lineHeight: "20.8px",
-          p: { xs: "11px 16px", md: "13px 24px" },
           gap: { xs: "6px", md: "8px" },
-          boxShadow: "none",
-          flex: { xs: "1 0 0", sm: "0 0 auto" },
-          whiteSpace: "nowrap",
           "& .MuiButton-endIcon": { ml: 0 },
           "&:hover": { bgcolor: "#e07a18", boxShadow: "none" },
+        }}
+      >
+        Book a Consultation
+      </Button>
+      <Button
+        component={Link}
+        href="/products"
+        variant="outlined"
+        sx={{
+          ...BUTTON_SX,
+          color: "#fff",
+          bgcolor: "rgba(255,255,255,0.08)",
+          borderColor: "rgba(255,255,255,0.6)",
+          "&:hover": {
+            bgcolor: "rgba(255,255,255,0.16)",
+            borderColor: "#fff",
+            boxShadow: "none",
+          },
         }}
       >
         Explore Printers

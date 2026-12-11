@@ -411,7 +411,11 @@ export default function ContactPage() {
               </Typography>
             </Box>
             <Typography
+                component="a"
+                href="mailto:info@orangeotec.com"
               sx={{
+                  textDecoration: "none",
+                  "&:hover": { textDecoration: "underline" },
                 color: "#333",
                 fontFamily: "Inter, sans-serif",
                 fontSize: "14px",
@@ -454,7 +458,11 @@ export default function ContactPage() {
               </Typography>
             </Box>
             <Typography
+                component="a"
+                href="tel:+917486032990"
               sx={{
+                  textDecoration: "none",
+                  "&:hover": { textDecoration: "underline" },
                 color: "#333",
                 fontFamily: "Inter, sans-serif",
                 fontSize: "14px",

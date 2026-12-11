@@ -16,7 +16,8 @@ import { ProductProvider } from "@/data/ProductContext";
 import type { Product } from "@/data/product.types";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import FileDownloadOutlinedIcon from "@mui/icons-material/FileDownloadOutlined";
-import { Box, Button, CircularProgress, Typography } from "@mui/material";
+import BrochureGateButton from "@/components/BrochureGateButton";
+import { Box, Button, Typography } from "@mui/material";
 import Image from "next/image";
 import { useState } from "react";
 import { useConsultation } from "@/data/ConsultationContext";
@@ -24,7 +25,6 @@ import { useConsultation } from "@/data/ConsultationContext";
 export default function ProductDetails({ product }: { product: Product }) {
   const { openModal } = useConsultation();
   const [activeTab, setActiveTab] = useState(0);
-  const [downloading, setDownloading] = useState(false);
 
   // "Ideal for" is dropped entirely when a product has no ideal-application
   // cards (e.g. Rocket) — the tab would otherwise open onto a bare heading.
@@ -54,16 +54,6 @@ export default function ProductDetails({ product }: { product: Product }) {
     { label: "Production Capacity", content: <ProductionCapacity /> },
     { label: "Global Components", content: <GlobalComponents /> },
   ];
-
-  // The brochure downloads via a plain anchor link. On the deployed site
-  // (Netlify) the `public/_headers` + `netlify.toml` config sends these PDFs
-  // with `Content-Disposition: attachment`, which forces a download (iOS Safari
-  // shows a "Download" prompt) instead of opening/previewing the PDF. We just
-  // show a brief loading state on tap.
-  const handleDownloadClick = () => {
-    setDownloading(true);
-    window.setTimeout(() => setDownloading(false), 2500);
-  };
 
   return (
     <ProductProvider value={product}>
@@ -175,20 +165,11 @@ export default function ProductDetails({ product }: { product: Product }) {
             </Button>
 
             {product.resources.brochure.brochureUrl && (
-              <Button
+              <BrochureGateButton
                 variant="outlined"
-                component="a"
-                href={product.resources.brochure.brochureUrl}
-                download
-                onClick={handleDownloadClick}
-                disabled={downloading}
-                startIcon={
-                  downloading ? (
-                    <CircularProgress size={16} sx={{ color: "#111" }} />
-                  ) : (
-                    <FileDownloadOutlinedIcon sx={{ fontSize: "18px" }} />
-                  )
-                }
+                url={product.resources.brochure.brochureUrl}
+                product={product.name}
+                startIcon={<FileDownloadOutlinedIcon sx={{ fontSize: "18px" }} />}
                 sx={{
                   color: "#111",
                   bgcolor: "#fff",
@@ -211,11 +192,10 @@ export default function ProductDetails({ product }: { product: Product }) {
                     borderColor: "#111",
                     boxShadow: "none",
                   },
-                  "&.Mui-disabled": { color: "#111", opacity: 0.7 },
                 }}
               >
-                {downloading ? "Downloading..." : "Download Brochure"}
-              </Button>
+                Download Brochure
+              </BrochureGateButton>
             )}
           </Box>
         </Box>

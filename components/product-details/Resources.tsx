@@ -1,10 +1,10 @@
 "use client";
 
 import { useProduct } from "@/data/ProductContext";
-import { Box, Button, CircularProgress, Typography } from "@mui/material";
+import BrochureGateButton from "@/components/BrochureGateButton";
+import { Box, Typography } from "@mui/material";
 import dynamic from "next/dynamic";
 import Image from "next/image";
-import { useState } from "react";
 
 // pdf.js (used inside BrochureCover) references browser-only globals like
 // DOMMatrix, so it must never evaluate during SSR/prerender.
@@ -12,20 +12,9 @@ const BrochureCover = dynamic(() => import("./BrochureCover"), { ssr: false });
 
 export default function Resources() {
   const { resources, name } = useProduct();
-  const [downloading, setDownloading] = useState(false);
 
   // Hide the entire section when there's no downloadable PDF brochure.
   if (!resources.brochure.brochureUrl) return null;
-
-  // The brochure downloads via a plain anchor link. On the deployed site
-  // (Netlify) the `public/_headers` + `netlify.toml` config sends these PDFs
-  // with `Content-Disposition: attachment`, which forces a download (iOS Safari
-  // shows a "Download" prompt) instead of opening/previewing the PDF. We just
-  // show a brief loading state on tap.
-  const handleDownloadClick = () => {
-    setDownloading(true);
-    window.setTimeout(() => setDownloading(false), 2500);
-  };
 
   return (
     <Box
@@ -185,24 +174,12 @@ export default function Resources() {
                 {resources.brochure.desc}
               </Typography>
             </Box>
-            <Button
+            <BrochureGateButton
               variant="contained"
-              component="a"
-              href={resources.brochure.brochureUrl}
-              download
-              onClick={handleDownloadClick}
-              disabled={downloading}
+              url={resources.brochure.brochureUrl}
+              product={name}
               startIcon={
-                downloading ? (
-                  <CircularProgress size={16} sx={{ color: "#FFF" }} />
-                ) : (
-                  <Image
-                    src="/DownIcon.svg"
-                    alt="download"
-                    width={16}
-                    height={16}
-                  />
-                )
+                <Image src="/DownIcon.svg" alt="" width={16} height={16} />
               }
               sx={{
                 bgcolor: "#111",
@@ -217,11 +194,10 @@ export default function Resources() {
                 boxShadow: "none",
                 alignSelf: "flex-start",
                 "&:hover": { bgcolor: "#333", boxShadow: "none" },
-                "&.Mui-disabled": { bgcolor: "#111", color: "#FFF", opacity: 0.7 },
               }}
             >
-              {downloading ? "Downloading..." : "Download Brochure"}
-            </Button>
+              Download Brochure
+            </BrochureGateButton>
           </Box>
         </Box>
       </Box>

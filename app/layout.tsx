@@ -1,8 +1,11 @@
+import BrochureLeadModal from "@/components/BrochureLeadModal";
 import ConsultationModal from "@/components/ConsultationModal";
 import JsonLd from "@/components/JsonLd";
+import FloatingContact from "@/components/layout/FloatingContact";
 import Footer from "@/components/layout/Footer";
 import Navbar from "@/components/layout/Navbar";
 import SmoothScroll from "@/components/layout/SmoothScroll";
+import { BrochureProvider } from "@/data/BrochureContext";
 import { ConsultationProvider } from "@/data/ConsultationContext";
 import { allProductLinks } from "@/data/products";
 import { staticPageSeo } from "@/data/seo/pages";
@@ -52,10 +55,14 @@ export default function RootLayout({
         <AppRouterCacheProvider options={{ enableCssLayer: true }}>
           <SmoothScroll>
             <ConsultationProvider>
-              <Navbar />
-              <div style={{ paddingTop: "59px" }}>{children}</div>
-              <Footer productLinks={allProductLinks()} />
-              <ConsultationModal />
+              <BrochureProvider>
+                <Navbar />
+                <div style={{ paddingTop: "59px" }}>{children}</div>
+                <Footer productGroups={allProductLinks()} />
+                <ConsultationModal />
+                <BrochureLeadModal />
+                <FloatingContact />
+              </BrochureProvider>
             </ConsultationProvider>
           </SmoothScroll>
         </AppRouterCacheProvider>

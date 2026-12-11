@@ -263,7 +263,11 @@ const Footer = ({ productLinks }: FooterProps) => {
                 </Typography>
               </Box>
               <Typography
+                component="a"
+                href="mailto:info@orangeotec.com"
                 sx={{
+                  textDecoration: "none",
+                  "&:hover": { textDecoration: "underline" },
                   color: "#fff",
                   fontFamily: "Inter, sans-serif",
                   fontSize: "14px",
@@ -304,7 +308,11 @@ const Footer = ({ productLinks }: FooterProps) => {
                 </Typography>
               </Box>
               <Typography
+                component="a"
+                href="tel:+917486032990"
                 sx={{
+                  textDecoration: "none",
+                  "&:hover": { textDecoration: "underline" },
                   color: "#fff",
                   fontFamily: "Inter, sans-serif",
                   fontSize: "14px",

@@ -1,6 +1,7 @@
 import BrochureLeadModal from "@/components/BrochureLeadModal";
 import ConsultationModal from "@/components/ConsultationModal";
 import JsonLd from "@/components/JsonLd";
+import FloatingContact from "@/components/layout/FloatingContact";
 import Footer from "@/components/layout/Footer";
 import Navbar from "@/components/layout/Navbar";
 import SmoothScroll from "@/components/layout/SmoothScroll";
@@ -60,6 +61,7 @@ export default function RootLayout({
                 <Footer productLinks={allProductLinks()} />
                 <ConsultationModal />
                 <BrochureLeadModal />
+                <FloatingContact />
               </BrochureProvider>
             </ConsultationProvider>
           </SmoothScroll>

@@ -22,6 +22,8 @@ import { formatBlogDate } from "@/lib/sanity/format";
 import { getCoverImageAlt, getCoverImageUrl } from "@/lib/sanity/image";
 
 const GAP = 24;
+// Card cover height; the arrows sit on its vertical centre.
+const COVER_HEIGHT = 264;
 
 interface IndustryPresenceProps {
   newsPosts: BlogPostListItem[];
@@ -150,8 +152,10 @@ const IndustryPresence = ({ newsPosts }: IndustryPresenceProps) => {
           sx={{
             display: { xs: "none", md: "flex" },
             position: "absolute",
-            left: "-28px",
-            top: "108px",
+            // Beside the cards, not over them: there is room in the lg padding;
+            // at md they straddle the card edge.
+            left: { md: "-24px", lg: "-72px" },
+            top: `${COVER_HEIGHT / 2}px`,
             transform: "translateY(-50%)",
             zIndex: 2,
             bgcolor: "#FFF",
@@ -205,7 +209,7 @@ const IndustryPresence = ({ newsPosts }: IndustryPresenceProps) => {
                     component={Link}
                     href={articleHref}
                     sx={{
-                      height: "264px",
+                      height: `${COVER_HEIGHT}px`,
                       alignSelf: "stretch",
                       aspectRatio: "352 / 264.17",
                       position: "relative",
@@ -303,8 +307,10 @@ const IndustryPresence = ({ newsPosts }: IndustryPresenceProps) => {
           sx={{
             display: { xs: "none", md: "flex" },
             position: "absolute",
-            right: "-28px",
-            top: "108px",
+            // Beside the cards, not over them: there is room in the lg padding;
+            // at md they straddle the card edge.
+            right: { md: "-24px", lg: "-72px" },
+            top: `${COVER_HEIGHT / 2}px`,
             transform: "translateY(-50%)",
             zIndex: 2,
             bgcolor: "#FFF",

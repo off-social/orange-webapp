@@ -3,6 +3,7 @@
 import type { BlogPostListItem } from "@/data/blog.types";
 import { Box, Button, Grid, Typography } from "@mui/material";
 import Image from "next/image";
+import IndustryCards from "./IndustryCards";
 import { useState } from "react";
 import DrivingSustainablePrinting from "./DrivingSustainablePrinting";
 import HomeHero from "./HomeHero";
@@ -243,10 +244,10 @@ const Home = ({ newsPosts = [] }: { newsPosts?: BlogPostListItem[] }) => {
         <Box
           sx={{
             display: "flex",
-            padding: { xs: "48px 16px", md: "100px 168px" },
+            padding: { xs: "48px 16px", md: "100px 40px", lg: "100px 96px" },
             flexDirection: "column",
             alignItems: "center",
-            gap: { xs: "48px", md: "80px" },
+            gap: { xs: "32px", md: "64px" },
             alignSelf: "stretch",
           }}
         >
@@ -288,93 +289,8 @@ const Home = ({ newsPosts = [] }: { newsPosts?: BlogPostListItem[] }) => {
             </Typography>
           </Box>
 
-          {/* Industry rows */}
-          <Box
-            sx={{
-              display: "flex",
-              flexDirection: "column",
-              gap: { xs: "48px", md: "32px" },
-              width: "100%",
-              maxWidth: "1104px",
-              mx: "auto",
-            }}
-          >
-            {[
-              {
-                img: "/Textile-Industries1.webp",
-                title: "Textile Industries",
-                desc: "High-speed digital textile printing solutions engineered for vibrant, durable results across sublimation, direct-to-fabric, and pigment printing applications.",
-              },
-              {
-                img: "/Publication-Industries1.webp",
-                title: "Publication Industries",
-                desc: "Professional-grade printing systems delivering sharp, consistent quality for books, magazines, catalogues, and high-volume publication workflows.",
-              },
-              {
-                img: "/Label-Industries1.webp",
-                title: "Label Industries",
-                desc: "Precision digital label printers built for flexible packaging, product labels, and short-run specialty prints with exceptional colour accuracy.",
-              },
-            ].map((item, index) => (
-              <Box
-                key={index}
-                sx={{
-                  display: "flex",
-                  flexDirection: { xs: "column", md: "row" },
-                  alignItems: "center",
-                  justifyContent: "center",
-                  gap: { xs: "24px", md: "64px", lg: "100px" },
-                  width: "100%",
-                }}
-              >
-                {/* Left: Image */}
-                <Box
-                  sx={{
-                    flex: "0 0 auto",
-                    width: { xs: "100%", sm: "80%", md: "49%" },
-                    position: "relative",
-                    height: { xs: "240px", sm: "320px", md: "360px" },
-                  }}
-                >
-                  <Image
-                    src={item.img}
-                    alt={item.title}
-                    fill
-                    style={{ objectFit: "contain" }}
-                  />
-                </Box>
-
-                {/* Right: Text */}
-                <Box sx={{ flex: 1, textAlign: { xs: "center", md: "left" } }}>
-                  <Typography
-                    sx={{
-                      color: "#FFF",
-                      fontFamily: "Inter, sans-serif",
-                      fontSize: { xs: "24px", sm: "28px", md: "32px" },
-                      fontWeight: 500,
-                      lineHeight: { xs: "31.2px", sm: "36px", md: "41.6px" },
-                      letterSpacing: "-1px",
-                      mb: "8px",
-                    }}
-                  >
-                    {item.title}
-                  </Typography>
-                  <Typography
-                    sx={{
-                      color: "#707070",
-                      fontFamily: "Inter, sans-serif",
-                      fontSize: { xs: "12px", sm: "13px", md: "14px" },
-                      fontWeight: 500,
-                      lineHeight: { xs: "19.2px", md: "22.4px" },
-                      maxWidth: { xs: "100%", md: "444px" },
-                    }}
-                  >
-                    {item.desc}
-                  </Typography>
-                </Box>
-              </Box>
-            ))}
-          </Box>
+          {/* Industry cards: side by side on desktop, a swipeable row with arrows on smaller screens */}
+          <IndustryCards />
         </Box>
       </Grid>
 

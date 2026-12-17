@@ -17,16 +17,10 @@ type PreviewImage = {
   desc: string;
 };
 
-type RadoTab = {
-  label: string;
-  previewImage: PreviewImage[];
-};
-
 type BrandItem = {
   name: string;
   image: string;
   previewImage: PreviewImage[];
-  tabs?: RadoTab[];
 };
 
 const brands: BrandItem[] = [
@@ -59,6 +53,38 @@ const brands: BrandItem[] = [
         name: "SubPro II Industrial Sublimation Printer",
         desc: "Designed to Handle Demanding Production with Ease.",
       },
+      // Former Rado machines, now listed under Colorix.
+      {
+        src: "/AlphaII-colorix.webp",
+        name: "Alpha II Industrial Sublimation Printer",
+        desc: "Built for Continuous Production and Exceptional Transfer Quality.",
+      },
+      {
+        src: "/AlphaIII-colorix.webp",
+        name: "Alpha III Industrial Sublimation Printer",
+        desc: "Built for Maximum Output and Uninterrupted Production.",
+      },
+      {
+        src: "/Alpha15-colorix.webp",
+        name: "Alpha 15 Industrial Sublimation Printer",
+        desc: "Built for Ultra-High Production and Industrial-Grade Performance.",
+      },
+      {
+        src: "/Alpha16-colorix.webp",
+        name: "Alpha 16 Industrial Sublimation Printer",
+        desc: "Combining Power, Precision, and Production Efficiency.",
+      },
+      // FoilJet machines hidden for now.
+      // {
+      //   src: "/radoimg1.webp",
+      //   name: "FoilJet 8 Head Digital Printer",
+      //   desc: "Designed for High-Impact Effects and Superior Visual Appeal.",
+      // },
+      // {
+      //   src: "/radoimg2.webp",
+      //   name: "FoilJet 16 Head Digital Printer",
+      //   desc: "Designed for Large-Scale Printing with Consistent Results.",
+      // },
     ],
   },
   {
@@ -104,63 +130,6 @@ const brands: BrandItem[] = [
     ],
   },
   {
-    name: "Rado",
-    image: "/rado.webp",
-    previewImage: [],
-    tabs: [
-      {
-        label: "Alpha",
-        previewImage: [
-          {
-            src: "/radoimgAlpha1.webp",
-            name: "Alpha II Industrial Sublimation Printer",
-            desc: "Built for Continuous Production and Exceptional Transfer Quality.",
-          },
-          {
-            src: "/radoimgAlpha2.webp",
-            name: "Alpha III Industrial Sublimation Printer",
-            desc: "Built for Maximum Output and Uninterrupted Production.",
-          },
-          {
-            src: "/radoimgAlpha3.webp",
-            name: "Alpha 15 Industrial Sublimation Printer",
-            desc: "Built for Ultra-High Production and Industrial-Grade Performance.",
-          },
-          {
-            src: "/radoimgAlpha4.webp",
-            name: "Alpha 16 Industrial Sublimation Printer",
-            desc: "Combining Power, Precision, and Production Efficiency.",
-          },
-        ],
-      },
-      {
-        label: "Foil",
-        previewImage: [
-          {
-            src: "/radoimg1.webp",
-            name: "FoilJet 8 Head Digital Printer",
-            desc: "Designed for High-Impact Effects and Superior Visual Appeal.",
-          },
-          {
-            src: "/radoimg2.webp",
-            name: "FoilJet 16 Head Digital Printer",
-            desc: "Designed for Large-Scale Printing with Consistent Results.",
-          },
-        ],
-      },
-      // {
-      //   label: "Sub Pro",
-      //   previewImage: [
-      //     {
-      //       src: "/radoimgA1.webp",
-      //       name: "SubPro II Industrial Sublimation Printer",
-      //       desc: "Designed to Handle Demanding Production with Ease.",
-      //     },
-      //   ],
-      // },
-    ],
-  },
-  {
     name: "Pengda",
     image: "/pengda.webp",
     previewImage: [
@@ -194,35 +163,24 @@ const brands: BrandItem[] = [
   },
 ];
 
-const RADO_INDEX = 3;
 const FADE_ANIM = "fadeSlideUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards";
 
 export default function DigitalTextilePrinters() {
   const { openModal } = useConsultation();
   const [selected, setSelected] = useState(0);
   const [activeImg, setActiveImg] = useState(0);
-  const [radoTab, setRadoTab] = useState(0);
   const [hoveredBrand, setHoveredBrand] = useState<number | null>(null);
   const carouselRef = useRef<MachineImageCarouselHandle>(null);
 
   const handleBrandChange = (index: number) => {
     setSelected(index);
     setActiveImg(0);
-    setRadoTab(0);
   };
 
-  const handleRadoTabChange = (_: React.SyntheticEvent, newValue: number) => {
-    setRadoTab(newValue);
-    setActiveImg(0);
-  };
-
-  const activeImages =
-    selected === RADO_INDEX
-      ? (brands[RADO_INDEX].tabs?.[radoTab]?.previewImage ?? [])
-      : (brands[selected]?.previewImage ?? []);
+  const activeImages = brands[selected]?.previewImage ?? [];
 
   const currentImg = activeImages[activeImg];
-  const animKey = `${selected}-${radoTab}-${activeImg}`;
+  const animKey = `${selected}-${activeImg}`;
   // Enable "Know More" only for products that have a registered details page.
   const knowMoreDisabled =
     !currentImg || !hasProductPage(currentImg.name);
@@ -318,11 +276,7 @@ export default function DigitalTextilePrinters() {
               }}
             >
               <Image
-                src={
-                  brand.tabs
-                    ? (brand.tabs[0]?.previewImage[0]?.src ?? brand.image)
-                    : (brand.previewImage[0]?.src ?? brand.image)
-                }
+                src={brand.previewImage[0]?.src ?? brand.image}
                 alt={brand.name}
                 fill
                 style={{ objectFit: "contain" }}
@@ -351,58 +305,13 @@ export default function DigitalTextilePrinters() {
         ))}
       </Box>
 
-      {/* Rado Sub-tabs */}
-      {selected === RADO_INDEX && (
-        <Box
-          sx={{
-            display: "flex",
-            gap: "12px",
-            flexWrap: { xs: "nowrap", md: "wrap" },
-            justifyContent: "center",
-            overflowX: { xs: "auto", md: "visible" },
-            mt: 4,
-            px: { xs: 1, md: 0 },
-            scrollbarWidth: "none",
-            "&::-webkit-scrollbar": { display: "none" },
-          }}
-        >
-          {brands[RADO_INDEX].tabs?.map((tab, i) => (
-            <Button
-              key={i}
-              onClick={() => handleRadoTabChange({} as React.SyntheticEvent, i)}
-              sx={{
-                padding: "12px 24px",
-                borderRadius: "32px",
-                bgcolor: radoTab === i ? "#111" : "#FFF",
-                color: radoTab === i ? "#FFF" : "#333",
-                border: radoTab === i ? "1px solid #111" : "1px solid #E0E0E0",
-                textTransform: "none",
-                fontFamily: "Inter, sans-serif",
-                fontSize: "14px",
-                fontWeight: 500,
-                lineHeight: "22.4px",
-                whiteSpace: "nowrap",
-                flexShrink: 0,
-                boxShadow: "none",
-                "&:hover": {
-                  bgcolor: radoTab === i ? "#333" : "#f5f5f5",
-                  boxShadow: "none",
-                },
-              }}
-            >
-              {tab.label}
-            </Button>
-          ))}
-        </Box>
-      )}
-
       {/* Carousel */}
       {activeImages.length > 0 && (
         <Box sx={{ width: "100%", mt: 5 }}>
           <MachineImageCarousel
             ref={carouselRef}
             images={activeImages}
-            resetKey={`${selected}-${radoTab}`}
+            resetKey={`${selected}`}
             onActiveIndexChange={setActiveImg}
           />
         </Box>

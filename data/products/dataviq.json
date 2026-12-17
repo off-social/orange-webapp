@@ -1,0 +1,260 @@
+{
+  "slug": "dataviq-variable-data-printing-machine",
+  "name": "DataviQ",
+  "tagline": "Industrial Variable Data Inkjet Printer",
+  "heroImage": {
+    "desktop": "/DataviQ-hero.webp",
+    "mobile": "/DataviQ-hero.webp",
+    "alt": "DataviQ industrial variable data inkjet printer by Colorix"
+  },
+  "sidebar": {
+    "bullets": [
+      "Konica Minolta / Epson / Ricoh / Kyocera printheads",
+      "50–200 m/min",
+      "360–1200 dpi"
+    ]
+  },
+  "keySpecification": {
+    "description": "Printheads, ink and print width are configured around your substrate and application. *Final specifications depend on the selected printhead, ink, substrate and system configuration. Please confirm before ordering.",
+    "rows": [
+      [
+        { "label": "Print Heads", "value": "Konica Minolta / Epson / Ricoh / Kyocera*" },
+        { "label": "No. of Heads", "value": "1–5 (one head as standard)*" }
+      ],
+      [
+        { "label": "Printing Technology", "value": "Piezoelectric Drop-on-Demand Inkjet" },
+        { "label": "Printing Speed", "value": "50–200 m/min*" }
+      ],
+      [
+        { "label": "Resolution", "value": "360–1200 dpi horizontal* (600 dpi standard)" },
+        { "label": "Printing Width", "value": "54.1–271 mm*" }
+      ],
+      [
+        { "label": "Print Module Width", "value": "33–108 mm per module*" },
+        { "label": "Drop Volume", "value": "3.5–30 pL* (5 pL standard)" }
+      ],
+      [
+        { "label": "Jetting Direction", "value": "Downward / side-facing*" },
+        { "label": "Colour Options", "value": "Black / spot colour / CMYK, application-dependent*" }
+      ],
+      [
+        { "label": "Print Media", "value": "Uncoated paper, carton, corrugated board; coated papers and films with compatible inks and testing*" },
+        { "label": "File Input", "value": "CSV, XLS, JPEG, TIFF, BMP, TXT; PDF optional*" }
+      ],
+      [
+        { "label": "Integration", "value": "Inline on flexo / offset press or standalone roll-to-roll*" },
+        { "label": "Operating Conditions", "value": "18–30 °C, 40–60% RH*" }
+      ],
+      [
+        { "label": "Electrical", "value": "100–240 V AC, 50/60 Hz*; final load depends on system build" }
+      ]
+    ]
+  },
+  "inkCompatibility": {
+    "description": "Ink is chosen to suit your printhead and substrate, and media suitability is confirmed through testing before installation.",
+    "inkTypes": [
+      { "name": "Ink Types", "fabrics": "Aqueous (water-based) / UV LED-curable*" },
+      { "name": "Ink Colours", "fabrics": "Black, spot colour or CMYK*" },
+      { "name": "Ink Supply & Control", "fabrics": "Degassing, heating, pressure / flow control; circulation on applicable configurations*" },
+      { "name": "Ink Tank Capacity", "fabrics": "2–20 L (configuration-dependent)*" },
+      { "name": "Drying / Curing", "fabrics": "Matched to the ink and application" }
+    ],
+    "colors": [
+      { "name": "Black", "short": "K", "hex": "#111111" },
+      { "name": "Cyan", "short": "C", "hex": "#28BEFE" },
+      { "name": "Magenta", "short": "M", "hex": "#FB2680" },
+      { "name": "Yellow", "short": "Y", "hex": "#FEE622" },
+      { "name": "Spot", "short": "S", "hex": "#FC7017" }
+    ]
+  },
+  "features": {
+    "description": "Configured around your substrate, data and press, so every print carries its own information at production speed.",
+    "items": [
+      {
+        "icon": "/AdvancedIcon.svg",
+        "title": "Configurable printhead arrangement",
+        "desc": "One head comes as standard and up to five can be added, taking the printing width from about 54 mm to about 271 mm."
+      },
+      {
+        "icon": "/Proprietaryvisionsystem.svg",
+        "title": "Every kind of variable data",
+        "desc": "Prints variable text, serial numbers, barcodes, QR / 2D codes and graphics."
+      },
+      {
+        "icon": "/Professional-color-management.svg",
+        "title": "Data straight from your file",
+        "desc": "Data changes print to print, pulled line by line from CSV, XLS, TXT or image files, with PDF as an option."
+      },
+      {
+        "icon": "/Precision-ink-mixing.svg",
+        "title": "Aqueous or UV LED-curable ink",
+        "desc": "Choice of aqueous or UV LED-curable ink by application, in black, spot colour or CMYK."
+      },
+      {
+        "icon": "/Energy-efficient-design.svg",
+        "title": "Drying or UV curing matched to the job",
+        "desc": "Drying or UV curing fixes the print before rewind, matched to the ink and application."
+      },
+      {
+        "icon": "/One-touch-maintenance.svg",
+        "title": "Retrofits on flexo and offset presses",
+        "desc": "Mount DataviQ on a compatible flexo or offset press to add variable data in a single pass."
+      },
+      {
+        "icon": "/AdvancedIcon.svg",
+        "title": "Standalone roll-to-roll option",
+        "desc": "A standalone line that adds variable data to blank or pre-printed rolls, independent of your main press."
+      },
+      {
+        "icon": "/Proprietaryvisionsystem.svg",
+        "title": "Optional inline code verification",
+        "desc": "Catch unreadable codes before they reach your customer (subject to configuration)."
+      }
+    ]
+  },
+  "idealFor": {
+    "title": "Ideal for Production",
+    "description": "Built for jobs where every label, carton, ticket or tag needs its own data.",
+    "fabrics": [
+      {
+        "title": "Pharma & Nutraceutical Labels",
+        "desc": "Batch, MFG, EXP, MRP and serialised QR codes printed on labels as the web runs."
+      },
+      {
+        "title": "Cartons & Packs",
+        "desc": "Unique codes and regulatory data on cartons and folding boxes without new plates."
+      },
+      {
+        "title": "Tickets, Passes & Coupons",
+        "desc": "Event tickets, passes and promo codes, each one different."
+      },
+      {
+        "title": "Security & Brand Protection",
+        "desc": "Unique codes on security labels for anti-counterfeiting and track & trace."
+      },
+      {
+        "title": "Cosmetics & Personal Care",
+        "desc": "Batch data and scannable QR codes that link each pack to its own product record."
+      },
+      {
+        "title": "Tags & Corrugated Board",
+        "desc": "Serial numbers, barcodes and text on tags and shipping board."
+      }
+    ]
+  },
+  "productionCapacity": {
+    "description": "Printing speed depends on the selected print mode and configuration.",
+    "maxSpeed": 200,
+    "regularMode": [
+      { "res": "Print-mode dependent", "pass": "Inline / roll-to-roll", "speed": 200, "label": "50–200 m/min" }
+    ],
+    "notes": [
+      "Running length per hour: 3,000–12,000 metres*",
+      "Print width: 54.1–271 mm, scalable by adding heads*"
+    ]
+  },
+  "globalComponents": {
+    "description": "Industrial printheads and ink delivery, designed and built by Orange O Tec in Surat, Gujarat.",
+    "largeCard": {
+      "title": "Konica Minolta / Epson / Ricoh / Kyocera",
+      "desc": "Industrial printheads, selected for your application"
+    },
+    "smallCards": [
+      {
+        "title": "Piezoelectric Drop-on-Demand",
+        "desc": "Inkjet technology that fires ink only where each print needs it"
+      },
+      {
+        "title": "Ink Delivery System",
+        "desc": "Degassing, heating and pressure / flow control"
+      },
+      {
+        "title": "Made in India",
+        "desc": "Designed and built by Orange O Tec in Surat, Gujarat"
+      }
+    ]
+  },
+  "resources": {
+    "heading": "Resources",
+    "description": "Access product videos, brochures, and technical information to explore the full capabilities of DataviQ",
+    "brochure": {
+      "title": "Product Brochure",
+      "desc": "Full technical specifications, printhead and ink options, and integration details for DataviQ."
+    }
+  },
+  "showcase": {
+    "keySpecificationOnly": true,
+    "heading": "Every Print. Uniquely Coded.",
+    "description": "DataviQ is a high-speed industrial inkjet system that prints variable text, serial numbers, barcodes, QR codes and graphics, with different data on every print. Mount it on your existing flexo or offset press, or run it as a standalone roll-to-roll line. Printheads, ink and print width are configured around your substrate and application, so you get sharp, scannable codes at production speed without changing a single plate."
+  },
+  "seoContent": {
+    "sections": [
+      {
+        "type": "text",
+        "heading": "How DataviQ Works",
+        "paragraphs": [
+          "Conventional flexo and offset printing need a plate for every design, so the same image repeats on every label. That works for artwork, not for data. A batch number, an expiry date or a unique QR code would mean a new plate for every print.",
+          "DataviQ removes the plate from the data. Its piezoelectric drop-on-demand heads fire ink only where each print needs it, pulling the content line by line from your data file (CSV, XLS, TXT or image files). The web runs through your press or the DataviQ roll-to-roll line, the heads stay synchronised with the material, and drying or UV curing fixes the print before rewind. Each label, ticket or carton leaves the line with its own information."
+        ]
+      },
+      {
+        "type": "table",
+        "heading": "What DataviQ Means for Your Production",
+        "columns": ["Feature", "Business Impact"],
+        "rows": [
+          ["Retrofit on flexo / offset press", "Add variable data to the press you already own; no second pass or new line needed"],
+          ["50–200 m/min printing speed", "Coding keeps pace with production instead of slowing it down"],
+          ["600 dpi, 5 pL standard drops", "Small text, barcodes and 2D codes that print sharp and scan reliably"],
+          ["1–5 heads, 54–271 mm width", "Start with one head and scale up as jobs get wider"],
+          ["Data straight from file", "No plates for data, so every print can carry a unique number or code"],
+          ["Aqueous or UV LED ink", "Right ink for paper, carton, board or film"],
+          ["Optional code verification", "Catch unreadable codes before they reach your customer"],
+          ["85+ service engineers across India", "Faster installation, training and on-site support"]
+        ]
+      },
+      {
+        "type": "text",
+        "heading": "Three Ways DataviQ Adds Value to Your Line",
+        "paragraphs": [
+          {
+            "list": [
+              "DataviQ On-Flexo: Add variable-data printing to a compatible flexo press with suitable integration. Labels come off the press already carrying batch numbers, dates and QR codes, in a single pass.",
+              "DataviQ On-Offset: Print variable information on a compatible offset press with coordinated controls. Ideal for cartons, tickets and commercial work that needs unique data on every sheet.",
+              "DataviQ Roll-to-Roll (R2R): A standalone line that adds variable data to blank or pre-printed rolls. Web transport, drying or curing and data handling are configured for the system, so coding runs independently of your main press."
+            ],
+            "footnote": "Every set-up is modular: start with the printing width and production requirement, then pick the printhead arrangement that suits the job."
+          }
+        ]
+      },
+      {
+        "type": "qa",
+        "heading": "Buyer's Questions, Answered",
+        "items": [
+          { "q": "Can DataviQ work with my existing press?", "a": "Yes. DataviQ can be mounted on compatible flexo or offset presses. Mechanical mounting, web synchronisation and electrical interfaces are specified for each installation." },
+          { "q": "What kind of data can it print?", "a": "Variable text, serial numbers, barcodes, QR codes, graphics and personalised information. Data is imported from CSV, XLS, TXT or image files, with PDF as an option." },
+          { "q": "How wide can it print?", "a": "One head comes as standard, and up to five heads can be added. That takes the printing width from about 54 mm to about 271 mm." },
+          { "q": "Will it work on my material?", "a": "DataviQ prints on uncoated paper, carton and corrugated board. Coated papers and films can be printed with compatible inks after testing. Send us your substrate and we will run a trial print." }
+        ]
+      }
+    ],
+    "faq": {
+      "heading": "Frequently Asked Questions",
+      "items": [
+        { "q": "What is DataviQ?", "a": "DataviQ is an industrial inkjet system by Colorix, an Orange O Tec company, for printing variable data such as serial numbers, barcodes, QR codes and personalised content." },
+        { "q": "What is the maximum printing speed?", "a": "DataviQ prints at 50–200 m/min, depending on the selected print mode and configuration." },
+        { "q": "Which printheads does DataviQ use?", "a": "DataviQ can be configured with Konica Minolta, Epson, Ricoh or Kyocera printheads, selected for your application." },
+        { "q": "What inks can it use?", "a": "Aqueous (water-based) or UV LED-curable inks, in black, spot colour or CMYK, depending on the printhead and substrate." },
+        { "q": "Do I need a new press to use DataviQ?", "a": "No. DataviQ can be added to a compatible flexo or offset press, or supplied as a standalone roll-to-roll line." },
+        { "q": "Can DataviQ verify the printed codes?", "a": "Optional code verification is available, subject to system configuration." },
+        { "q": "What is the price of the DataviQ machine?", "a": "Price depends on the number of heads, ink system and integration type. Contact our team with your substrate, data and press details for a quotation." },
+        { "q": "Do you provide installation and service support?", "a": "Yes. DataviQ is built by Orange O Tec in Surat and backed by 85+ service engineers across India, covering installation, operator training, on-site service and spares." }
+      ]
+    }
+  },
+  "contactCTA": {
+    "headingTop": "Ready to unlock",
+    "headingBottom": "Variable data on every print?",
+    "description": "Send us your substrate, your data and your press details. We will recommend the right DataviQ configuration and run a trial print.",
+    "phone": "+91 74900 43336"
+  }
+}

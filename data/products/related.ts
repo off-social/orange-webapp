@@ -24,6 +24,7 @@ const FAMILIES: string[][] = [
   // Label + publication
   [
     "jetixlab-hybrid-digital-label-printer",
+    "dataviq-variable-data-printing-machine",
     "vividpress-e-digital-inkjet-printing-machine",
   ],
 ];

@@ -30,6 +30,8 @@ var REDIRECTS = {
     "/product-details/rocket-single-pass-digital-textile-printer/",
   "/product-details/jetixlab/":
     "/product-details/jetixlab-hybrid-digital-label-printer/",
+  "/product-details/dataviq/":
+    "/product-details/dataviq-variable-data-printing-machine/",
   "/product-details/mas-vertical/":
     "/product-details/mas-vertical-double-sided-digital-textile-printer/",
   "/product-details/vividpress-e/":

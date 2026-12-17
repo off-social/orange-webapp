@@ -87,6 +87,19 @@ export const productSeo = {
     keywords: "label printers",
     path: "/product-details/jetixlab-hybrid-digital-label-printer/",
   },
+  "dataviq-variable-data-printing-machine": {
+    title: "DataviQ Industrial Variable Data Inkjet Printer | Orange O Tec",
+    description:
+      "DataviQ prints serial numbers, barcodes, QR codes and personalised data at 50–200 m/min. Retrofit on flexo or offset presses, or run standalone roll-to-roll. Made in India.",
+    keywords: [
+      "variable data printing machine",
+      "VDP inkjet printer",
+      "QR code printing machine",
+      "serial number printing",
+      "barcode printing on labels",
+    ],
+    path: "/product-details/dataviq-variable-data-printing-machine/",
+  },
   "foiljet-8": {
     title: "Industrial Sublimation Printer for Textile Production",
     description:

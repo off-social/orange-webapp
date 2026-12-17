@@ -42,6 +42,38 @@ const BRANDS: Brand[] = [
         name: "SubPro II Industrial Sublimation Printer",
         desc: "Designed to Handle Demanding Production with Ease.",
       },
+      // Former Rado machines, now listed under Colorix.
+      // FoilJet machines hidden from the home carousel for now.
+      // {
+      //   src: "/radoimg1.webp",
+      //   name: "FoilJet 8 Head Digital Printer",
+      //   desc: "Designed for High-Impact Effects and Superior Visual Appeal.",
+      // },
+      // {
+      //   src: "/radoimg2.webp",
+      //   name: "FoilJet 16 Head Digital Printer",
+      //   desc: "Designed for Large-Scale Printing with Consistent Results.",
+      // },
+      {
+        src: "/AlphaII-colorix.webp",
+        name: "Alpha II Industrial Sublimation Printer",
+        desc: "Built for Continuous Production and Exceptional Transfer Quality.",
+      },
+      {
+        src: "/AlphaIII-colorix.webp",
+        name: "Alpha III Industrial Sublimation Printer",
+        desc: "Built for Maximum Output and Uninterrupted Production.",
+      },
+      {
+        src: "/Alpha15-colorix.webp",
+        name: "Alpha 15 Industrial Sublimation Printer",
+        desc: "Built for Ultra-High Production and Industrial-Grade Performance.",
+      },
+      {
+        src: "/Alpha16-colorix.webp",
+        name: "Alpha 16 Industrial Sublimation Printer",
+        desc: "Combining Power, Precision, and Production Efficiency.",
+      },
     ],
   },
   {
@@ -83,42 +115,6 @@ const BRANDS: Brand[] = [
         src: "/MAS1.webp",
         name: "MAS Twelve",
         desc: "Designed for Continuous Industrial Production.",
-      },
-    ],
-  },
-  {
-    name: "Rado",
-    image: "/rado.webp",
-    products: [
-      {
-        src: "/radoimg1.webp",
-        name: "FoilJet 8 Head Digital Printer",
-        desc: "Designed for High-Impact Effects and Superior Visual Appeal.",
-      },
-      {
-        src: "/radoimg2.webp",
-        name: "FoilJet 16 Head Digital Printer",
-        desc: "Designed for Large-Scale Printing with Consistent Results.",
-      },
-      {
-        src: "/radoimgAlpha1.webp",
-        name: "Alpha II Industrial Sublimation Printer",
-        desc: "Built for Continuous Production and Exceptional Transfer Quality.",
-      },
-      {
-        src: "/radoimgAlpha2.webp",
-        name: "Alpha III Industrial Sublimation Printer",
-        desc: "Built for Maximum Output and Uninterrupted Production.",
-      },
-      {
-        src: "/radoimgAlpha3.webp",
-        name: "Alpha 15 Industrial Sublimation Printer",
-        desc: "Built for Ultra-High Production and Industrial-Grade Performance.",
-      },
-      {
-        src: "/radoimgAlpha4.webp",
-        name: "Alpha 16 Industrial Sublimation Printer",
-        desc: "Combining Power, Precision, and Production Efficiency.",
       },
     ],
   },
@@ -205,11 +201,17 @@ const TextilePrinting = () => {
     return () => mq.removeEventListener("change", update);
   }, []);
 
+  // Distance from one slide to the next (slide width + gap). Measured from the
+  // DOM rather than scrollWidth / count: scrollWidth also includes the strip's
+  // side padding, which inflated the width and made the last slides report
+  // the previous machine's name.
   const getSlideWidth = () => {
     const el = scrollRef.current;
     if (!el || el.children.length === 0) return 0;
-    // divide by the actual rendered slide count (includes clones on mobile)
-    return el.scrollWidth / el.children.length;
+    const first = el.children[0] as HTMLElement;
+    if (el.children.length === 1) return first.offsetWidth;
+    const second = el.children[1] as HTMLElement;
+    return second.offsetLeft - first.offsetLeft;
   };
 
   const scrollToIndex = (index: number) => {

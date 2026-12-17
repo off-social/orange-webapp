@@ -103,12 +103,17 @@ const MachineImageCarousel = forwardRef<
   const activeImgRef = useRef(0);
   const autoplayPausedRef = useRef(false);
 
-  // Per-slide pitch, derived from the actually-rendered children (which include
-  // the clones on mobile) so the math stays correct in every mode.
+  // Per-slide pitch (slide width + gap), measured between the first two
+  // rendered children. Not scrollWidth / count: scrollWidth also includes the
+  // strip's side padding, which inflated the pitch and made the last slides
+  // report the previous machine's name.
   const getSlideWidth = () => {
     const el = scrollRef.current;
     if (!el || el.children.length === 0) return 0;
-    return el.scrollWidth / el.children.length;
+    const first = el.children[0] as HTMLElement;
+    if (el.children.length === 1) return first.offsetWidth;
+    const second = el.children[1] as HTMLElement;
+    return second.offsetLeft - first.offsetLeft;
   };
 
   const scrollToIndex = (index: number) => {

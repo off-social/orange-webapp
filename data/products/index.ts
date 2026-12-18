@@ -4,6 +4,7 @@ import alpha16 from "./alpha-16.json";
 import alphaII from "./alpha-ii.json";
 import alphaIII from "./alpha-iii.json";
 import hyperJet from "./carpet-printing-machine.json";
+import dataviQ from "./dataviq.json";
 import fabPro1i from "./fabpro-1i.json";
 import fabPro2i from "./fabpro-2i.json";
 import foilJet8 from "./foiljet-8.json";
@@ -53,6 +54,7 @@ export const products: Record<string, Product> = {
   "subpro-ii": subProII as Product,
   pengda: pengda as Product,
   "jetixlab-hybrid-digital-label-printer": jetixLab as Product,
+  "dataviq-variable-data-printing-machine": dataviQ as Product,
   "vividpress-e-digital-inkjet-printing-machine": vividPressE as Product,
   "mas-vertical-double-sided-digital-textile-printer": masVertical as Product,
   "mas-twelve": masTwelve as Product,
@@ -70,6 +72,8 @@ const SLUG_OVERRIDES: Record<string, string> = {
   "hyper-jet": "carpet-printing-machine",
   "mas-vertical": "mas-vertical-double-sided-digital-textile-printer",
   jetixlab: "jetixlab-hybrid-digital-label-printer",
+  dataviq: "dataviq-variable-data-printing-machine",
+  "dataviq-industrial-variable-data": "dataviq-variable-data-printing-machine",
   k24: "k24-head-digital-textile-printer",
   k32: "k32-head-digital-textile-printer",
   k64: "64-head-digital-textile-printer",
@@ -180,7 +184,10 @@ export type ProductLink = { name: string; href: string };
 export type ProductLinkGroup = { title: string; links: ProductLink[] };
 
 /** Registry slugs that are not textile printers, by the group they sit in. */
-const LABEL_SLUGS = new Set(["jetixlab-hybrid-digital-label-printer"]);
+const LABEL_SLUGS = new Set([
+  "jetixlab-hybrid-digital-label-printer",
+  "dataviq-variable-data-printing-machine",
+]);
 const PUBLICATION_SLUGS = new Set([
   "vividpress-e-digital-inkjet-printing-machine",
 ]);

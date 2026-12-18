@@ -17,6 +17,7 @@ const CATEGORY_BY_SLUG: Record<string, string> = {
   pengda: "Rotary Sublimation Transfer Machine",
   "carpet-printing-machine": "Carpet Printing Machine",
   "jetixlab-hybrid-digital-label-printer": "Digital Label Printer",
+  "dataviq-variable-data-printing-machine": "Variable Data Inkjet Printer",
   "vividpress-e-digital-inkjet-printing-machine": "Digital Inkjet Printing Press",
   found: "Textile Processing Machine",
   "beifa-bf1778-digital-steamer": "Digital Textile Steamer",

@@ -85,11 +85,13 @@ function Paragraph({ children }: { children: string }) {
 
 /** Questions are H3s under an H2 block; under an H3 they stay plain text. */
 function QAList({ items, level }: { items: QA[]; level: 2 | 3 }) {
+  // One row of cards up to three; four would be too narrow, so they go 2 × 2.
+  const columns = items.length === 4 ? 2 : items.length;
   return (
     <Box
       sx={{
         display: "grid",
-        gridTemplateColumns: { xs: "1fr", md: `repeat(${items.length}, 1fr)` },
+        gridTemplateColumns: { xs: "1fr", md: `repeat(${columns}, 1fr)` },
         gap: { xs: "12px", md: "24px" },
         width: "100%",
       }}

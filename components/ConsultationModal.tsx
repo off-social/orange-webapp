@@ -42,6 +42,7 @@ const PRINTERS = [
   "SubPro II",
   "Pengda 1000DIA",
   "JetixLab",
+  "DataviQ",
   "VividPress-E",
   "MAS Digital Textile Printer",
   "MAS Vertical",

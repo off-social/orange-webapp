@@ -1,6 +1,7 @@
 "use client";
 
-import { productHref } from "@/data/products";
+import { hasProductPage, productHref } from "@/data/products";
+import ArrowBackIcon from "@mui/icons-material/ArrowBack";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import { Box, Button, Typography } from "@mui/material";
 import Image from "next/image";
@@ -16,19 +17,40 @@ const PRODUCTS: Product[] = [
     name: "JetixLab Industrial Digital Label Printer",
     desc: "Delivering Precision, Flexibility, and Consistent Output.",
   },
+  {
+    src: "/DataviQ-hero.webp",
+    name: "DataviQ Industrial Variable Data Inkjet Printer",
+    desc: "Transforming Data into Print.",
+  },
 ];
 
 const FADE_ANIM = "fadeSlideUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards";
 
+// Same arrow buttons as the Textile Printing carousel.
 const NAV_BTN_SX = {
-  minWidth: { xs: "36px", md: "48px" },
-  width: { xs: "36px", md: "48px" },
-  height: { xs: "36px", md: "48px" },
+  minWidth: { xs: "44px", md: "52px" },
+  width: { xs: "44px", md: "52px" },
+  height: { xs: "44px", md: "52px" },
   borderRadius: "100px",
-  border: "1px solid #e0e0e0",
+  border: "1px solid #e8e8e8",
   color: "#111",
   bgcolor: "#fff",
-  "&:hover": { border: "1px solid #111", bgcolor: "#f5f5f5" },
+  boxShadow: "0 4px 16px rgba(0,0,0,0.12)",
+  transition: "all 0.2s ease",
+  "&:hover": {
+    border: "1px solid #F6891F",
+    bgcolor: "#F6891F",
+    color: "#fff",
+    boxShadow: "0 6px 20px rgba(246,137,31,0.35)",
+    transform: "translateY(-50%) scale(1.08)",
+  },
+  "&.Mui-disabled": {
+    border: "1px solid #ededed",
+    color: "#cfcfcf",
+    bgcolor: "#fff",
+    boxShadow: "none",
+    opacity: 0.6,
+  },
 };
 
 const LabelPrinting = () => {
@@ -36,9 +58,15 @@ const LabelPrinting = () => {
   const [activeImg, setActiveImg] = useState(0);
   const scrollRef = useRef<HTMLDivElement>(null);
 
+  // Distance from one slide to the next (slide width + gap), measured from the
+  // DOM: scrollWidth / count would include the strip's side padding.
   const getSlideWidth = () => {
     const el = scrollRef.current;
-    return el ? el.scrollWidth / PRODUCTS.length : 0;
+    if (!el || el.children.length === 0) return 0;
+    const first = el.children[0] as HTMLElement;
+    if (el.children.length === 1) return first.offsetWidth;
+    const second = el.children[1] as HTMLElement;
+    return second.offsetLeft - first.offsetLeft;
   };
 
   const scrollToIndex = (index: number) => {
@@ -56,9 +84,11 @@ const LabelPrinting = () => {
 
   const currentProduct = PRODUCTS[activeImg];
   const animKey = `label-${activeImg}`;
+  // "Know More" stays disabled until the product has a details page.
+  const knowMoreDisabled = !hasProductPage(currentProduct.name);
 
   return (
-    <Box sx={{ width: "100%", overflow: "hidden" }}>
+    <Box sx={{ width: "100%" }}>
       <style>{`
         @keyframes fadeSlideUp {
           from { opacity: 0; transform: translateY(8px); }
@@ -66,22 +96,32 @@ const LabelPrinting = () => {
         }
       `}</style>
 
-      {/* Product Image Carousel */}
-      <Box sx={{ width: "100%", mt: 2, position: "relative" }}>
+      {/* Product Image Carousel — full-bleed so the next machine peeks past
+          the section's padding, same as the Textile Printing carousel. */}
+      <Box
+        sx={{
+          position: "relative",
+          mt: 2,
+          width: { xs: "100%", sm: "100vw" },
+          left: { sm: "50%" },
+          ml: { sm: "-50vw" },
+        }}
+      >
         {PRODUCTS.length > 1 && (
           <Button
             onClick={() => scrollToIndex(Math.max(0, activeImg - 1))}
+            disabled={activeImg === 0}
             sx={{
               ...NAV_BTN_SX,
               display: { xs: "none", md: "flex" },
               position: "absolute",
-              left: "24px",
+              left: { md: "192px" },
               top: "50%",
               transform: "translateY(-50%)",
               zIndex: 2,
             }}
           >
-            ←
+            <ArrowBackIcon sx={{ fontSize: "20px" }} />
           </Button>
         )}
 
@@ -92,7 +132,7 @@ const LabelPrinting = () => {
             display: "flex",
             alignItems: "center",
             gap: { xs: "5%", sm: "8%", md: "20%" },
-            px: { xs: "8vw", sm: "10vw", md: "20vw" },
+            px: { xs: "8vw", sm: "17.5vw", md: "22.5vw" },
             width: "100%",
             overflowX: "scroll",
             overflowY: "hidden",
@@ -138,17 +178,18 @@ const LabelPrinting = () => {
             onClick={() =>
               scrollToIndex(Math.min(PRODUCTS.length - 1, activeImg + 1))
             }
+            disabled={activeImg === PRODUCTS.length - 1}
             sx={{
               ...NAV_BTN_SX,
               display: { xs: "none", md: "flex" },
               position: "absolute",
-              right: "24px",
+              right: { md: "192px" },
               top: "50%",
               transform: "translateY(-50%)",
               zIndex: 2,
             }}
           >
-            →
+            <ArrowForwardIcon sx={{ fontSize: "20px" }} />
           </Button>
         )}
       </Box>
@@ -206,8 +247,10 @@ const LabelPrinting = () => {
       >
         <Button
           variant="outlined"
-          component={Link}
-          href={productHref(currentProduct.name)}
+          disabled={knowMoreDisabled}
+          {...(knowMoreDisabled
+            ? {}
+            : { component: Link, href: productHref(currentProduct.name) })}
           sx={{
             color: "#111",
             bgcolor: "#fff",
@@ -224,6 +267,11 @@ const LabelPrinting = () => {
             whiteSpace: "nowrap",
             width: { xs: "auto", md: "200px" },
             "&:hover": { bgcolor: "#f5f5f5", boxShadow: "none" },
+            "&.Mui-disabled": {
+              color: "#bdbdbd",
+              borderColor: "#e0e0e0",
+              bgcolor: "#fff",
+            },
           }}
         >
           Know More

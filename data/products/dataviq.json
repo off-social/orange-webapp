@@ -179,7 +179,9 @@
     "description": "Access product videos, brochures, and technical information to explore the full capabilities of DataviQ",
     "brochure": {
       "title": "Product Brochure",
-      "desc": "Full technical specifications, printhead and ink options, and integration details for DataviQ."
+      "desc": "Full technical specifications, printhead and ink options, and integration details for DataviQ.",
+      "coverImage": "/brochures/DataviQ-cover.webp",
+      "brochureUrl": "/brochures/DataviQ.pdf"
     }
   },
   "showcase": {

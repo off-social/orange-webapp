@@ -213,8 +213,8 @@ const Home = ({ newsPosts = [] }: { newsPosts?: BlogPostListItem[] }) => {
           {/* Full-width printer image */}
           <Box sx={{ width: "100%", lineHeight: 0 }}>
             <Image
-              src="/ExceptionalQuality-PositionPro-Marble.webp"
-              alt="Colorix Position Pro digital textile printer printing a marble design, with an operator at the control panel"
+              src="/ExceptionalQuality-PositionPro2i-Technician.webp"
+              alt="Colorix Position Pro 2i digital textile printer printing a marble design, with a technician at the control panel"
               width={1877}
               height={838}
               style={{

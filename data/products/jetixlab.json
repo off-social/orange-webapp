@@ -190,7 +190,8 @@
     "brochure": {
       "title": "Product Brochure",
       "desc": "Full technical specifications, substrate compatibility details, ink configuration options, modular design overview, and installation requirements for the JetixLab.",
-      "coverImage": "/ProductBrochure.webp"
+      "coverImage": "/brochures/JetixLab-cover.webp",
+      "brochureUrl": "/brochures/JetixLab.pdf"
     }
   },
   "showcase": {

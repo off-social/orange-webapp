@@ -117,26 +117,32 @@
     "description": "Built for jobs where every label, carton, ticket or tag needs its own data.",
     "fabrics": [
       {
+        "image": "/dataviq/ideal-pharma-labels.webp",
         "title": "Pharma & Nutraceutical Labels",
         "desc": "Batch, MFG, EXP, MRP and serialised QR codes printed on labels as the web runs."
       },
       {
+        "image": "/dataviq/ideal-cartons-packs.webp",
         "title": "Cartons & Packs",
         "desc": "Unique codes and regulatory data on cartons and folding boxes without new plates."
       },
       {
+        "image": "/dataviq/ideal-tickets-passes.webp",
         "title": "Tickets, Passes & Coupons",
         "desc": "Event tickets, passes and promo codes, each one different."
       },
       {
+        "image": "/dataviq/ideal-security-seals.webp",
         "title": "Security & Brand Protection",
         "desc": "Unique codes on security labels for anti-counterfeiting and track & trace."
       },
       {
+        "image": "/dataviq/ideal-cosmetics.webp",
         "title": "Cosmetics & Personal Care",
         "desc": "Batch data and scannable QR codes that link each pack to its own product record."
       },
       {
+        "image": "/dataviq/ideal-tags-corrugated.webp",
         "title": "Tags & Corrugated Board",
         "desc": "Serial numbers, barcodes and text on tags and shipping board."
       }
@@ -179,7 +185,9 @@
     "description": "Access product videos, brochures, and technical information to explore the full capabilities of DataviQ",
     "brochure": {
       "title": "Product Brochure",
-      "desc": "Full technical specifications, printhead and ink options, and integration details for DataviQ."
+      "desc": "Full technical specifications, printhead and ink options, and integration details for DataviQ.",
+      "coverImage": "/brochures/DataviQ-cover.webp",
+      "brochureUrl": "/brochures/DataviQ.pdf"
     }
   },
   "showcase": {

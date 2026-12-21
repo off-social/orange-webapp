@@ -43,6 +43,8 @@ export type ComponentCard = {
   icon?: string;
   title: string;
   desc: string;
+  /** Center the icon and text inside the card. Used by the large card only. */
+  centered?: boolean;
 };
 
 export type QA = { q: string; a: string };

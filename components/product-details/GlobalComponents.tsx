@@ -10,12 +10,14 @@ function ComponentCard({
   desc,
   fullWidth = false,
   iconSize = 72,
+  centered = false,
 }: {
   icon?: string;
   title: string;
   desc: string;
   fullWidth?: boolean;
   iconSize?: number;
+  centered?: boolean;
 }) {
   return (
     <Box
@@ -23,7 +25,8 @@ function ComponentCard({
         display: "flex",
         padding: { xs: "16px", md: "24px" },
         flexDirection: "column",
-        alignItems: "flex-start",
+        alignItems: centered ? "center" : "flex-start",
+        textAlign: centered ? "center" : "left",
         gap: { xs: "16px", md: "24px" },
         borderRadius: "16px",
         border: "1px solid #E0E0E0",

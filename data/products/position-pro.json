@@ -8,32 +8,28 @@
   },
   "sidebar": {
     "bullets": [
-      "16 Kyocera industrial printheads",
-      "Up to 2,000 lm/day",
-      "Up to 1800 dpi"
+      "16 Kyocera EX600RC printheads",
+      "Up to 2,500 lm/day",
+      "AI-powered point generation in seconds"
     ]
   },
   "keySpecification": {
     "description": "Advanced industrial textile printing technology designed to maximize productivity, ensure superior color accuracy, and support diverse fabric applications.",
     "rows": [
       [
-        { "label": "Print Heads", "value": "16× Kyocera industrial" },
-        { "label": "Max Output", "value": "2,000 lm/day" }
+        { "label": "Print Heads", "value": "Kyocera EX600RC × 16" },
+        { "label": "Max Output", "value": "2,500 lm/day" }
       ],
       [
-        { "label": "Max Resolution", "value": "1800 DPI" },
-        { "label": "Standard Speed", "value": "540 m²/hr" }
+        { "label": "Max Resolution", "value": "600 x 1200 (2 Pass) | 600 x 1800 (3 Pass)" },
+        { "label": "Point Generation", "value": "AI-Powered Point Generation in Seconds" }
       ],
       [
         { "label": "Max Print Width", "value": "1850 mm" },
-        { "label": "Fabrics", "value": "All types including Elastic & New Fiber" }
+        { "label": "Fabrics", "value": "Jacquard, Self-Jacquard, Embroidery, Tissue, Gerrafe, Gorget, Chiffon, Organza" }
       ],
       [
-        { "label": "Weight for feeder frame", "value": "100 kg" },
-        { "label": "Dimensions for feeder frame", "value": "Φ500" }
-      ],
-      [
-        { "label": "Ink Colors", "value": "12 (C + M + Y + K + O + B + R + G + FM + FY + LM + Gy)" },
+        { "label": "Ink Colors", "value": "8 (C + M + Y + K + O + R + B + G)" },
         { "label": "Ink Types", "value": "Reactive · Acid · Pigment · Disperse" }
       ]
     ]
@@ -51,14 +47,10 @@
       { "name": "Magenta", "short": "M", "hex": "#FB2680" },
       { "name": "Yellow", "short": "Y", "hex": "#FEE622" },
       { "name": "Black", "short": "K", "hex": "#111111" },
-      { "name": "Red", "short": "R", "hex": "#D9423B" },
-      { "name": "Green", "short": "G", "hex": "#3B933D" },
-      { "name": "Blue", "short": "B", "hex": "#2065BF" },
       { "name": "Orange", "short": "O", "hex": "#FC7017" },
-      { "name": "F. Mag.", "short": "FM", "hex": "#F292B1" },
-      { "name": "L. Mag.", "short": "LM", "hex": "#FC2E93" },
-      { "name": "F. Yellow", "short": "FY", "hex": "#FFF44F" },
-      { "name": "Grey", "short": "G", "hex": "#9E9E9E" }
+      { "name": "Red", "short": "R", "hex": "#D9423B" },
+      { "name": "Blue", "short": "B", "hex": "#2065BF" },
+      { "name": "Green", "short": "G", "hex": "#3B933D" }
     ]
   },
   "features": {
@@ -80,19 +72,19 @@
         "desc": "Automated belt cleaning and one-touch printhead maintenance minimise downtime and reduce operator workload."
       },
       {
-        "icon": "/Professional-color-management.svg",
-        "title": "Professional color management",
-        "desc": "Analyses design file colors, auto-generates color profiles, and performs real-time calibration for consistent output."
+        "icon": "/AI-powered-printing.svg",
+        "title": "AI-Powered Printing",
+        "desc": "AI generates print points within seconds and guides the print positioning process, making it faster and easier to operate."
       },
       {
         "icon": "/Precision-ink-mixing.svg",
-        "title": "Precision ink mixing",
-        "desc": "High-precision dye ratio control for superior color reproduction and consistency across long production runs."
+        "title": "Optimized Ink Efficiency",
+        "desc": "Reduces ink consumption intelligently without compromising print quality, helping lower costs and promote sustainability."
       },
       {
-        "icon": "/Energy-efficient-design.svg",
-        "title": "Energy-efficient design",
-        "desc": "Intelligent energy management across all systems keeps operating costs low in high-volume production environments."
+        "icon": "/Professional-color-management.svg",
+        "title": "Exceptional Color Accuracy",
+        "desc": "Ensures precise color reproduction with advanced ICC profiling, so every print matches your original design perfectly."
       }
     ]
   },
@@ -100,24 +92,44 @@
     "description": "Perfectly suited for a wide range of textile applications, delivering exceptional print quality, color vibrancy, and production efficiency across diverse fabric categories.",
     "fabrics": [
       {
-        "image": "/Sequin1.webp",
-        "title": "Lace & sequin",
-        "desc": "Precise positioning on delicate, open-weave structures"
-      },
-      {
-        "image": "/Jacquard1.webp",
+        "image": "/PositionPro-Jacquard.webp",
         "title": "Jacquard",
         "desc": "High-end custom fabrics for home textiles & fashion"
       },
       {
-        "image": "/Embroidery1.webp",
+        "image": "/PositionPro-Self-Jacquard.webp",
+        "title": "Self-Jacquard",
+        "desc": "Prints aligned to the woven self-pattern"
+      },
+      {
+        "image": "/PositionPro-Embroidery.webp",
         "title": "Embroidery",
         "desc": "Perfect registration on textured raised surfaces"
       },
       {
+        "image": "/Silk.webp",
+        "title": "Tissue",
+        "desc": "Accurate placement on fine, lustrous tissue fabric"
+      },
+      {
+        "image": "/Lace-sequin.webp",
+        "title": "Gerrafe",
+        "desc": "Precise positioning on patterned specialty fabric"
+      },
+      {
+        "image": "/Sequin1.webp",
+        "title": "Gorget",
+        "desc": "Clean registration on decorative, open-weave structures"
+      },
+      {
         "image": "/Silk1.webp",
-        "title": "Silk (double-sided)",
-        "desc": "Luxury duplex printing for premium fashion"
+        "title": "Chiffon",
+        "desc": "Steady alignment on light, flowing sheer fabric"
+      },
+      {
+        "image": "/Silk.webp",
+        "title": "Organza",
+        "desc": "Crisp placement on stiff, transparent organza"
       }
     ]
   },
@@ -134,7 +146,7 @@
       "label": "Position Pro Mode",
       "iconSrc": "/align-selectionIcon.svg",
       "rows": [
-        { "res": "600 × 1200 dpi", "pass": "2 pass", "speed": 105, "label": "Up to 105 Lm/hr" }
+        { "res": "600 × 1200 dpi", "pass": "2 pass", "speed": 125, "label": "Up to 125 Lm/hr" }
       ],
       "note": "Vision guided alignment active optimal for textured fabrics requiring precise registration."
     }
@@ -144,7 +156,8 @@
     "largeCard": {
       "icon": "/Kyocera.webp",
       "title": "Kyocera",
-      "desc": "16× Industrial printheads · Japan"
+      "desc": "Print Heads: Kyocera EX600RC × 16",
+      "centered": true
     },
     "smallCards": [
       {
@@ -154,8 +167,8 @@
       },
       {
         "icon": "/Color-Management.webp",
-        "title": "Color Management",
-        "desc": "Professional calibration software"
+        "title": "RIP Software",
+        "desc": "neoStampa – Engineered for superior color combinations and high-definition color vibrancy."
       },
       {
         "icon": "/Ink-System.webp",
@@ -203,21 +216,22 @@
           ["Vision scanning system", "Reads the fabric surface and aligns artwork before printing"],
           ["Real-time position correction", "Compensates for offset, skew, rotation, stretch and shrink"],
           ["Texture mapping", "Maintains placement on woven, knit, elastic and textured fabrics"],
-          ["12-colour ink setup", "Supports a wide range of fabrics and colour requirements"]
+          ["8-colour ink setup", "Covers a wide colour gamut across the supported fabrics"],
+          ["AI-powered point generation", "Generates print points in seconds and guides positioning"]
         ]
       },
       {
         "type": "text",
         "heading": "Three Ways Position Printing Adds Value",
         "paragraphs": [
-          "Print directly over embroidery and textured motifs so colour fills stay inside the intended design. Use position printing for garment panels where logos, borders and engineered patterns need to sit in a precise location. Or print on specialty fabrics such as lace, jacquard, sequined and elastic materials where conventional printing can struggle with alignment."
+          "Print directly over embroidery and textured motifs so colour fills stay inside the intended design. Use position printing for garment panels where logos, borders and engineered patterns need to sit in a precise location. Or print on specialty fabrics such as jacquard, tissue, chiffon and organza where conventional printing can struggle with alignment."
         ]
       },
       {
         "type": "qa",
         "heading": "Buyer's Questions, Answered",
         "items": [
-          { "q": "Which fabrics suit it?", "a": "Position Pro handles woven fabrics such as cotton, linen, silk, viscose and jacquard, along with knits, lycra, spandex blends, lace, embroidered and sequined fabrics." },
+          { "q": "Which fabrics suit it?", "a": "Position Pro is built for jacquard, self-jacquard, embroidery, tissue, gerrafe, gorget, chiffon and organza." },
           { "q": "Which ink should I use?", "a": "Reactive works for cotton, viscose, linen and silk. Acid suits silk, wool and nylon. Pigment works across cotton and blends, while disperse is designed for polyester and polyester blends." },
           { "q": "How does the workflow run?", "a": "Load the fabric and artwork as a print job. The vision system scans the fabric surface, maps its position and adjusts the artwork before the print heads fire. The machine then prints according to the corrected position." }
         ]
@@ -229,7 +243,7 @@
           { "title": "Embroidered fabrics", "desc": "align colour fills with embroidery and keep prints inside the intended motif." },
           { "title": "Garment panels", "desc": "place logos, borders and engineered artwork accurately on collars, sleeves, cuffs, pockets and front or back panels." },
           { "title": "Ethnic wear", "desc": "position pallus, borders and buttas on sarees, dupattas and other pre-defined layouts." },
-          { "title": "Specialty fabrics", "desc": "maintain accurate placement on lace, jacquard, sequined and elastic fabrics where fabric movement can cause registration problems." }
+          { "title": "Specialty fabrics", "desc": "maintain accurate placement on jacquard, self-jacquard, tissue, chiffon and organza where fabric movement can cause registration problems." }
         ]
       }
     ],
@@ -246,11 +260,11 @@
         },
         {
           "q": "Which fabrics can Position Pro print on?",
-          "a": "Position Pro handles woven fabrics including cotton, linen, silk, viscose and jacquard, as well as single jersey, interlock, rib, lycra and spandex blends. It also supports lace, embroidered fabric, sequined fabric and double-sided silk printing."
+          "a": "Position Pro is built for jacquard, self-jacquard, embroidery, tissue, gerrafe, gorget, chiffon and organza, where prints need to land exactly on an existing pattern or motif."
         },
         {
-          "q": "Can Position Pro print on embroidered or sequined fabric?",
-          "a": "Yes. The vision system maps the embroidery or sequin layout and aligns the print to it, helping colour fills stay within the intended motif instead of shifting beside it."
+          "q": "Can Position Pro print on embroidered fabric?",
+          "a": "Yes. The vision system maps the embroidery layout and aligns the print to it, helping colour fills stay within the intended motif instead of shifting beside it."
         },
         {
           "q": "What ink types does Position Pro support?",
@@ -258,7 +272,7 @@
         },
         {
           "q": "What is the production capacity of Position Pro?",
-          "a": "Position Pro runs 16 Kyocera industrial print heads, with a maximum print width of 1,850 mm, resolution up to 1,800 DPI and a 12-colour ink setup."
+          "a": "Position Pro runs 16 Kyocera EX600RC print heads with a maximum print width of 1,850 mm and an output of up to 2,500 linear metres a day. Resolution is 600 x 1200 dpi in 2 pass or 600 x 1800 dpi in 3 pass, and Position Pro Mode prints at up to 125 Lm/hr."
         },
         {
           "q": "What is the price of a position printing machine in India?",

@@ -11,7 +11,7 @@
   "sidebar": {
     "bullets": [
       "8 / 16 / 24× Kyocera industrial printheads",
-      "Up to 280 lm/hr",
+      "Up to 300 lm/hr",
       "1800 dpi"
     ]
   },
@@ -20,15 +20,15 @@
     "rows": [
       [
         { "label": "Print Heads", "value": "8 / 16 / 24× Kyocera Industrial (Single Channel)" },
-        { "label": "Max Output", "value": "Up to 280 lm/hr" }
-      ],
-      [
-        { "label": "Max Resolution", "value": "1800 dpi" },
         { "label": "Ink Colors", "value": "8 (C + M + Y + K + O + R + B + G)" }
       ],
       [
-        { "label": "Standard Speed", "value": "Up to 185 lm/hr (16 heads)" },
+        { "label": "Max Resolution", "value": "1800 dpi" },
         { "label": "Max Print Width", "value": "1900 mm" }
+      ],
+      [
+        { "label": "Performance (24 Heads)", "value": "Up to 300 Lm/hr at 500×1200 dpi (2 pass); Up to 287 Lm/hr at 600×1200 dpi (2 pass)" },
+        { "label": "Performance (16 Heads)", "value": "Up to 185 Lm/hr at 508×1200 dpi (2 pass); Up to 170 Lm/hr at 600×1200 dpi (2 pass)" }
       ],
       [
         { "label": "Ink Types", "value": "Reactive · Acid · Pigment · Disperse" },
@@ -36,10 +36,6 @@
       ],
       [
         { "label": "Positioning", "value": "Built for businesses entering industrial textile printing, offering a balance of precision and cost-efficiency" },
-        { "label": "Performance (24 Heads)", "value": "Up to 280 Lm/hr at 508×1200 dpi (2 pass); 250 Lm/hr at 600×1200 dpi (3 pass)" }
-      ],
-      [
-        { "label": "Performance (16 Heads)", "value": "Up to 185 Lm/hr at 508×1200 dpi (2 pass)" },
         { "label": "Evolution of Printing Capacity", "value": "Capable of printing up to 5,000 LM/day" }
       ]
     ]
@@ -109,52 +105,41 @@
     ]
   },
   "idealFor": {
-    "description": "Perfectly suited for a wide range of textile applications, delivering exceptional print quality, color vibrancy, and production efficiency across diverse fabric categories.",
-    "fabrics": [
-      {
-        "image": "/Sequin1.webp",
-        "title": "Lace & Sequin",
-        "desc": "Delicate positioning on open-weave and embellished structures"
-      },
-      {
-        "image": "/Jacquard1.webp",
-        "title": "Jacquard",
-        "desc": "High-resolution pattern printing on textured jacquard fabrics for fashion and home textiles"
-      },
-      {
-        "image": "/Embroidery1.webp",
-        "title": "Embroidery",
-        "desc": "Precise print registration on raised, textured embroidered surfaces"
-      },
-      {
-        "image": "/Silk1.webp",
-        "title": "Silk & Luxury Fabrics",
-        "desc": "Acid ink printing on silk, viscose, and modal for boutique fashion and premium garment producers"
-      }
-    ],
-    "industryApplications": {
-      "description": "From fashion and home textiles to technical and specialty fabrics, our printing solutions are designed to meet the evolving demands of modern textile industries with precision, flexibility, and reliable performance.",
+    "description": "Built for every fabric, from performance sportswear to home furnishing.",
+    "fabrics": [],
+    "applicationsGrid": {
       "items": [
-        {
-          "image": "/FashionTextile.webp",
-          "title": "Fashion Textile",
-          "desc": "Dress fabrics, sarees, scarves, and apparel yardage printed to order for fashion labels and boutique studios."
-        },
-        {
-          "image": "/HomeFurniture.webp",
-          "title": "Home Furniture",
-          "desc": "Upholstery, cushion covers, curtains, and soft furnishing panels on natural and blended fabrics."
-        }
-      ]
+        { "image": "/Fashion-Apparel.webp", "label": "Sports Wear" },
+        { "image": "/Garments.webp", "label": "Garments" },
+        { "image": "/HomeFurnishings.webp", "label": "Home Furnishing" },
+        { "image": "/FashionApparel.webp", "label": "Fashion Wear" }
+      ],
+      "card": {
+        "title": "Built for every fabric",
+        "desc": "From performance sportswear to everyday garments, home furnishing and fashion, K24 delivers vibrant, consistent prints across every textile application."
+      }
     }
   },
   "productionCapacity": {
     "description": "Choose the ideal speed and resolution combination to optimize production output and print performance.",
-    "maxSpeed": 280,
+    "maxSpeed": 300,
+    "regularModeLabel": "24 Heads",
     "regularMode": [
-      { "res": "508×1200 dpi", "pass": "24 Heads · 2 pass", "speed": 280, "label": "Up to 280 lm/hr" },
-      { "res": "600×1200 dpi", "pass": "24 Heads · 3 pass", "speed": 250, "label": "Up to 250 lm/hr" },
-      { "res": "508×1200 dpi", "pass": "16 Heads · 2 pass", "speed": 185, "label": "Up to 185 lm/hr" }
+      { "res": "600 × 1200 dpi", "pass": "2 pass", "speed": 287, "label": "Up to 287 lm/hr" },
+      { "res": "600 × 1800 dpi", "pass": "3 pass", "speed": 191, "label": "Up to 191 lm/hr" },
+      { "res": "500 × 1200 dpi", "pass": "2 pass", "speed": 300, "label": "Up to 300 lm/hr" },
+      { "res": "500 × 1800 dpi", "pass": "3 pass", "speed": 200, "label": "Up to 200 lm/hr" }
+    ],
+    "extraModes": [
+      {
+        "label": "16 Heads",
+        "rows": [
+          { "res": "508 × 1200 dpi", "pass": "2 pass", "speed": 185, "label": "Up to 185 lm/hr" },
+          { "res": "600 × 1200 dpi", "pass": "2 pass", "speed": 170, "label": "Up to 170 lm/hr" },
+          { "res": "600 × 1800 dpi", "pass": "3 pass", "speed": 120, "label": "Up to 120 lm/hr" },
+          { "res": "508 × 1800 dpi", "pass": "3 pass", "speed": 140, "label": "Up to 140 lm/hr" }
+        ]
+      }
     ]
   },
   "globalComponents": {
@@ -228,7 +213,7 @@
         "rows": [
           [
             "High-volume orders",
-            "24 heads, up to 280 lm/hr and 5,000 LM/day"
+            "24 heads, up to 300 lm/hr and 5,000 LM/day"
           ],
           [
             "Frequent design changes",
@@ -307,11 +292,11 @@
         },
         {
           "q": "How fast is the K24?",
-          "a": "K24 prints up to 280 linear metres an hour in 2-pass mode and 250 lm/hr in 3-pass mode at 600×1200 dpi. Its daily capacity is up to 5,000 linear metres."
+          "a": "With 24 heads, K24 prints up to 300 linear metres an hour at 500×1200 dpi and up to 287 lm/hr at 600×1200 dpi, both in 2-pass mode. Its daily capacity is up to 5,000 linear metres."
         },
         {
           "q": "What is the difference between 16 and 24 heads?",
-          "a": "The 24-head K24 prints up to 280 lm/hr, against 185 lm/hr on the 16-head version, which is about 50% more output. K24 is also available with 8 heads, and you can scale up as production grows."
+          "a": "The 24-head K24 prints up to 300 lm/hr, against 185 lm/hr on the 16-head version, which is about 60% more output. K24 is also available with 8 heads, and you can scale up as production grows."
         },
         {
           "q": "Which fabrics and inks does K24 support?",

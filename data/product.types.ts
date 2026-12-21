@@ -43,6 +43,8 @@ export type ComponentCard = {
   icon?: string;
   title: string;
   desc: string;
+  /** Center the icon and text inside the card. Used by the large card only. */
+  centered?: boolean;
 };
 
 export type QA = { q: string; a: string };
@@ -164,6 +166,17 @@ export interface Product {
       description?: string;
       items: Fabric[];
     };
+    /**
+     * Optional "Applications" photo grid shown instead of the fabric cards and
+     * the industry block: four tagged photos and a dark text card.
+     */
+    applicationsGrid?: {
+      /** Heading override; defaults to "Applications". */
+      title?: string;
+      /** Four photos, in tag order 01–04. */
+      items: { image: string; label: string }[];
+      card: { title: string; desc: string };
+    };
   };
 
   productionCapacity: {
@@ -171,6 +184,10 @@ export interface Product {
     /** Used to scale the speed bars; should be >= the largest speed value */
     maxSpeed: number;
     regularMode: SpeedRow[];
+    /** Heading over `regularMode`; defaults to "Regular Mode". */
+    regularModeLabel?: string;
+    /** More speed groups shown after `regularMode` in the same style, e.g. one per head count. Omit to hide. */
+    extraModes?: { label: string; rows: SpeedRow[] }[];
     /** Optional secondary speed mode (e.g. a vision/positioning mode). Omit to hide. */
     specialMode?: {
       label: string;

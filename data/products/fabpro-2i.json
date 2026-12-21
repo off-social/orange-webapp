@@ -10,8 +10,8 @@
   },
   "sidebar": {
     "bullets": [
-      "16× Ricoh Gen 6 industrial printheads",
-      "Up to 200 lm/hr",
+      "24× Ricoh Gen 6 industrial printheads",
+      "Up to 270 lm/hr",
       "600 × 900 dpi"
     ]
   },
@@ -20,18 +20,18 @@
     "rows": [
       [
         { "label": "Print Heads", "value": "24× Ricoh Gen 6 Industrial" },
-        { "label": "Max Output", "value": "Up to 250 lm/hr" }
+        { "label": "Max Output", "value": "Up to 270 lm/hr" }
       ],
       [
         { "label": "Max Resolution", "value": "600 × 900 dpi" },
         { "label": "Ink Colors", "value": "8 (C + M + Y + K + O + R + B + G)" }
       ],
       [
-        { "label": "Standard Speed", "value": "Up to 150 lm/hr" },
+        { "label": "Standard Speed", "value": "Up to 220 lm/hr" },
         { "label": "Max Print Width", "value": "1850 mm" }
       ],
       [
-        { "label": "Ink Types", "value": "Reactive · Acid · Disperse" },
+        { "label": "Ink Types", "value": "Reactive · Acid · Disperse · Pigment" },
         { "label": "Fabrics", "value": "Cotton · Linen · Silk · Nylon · Polyester · Blends" }
       ],
       [
@@ -57,7 +57,8 @@
     "inkTypes": [
       { "name": "Reactive", "fabrics": "Cotton · Linen · Viscose · Natural Cellulose Fibres" },
       { "name": "Acid", "fabrics": "Silk · Nylon · Protein Fibres" },
-      { "name": "Disperse", "fabrics": "Polyester · Synthetic Blends" }
+      { "name": "Disperse", "fabrics": "Polyester · Synthetic Blends" },
+      { "name": "Pigment", "fabrics": "All fabrics, low water usage" }
     ],
     "colors": [
       { "name": "Cyan", "short": "C", "hex": "#28BEFE" },
@@ -74,85 +75,75 @@
     "description": "Engineered with smart automation and precision technology for reliable, efficient, and high-performance textile printing",
     "items": [
       {
-        "icon": "/Proprietaryvisionsystem.svg",
-        "title": "16 Ricoh Gen 6 Dual-Channel Printheads",
-        "desc": "Double the printhead configuration of the FabPro 1i. 16 industrial Ricoh Gen 6 heads in dual-channel arrangement deliver higher throughput without compromising colour consistency or sharpness across the full 1850mm print width."
-      },
-      {
-        "icon": "/AdvancedIcon.svg",
-        "title": "Advanced Wrinkle Controller System",
-        "desc": "Built-in precision sensors continuously monitor fabric surface tension and correct irregularities in real time, ensuring smooth, wrinkle-free media conveying throughout every production run."
-      },
-      {
-        "icon": "/One-touch-maintenance.svg",
-        "title": "Head Crash Protective System",
-        "desc": "Real-time obstruction sensing detects fabric obstacles during carriage movement and instantly protects printheads from contact damage, safeguarding your most valuable components during high-speed operation."
-      },
-      {
-        "icon": "/Professional-color-management.svg",
-        "title": "5-Stage Belt Squeeze System",
-        "desc": "Water-resistant, 5-stage squeeze mechanism prevents lint and dust from accumulating in the belt system. Engineered specifically for high-lint textile production environments to reduce cleaning frequency and maximise uptime."
-      },
-      {
         "icon": "/Precision-ink-mixing.svg",
-        "title": "Linear Motor Precision System",
-        "desc": "High-accuracy linear motor drives carriage movement with smooth acceleration and sub-millimetre positioning control, maintaining consistent registration across the full print width even during double-speed production runs."
-      },
-      {
-        "icon": "/Energy-efficient-design.svg",
-        "title": "Automatic Capping and Wiping System",
-        "desc": "Automated printhead capping and wiping between runs prevents ink from drying on nozzles, maintains consistent ink flow, and extends printhead operational life across long production shifts."
-      },
-      {
-        "icon": "/Proprietaryvisionsystem.svg",
-        "title": "Customizable Drying System",
-        "desc": "Integrated belt and fins heater with adjustable temperature zones accommodates the full range of fabric types, from lightweight silk and chiffon to heavy upholstery and curtain fabrics, ensuring optimal drying at every weight."
-      },
-      {
-        "icon": "/AdvancedIcon.svg",
         "title": "Efficient Ink Supply System",
-        "desc": "High-capacity ink delivery system maintains a consistent, uninterrupted ink flow to all 16 printheads simultaneously, preventing pressure drops or ink starvation during sustained high-speed production."
+        "desc": "Sufficient ink supply to all printheads to prevent ink starvation."
       },
       {
         "icon": "/AdvancedIcon.svg",
         "title": "Higher Mechanical Precision",
-        "desc": "Tighter mechanical tolerances improve overall print accuracy and registration for sharper, repeatable output."
+        "desc": "The FAB Pro achieves higher levels of mechanical precision compared to its predecessors."
       },
       {
         "icon": "/Energy-efficient-design.svg",
         "title": "Integrated Feeding System",
-        "desc": "Built-in feeding system supports roll diameters of up to 400 mm for smooth, continuous media handling."
+        "desc": "Supports rollers of up to 400 mm in diameter."
+      },
+      {
+        "icon": "/Proprietaryvisionsystem.svg",
+        "title": "Wrinkle Controller System",
+        "desc": "High-precision sensors prevent wrinkles coming from the feeder system."
+      },
+      {
+        "icon": "/Energy-efficient-design.svg",
+        "title": "Capping & Wiping System",
+        "desc": "Keeps ink from drying in the printheads and removes ink wastage."
       },
       {
         "icon": "/Professional-color-management.svg",
-        "title": "Precise X-Motion Guideway System",
-        "desc": "Maintains accurate carriage positioning across the full print width for consistent registration."
+        "title": "Precise X Motion",
+        "desc": "A high-precision guideway gives the carriage smooth, noise-free running."
+      },
+      {
+        "icon": "/AdvancedIcon.svg",
+        "title": "Head Crash Protective System",
+        "desc": "Helps protect the printheads from any obstruction during carriage movement."
+      },
+      {
+        "icon": "/One-touch-maintenance.svg",
+        "title": "5 Stage Squeeze System for Water Resistance",
+        "desc": "Easy belt wash and jet cleaning, with no blockage from lint or dust."
+      },
+      {
+        "icon": "/Eight-heads-eight-colours.svg",
+        "title": "Equipped With 24 Heads & 8 Colours",
+        "desc": "Comes with 24 heads in an 8-colour configuration."
+      },
+      {
+        "icon": "/Professional-color-management.svg",
+        "title": "Linear Motor",
+        "desc": "For precise ink jetting at high speeds and smooth carriage movement."
+      },
+      {
+        "icon": "/Proprietaryvisionsystem.svg",
+        "title": "Dryer",
+        "desc": "The dryer unit offers a customisable temperature control system."
+      },
+      {
+        "icon": "/Lapp-wire.svg",
+        "title": "Lapp Wire",
+        "desc": "Lapp wire is used throughout the printer's control panel."
       }
     ]
   },
   "idealFor": {
     "description": "Perfectly suited for a wide range of textile applications, delivering exceptional print quality, color vibrancy, and production efficiency across diverse fabric categories.",
     "fabrics": [
-      {
-        "image": "/Sequin1.webp",
-        "title": "Lace & Sequin",
-        "desc": "Delicate positioning on open-weave and embellished structures"
-      },
-      {
-        "image": "/Jacquard1.webp",
-        "title": "Jacquard",
-        "desc": "High-resolution pattern printing on textured jacquard fabrics for fashion and home textiles"
-      },
-      {
-        "image": "/Embroidery1.webp",
-        "title": "Embroidery",
-        "desc": "Precise print registration on raised, textured embroidered surfaces"
-      },
-      {
-        "image": "/Silk1.webp",
-        "title": "Silk & Luxury Fabrics",
-        "desc": "Acid ink printing on silk, viscose, and modal for boutique fashion and premium garment producers"
-      }
+      { "title": "Fashion garments", "desc": "Kurtis, shirts, dresses, ethnic wear" },
+      { "title": "Scarves and accessories", "desc": "Silk scarves, stoles, dupattas" },
+      { "title": "Home textiles", "desc": "Cushion covers, curtains, bedsheets" },
+      { "title": "Sampling and short runs", "desc": "Design samples, strike-offs, small-batch orders" },
+      { "title": "Polyester products", "desc": "Sportswear fabric, polyester dress material" }
     ],
     "industryApplications": {
       "description": "From fashion and home textiles to technical and specialty fabrics, our printing solutions are designed to meet the evolving demands of modern textile industries with precision, flexibility, and reliable performance.",
@@ -172,10 +163,10 @@
   },
   "productionCapacity": {
     "description": "Choose the ideal speed and resolution combination to optimize production output and print performance.",
-    "maxSpeed": 250,
+    "maxSpeed": 270,
     "regularMode": [
-      { "res": "600 × 600 dpi", "pass": "2 pass", "speed": 250, "label": "Up to 250 lm/hr" },
-      { "res": "600 × 900 dpi", "pass": "3 pass", "speed": 150, "label": "Up to 150 lm/hr" }
+      { "res": "600 × 600 dpi", "pass": "2 pass", "speed": 270, "label": "Up to 270 lm/hr" },
+      { "res": "600 × 900 dpi", "pass": "3 pass", "speed": 250, "label": "Up to 250 lm/hr" }
     ],
     "notes": [
       "Media conveying: Continuous Belt Conveying with Dedicated Unwinder",
@@ -187,7 +178,7 @@
     "description": "Built using premium international components that deliver superior accuracy, durability, and consistent production efficiency.",
     "largeCard": {
       "title": "Ricoh (Japan)",
-      "desc": "16× Gen 6 industrial printheads in dual-channel configuration for high-speed, high-consistency output"
+      "desc": "24× Gen 6 industrial printheads in dual-channel configuration for high-speed, high-consistency output"
     },
     "smallCards": [
       {
@@ -203,11 +194,11 @@
         "desc": "Industrial-grade control panel wiring throughout the entire system"
       },
       {
-        "title": "Drive Motors — Nidec (Japan)",
+        "title": "Gear Box — Nidec (Japan)",
         "desc": "Proven industrial motion control for consistent, high-cycle-rate operation"
       },
       {
-        "title": "Control Systems — Omron (Japan)",
+        "title": "Sensors — Omron (Japan)",
         "desc": "Industrial-grade automation and control components across all machine systems"
       },
       {
@@ -217,54 +208,6 @@
       {
         "title": "RIP Software — neoStampa Professional Edition",
         "desc": "Industry-standard RIP software with ICC colour management, Pantone library integration, job queuing, and complete production workflow tools"
-      },
-      {
-        "title": "Printer Voltage",
-        "desc": "AC 220–240V ±10%, Single Phase (11 kW)"
-      },
-      {
-        "title": "Dryer Voltage",
-        "desc": "AC 380V ±10%, Three Phase (16 kW) / 440V Three Phase (5 kW)"
-      },
-      {
-        "title": "Compressed Air",
-        "desc": "0.6 MPa, 3.5 m³/hr"
-      },
-      {
-        "title": "Operating Temperature",
-        "desc": "20–26°C"
-      },
-      {
-        "title": "Operating Humidity",
-        "desc": "55–65%"
-      },
-      {
-        "title": "Printer Dimensions",
-        "desc": "14.66 × 7.05 × 6.15 ft"
-      },
-      {
-        "title": "Dryer Dimensions",
-        "desc": "9.7 × 7.9 × 4.9 ft"
-      },
-      {
-        "title": "Installation Space",
-        "desc": "18.66 × 12.05 ft"
-      },
-      {
-        "title": "Printer Weight",
-        "desc": "2.7 Ton"
-      },
-      {
-        "title": "Package Weight",
-        "desc": "3.1 Ton"
-      },
-      {
-        "title": "Dryer Weight",
-        "desc": "1.2 Ton"
-      },
-      {
-        "title": "Dryer Package Weight",
-        "desc": "1.5 Ton"
       }
     ]
   },
@@ -283,7 +226,7 @@
       {
         "type": "text",
         "paragraphs": [
-          "FabPro 2i is a direct-to-fabric printer built for high-volume fashion, garment, and home textile manufacturers. Made in India with Ricoh Gen 6 industrial printheads and an 8-colour ink setup, it prints vibrant designs directly onto fabric at up to 250 linear metres an hour, with automatic maintenance and head crash protection for uninterrupted production."
+          "FabPro 2i is a direct-to-fabric printer built for high-volume fashion, garment, and home textile manufacturers. Made in India with Ricoh Gen 6 industrial printheads and an 8-colour ink setup, it prints vibrant designs directly onto fabric at up to 270 linear metres an hour, with automatic maintenance and head crash protection for uninterrupted production."
         ]
       },
       {
@@ -325,6 +268,11 @@
             "Blends",
             "Based on the main fibre",
             "As per ink type"
+          ],
+          [
+            "Cotton, blends and most fabrics",
+            "Pigment",
+            "Heat curing, no steaming or washing"
           ]
         ]
       },
@@ -333,7 +281,7 @@
         "heading": "Real-World Production Capacity of a Direct to Fabric Printer",
         "hideCheckIcon": true,
         "variant": "spec",
-        "intro": "FabPro 2i has two speed figures: up to 150 lm/hr standard and up to 250 lm/hr maximum.",
+        "intro": "FabPro 2i has two speed figures: up to 220 lm/hr standard and up to 270 lm/hr maximum.",
         "columns": [
           "Speed",
           "Per Hour",
@@ -343,15 +291,15 @@
         "rows": [
           [
             "Standard",
-            "150 lm",
-            "1,200 lm",
-            "3,600 lm"
+            "220 lm",
+            "1,760 lm",
+            "5,280 lm"
           ],
           [
             "Maximum",
-            "250 lm",
-            "2,000 lm",
-            "6,000 lm"
+            "270 lm",
+            "2,160 lm",
+            "6,480 lm"
           ]
         ],
         "note": "Maximum speed is best for bi-directional printing on lighter designs where speed matters most. Standard speed is the everyday production setting, balancing speed with print quality. Single-direction printing, dense fabrics and dark, full-coverage designs all slow output further. Real daily output also depends on roll changes, design changes and maintenance time."
@@ -368,7 +316,7 @@
               "Floor space for the machine, fabric feeding and collection, and roll storage",
               "Stable power with voltage stabilisation and backup",
               "Pretreatment equipment before printing",
-              "Finishing equipment: a steamer and washer for reactive and acid inks, or heat fixation for disperse",
+              "Finishing equipment: a steamer and washer for reactive and acid inks, heat fixation for disperse, or heat curing for pigment",
               "Operator training, which Orange O Tec provides at installation"
             ],
             "footnote": "Our team shares exact dimensions and power requirements during site planning."
@@ -408,15 +356,15 @@
         },
         {
           "q": "How fast is FabPro 2i?",
-          "a": "FabPro 2i prints up to 150 lm/hr at standard speed and up to 250 lm/hr at maximum speed."
+          "a": "FabPro 2i prints up to 220 lm/hr at standard speed and up to 270 lm/hr at maximum speed."
         },
         {
           "q": "What is the difference between FabPro 1i and FabPro 2i?",
-          "a": "FabPro 2i is built for higher volumes. It prints up to 250 lm/hr, compared with up to 110 lm/hr on FabPro 1i."
+          "a": "FabPro 2i is built for higher volumes. It prints up to 270 lm/hr, compared with up to 110 lm/hr on FabPro 1i."
         },
         {
           "q": "Which inks does FabPro 2i use?",
-          "a": "It uses reactive, acid and disperse inks with an 8-colour setup: C, M, Y, K, Orange, Red, Blue and Green."
+          "a": "It uses reactive, acid, disperse and pigment inks with an 8-colour setup: C, M, Y, K, Orange, Red, Blue and Green."
         },
         {
           "q": "Is FabPro 2i made in India?",
@@ -424,7 +372,7 @@
         },
         {
           "q": "What equipment do I need besides the printer?",
-          "a": "You’ll need pretreatment equipment, plus a steamer and washer for reactive and acid inks, or heat fixation for disperse ink."
+          "a": "You’ll need pretreatment equipment, plus a steamer and washer for reactive and acid inks, heat fixation for disperse ink, or a curing unit for pigment ink."
         },
         {
           "q": "Does Orange O Tec provide installation and support?",

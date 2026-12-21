@@ -51,7 +51,7 @@ const PRODUCTS: Product[] = [
     alt: "FabPro 2i",
     name: "FabPro 2i",
     description:
-      "FabPro 2i is a high-performance Made in India digital textile printer built for industrial speed, superior precision, and exceptional fabric versatility. With 16 Ricoh printheads and support for up to 8 colors, it's the ideal upgrade for mid to large-scale fabric printing setups.",
+      "FabPro 2i is a high-performance Made in India digital textile printer built for industrial speed, superior precision, and exceptional fabric versatility. With 24 Ricoh printheads and support for up to 8 colors, it's the ideal upgrade for mid to large-scale fabric printing setups.",
     specs: [
       { label: "Head technology", value: "Ricoh print head" },
       { label: "Printing mode", value: "Single/ Bi directional" },

@@ -201,8 +201,15 @@ function SectionHeader({
 
 export default function ProductionCapacity() {
   const { productionCapacity } = useProduct();
-  const { maxSpeed, regularMode, specialMode, description, notes } =
-    productionCapacity;
+  const {
+    maxSpeed,
+    regularMode,
+    regularModeLabel = "Regular Mode",
+    extraModes = [],
+    specialMode,
+    description,
+    notes,
+  } = productionCapacity;
   const [animated, setAnimated] = useState(false);
   const sectionRef = useRef<HTMLDivElement>(null);
 
@@ -314,7 +321,7 @@ export default function ProductionCapacity() {
         >
           <SectionHeader
             icon={<BoltIcon sx={{ fontSize: "14px", color: "#707070" }} />}
-            label="Regular Mode"
+            label={regularModeLabel}
           />
           <Box sx={{ mt: "8px" }}>
             {regularMode.map((row, i) => (
@@ -329,6 +336,33 @@ export default function ProductionCapacity() {
             ))}
           </Box>
         </Box>
+
+        {/* Extra speed groups (optional), styled like the regular mode */}
+        {extraModes.map((mode, m) => {
+          const offset =
+            regularMode.length +
+            extraModes.slice(0, m).reduce((n, x) => n + x.rows.length, 0);
+          return (
+            <Box key={mode.label} sx={{ width: "100%" }}>
+              <SectionHeader
+                icon={<BoltIcon sx={{ fontSize: "14px", color: "#707070" }} />}
+                label={mode.label}
+              />
+              <Box sx={{ mt: "8px" }}>
+                {mode.rows.map((row, i) => (
+                  <SpeedRow
+                    key={`${row.res}-${i}`}
+                    {...row}
+                    isLast={i === mode.rows.length - 1}
+                    animated={animated}
+                    rowIndex={offset + i}
+                    maxSpeed={maxSpeed}
+                  />
+                ))}
+              </Box>
+            </Box>
+          );
+        })}
 
         {/* Special / vision mode (optional) */}
         {specialMode && (

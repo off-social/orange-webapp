@@ -19,7 +19,7 @@
     "description": "Advanced industrial textile printing technology designed to maximize productivity, ensure superior color accuracy, and support diverse fabric applications.",
     "rows": [
       [
-        { "label": "Print Heads", "value": "8× Ricoh Gen 6 Industrial" },
+        { "label": "Print Heads", "value": "8 x Water-based Ricoh Gen 6" },
         { "label": "Max Output", "value": "Up to 110 lm/hr" }
       ],
       [
@@ -31,7 +31,7 @@
         { "label": "Ink Colors", "value": "8 (C + M + Y + K + O + R + B + G)" }
       ],
       [
-        { "label": "Ink Types", "value": "Reactive · Acid · Disperse" },
+        { "label": "Ink Types", "value": "Reactive · Acid · Disperse · Pigment" },
         { "label": "Fabrics", "value": "Cotton · Linen · Silk · Nylon · Polyester · Blends" }
       ],
       [
@@ -57,7 +57,8 @@
     "inkTypes": [
       { "name": "Reactive", "fabrics": "Cotton · Linen · Viscose · Natural Cellulose Fibres" },
       { "name": "Acid", "fabrics": "Silk · Nylon · Protein Fibres" },
-      { "name": "Disperse", "fabrics": "Polyester · Synthetic Blends" }
+      { "name": "Disperse", "fabrics": "Polyester · Synthetic Blends" },
+      { "name": "Pigment", "fabrics": "All fabrics, low water usage" }
     ],
     "colors": [
       { "name": "Cyan", "short": "C", "hex": "#28BEFE" },
@@ -124,35 +125,25 @@
         "desc": "Maintains accurate carriage positioning across the full print width for consistent registration."
       },
       {
-        "icon": "/One-touch-maintenance.svg",
-        "title": "One-Touch Maintenance",
-        "desc": "Automated daily maintenance routines minimise operator intervention and keep the machine production-ready with minimal downtime."
+        "icon": "/Eight-heads-eight-colours.svg",
+        "title": "Equipped With 8 Heads & 8 Colours",
+        "desc": "Eight Ricoh Gen 6 printheads in an eight-colour configuration for a wide colour gamut and consistent output."
+      },
+      {
+        "icon": "/Lapp-wire.svg",
+        "title": "Lapp Wire",
+        "desc": "Lapp industrial wiring is used throughout the control panel for safe, reliable and long-lasting electrical performance."
       }
     ]
   },
   "idealFor": {
     "description": "Perfectly suited for a wide range of textile applications, delivering exceptional print quality, color vibrancy, and production efficiency across diverse fabric categories.",
     "fabrics": [
-      {
-        "image": "/Sequin1.webp",
-        "title": "Lace & Sequin",
-        "desc": "Delicate positioning on open-weave and embellished structures"
-      },
-      {
-        "image": "/Jacquard1.webp",
-        "title": "Jacquard",
-        "desc": "High-resolution pattern printing on textured jacquard fabrics for fashion and home textiles"
-      },
-      {
-        "image": "/Embroidery1.webp",
-        "title": "Embroidery",
-        "desc": "Precise print registration on raised, textured embroidered surfaces"
-      },
-      {
-        "image": "/Silk1.webp",
-        "title": "Silk & Luxury Fabrics",
-        "desc": "Acid ink printing on silk, viscose, and modal for boutique fashion and premium garment producers"
-      }
+      { "title": "Fashion garments", "desc": "Kurtis, shirts, dresses, ethnic wear" },
+      { "title": "Scarves and accessories", "desc": "Silk scarves, stoles, dupattas" },
+      { "title": "Home textiles", "desc": "Cushion covers, curtains, bedsheets" },
+      { "title": "Sampling and short runs", "desc": "Design samples, strike-offs, small-batch orders" },
+      { "title": "Polyester products", "desc": "Sportswear fabric, polyester dress material" }
     ],
     "industryApplications": {
       "description": "From fashion and home textiles to technical and specialty fabrics, our printing solutions are designed to meet the evolving demands of modern textile industries with precision, flexibility, and reliable performance.",
@@ -203,11 +194,11 @@
         "desc": "Industrial-grade control panel wiring throughout"
       },
       {
-        "title": "Drive Motors — Nidec (Japan)",
+        "title": "Gear Box — Nidec (Japan)",
         "desc": "Reliable motion control proven in industrial manufacturing environments"
       },
       {
-        "title": "Control Systems — Omron (Japan)",
+        "title": "Sensors — Omron (Japan)",
         "desc": "Industrial automation and control components"
       },
       {
@@ -217,46 +208,6 @@
       {
         "title": "RIP Software — neoStampa Professional Edition",
         "desc": "Industry-standard RIP with ICC colour management, Pantone library, job queuing, and production workflow tools"
-      },
-      {
-        "title": "Printer Voltage",
-        "desc": "AC 220–240V ±10%, Single Phase (10 kW)"
-      },
-      {
-        "title": "Dryer Voltage",
-        "desc": "AC 380V ±10%, Three Phase, 25A (15.9 kW)"
-      },
-      {
-        "title": "Compressed Air",
-        "desc": "0.6 MPa, 3.5 m³/hr"
-      },
-      {
-        "title": "Operating Temperature",
-        "desc": "20–26°C"
-      },
-      {
-        "title": "Operating Humidity",
-        "desc": "55–65%"
-      },
-      {
-        "title": "Printer Dimensions",
-        "desc": "13.3 × 6.6 × 5.6 ft"
-      },
-      {
-        "title": "Dryer Dimensions",
-        "desc": "9.7 × 7.7 × 4.7 ft"
-      },
-      {
-        "title": "Installation Space",
-        "desc": "17.3 × 12.6 ft"
-      },
-      {
-        "title": "Printer Weight",
-        "desc": "2300 kg"
-      },
-      {
-        "title": "Dryer Weight",
-        "desc": "800 kg"
       }
     ]
   },
@@ -313,6 +264,11 @@
             "Blends",
             "Reactive or disperse, based on the main fibre",
             "As per ink type"
+          ],
+          [
+            "Cotton, blends and most fabrics",
+            "Pigment",
+            "Heat curing, no steaming or washing"
           ]
         ],
         "note": "Fabric should be pretreated before printing for the best colour yield and sharpness."
@@ -355,7 +311,7 @@
             "list": [
               "Floor space for the machine, roll loading, operator access and fabric storage",
               "Stable power with voltage stabilisation and backup",
-              "Auxiliary equipment: pretreatment before printing, plus a steamer and washer for reactive and acid inks, or heat fixation for disperse",
+              "Auxiliary equipment: pretreatment before printing, plus a steamer and washer for reactive and acid inks, heat fixation for disperse, or heat curing for pigment",
               "A controlled print room with stable temperature and humidity and minimal dust"
             ],
             "footnote": "Our team shares exact dimensions and power requirements during site planning."
@@ -429,7 +385,7 @@
         },
         {
           "q": "What other equipment do I need?",
-          "a": "You’ll need pretreatment equipment, plus a steamer and washer for reactive and acid inks, or a heat fixation unit for disperse ink."
+          "a": "You’ll need pretreatment equipment, plus a steamer and washer for reactive and acid inks, a heat fixation unit for disperse ink, or a curing unit for pigment ink."
         },
         {
           "q": "What maintenance does FabPro 1i need?",

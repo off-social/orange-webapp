@@ -1,5 +1,6 @@
 "use client";
 
+import ApplicationsGrid from "@/components/product-details/ApplicationsGrid";
 import IndustryApplications from "@/components/product-details/IndustryApplications";
 import { useProduct } from "@/data/ProductContext";
 import { Box, Typography } from "@mui/material";
@@ -21,6 +22,8 @@ function FabricIcon({ src }: { src: string }) {
 export default function IdealFor() {
   const { idealFor } = useProduct();
   const FABRICS = idealFor.fabrics;
+
+  if (idealFor.applicationsGrid) return <ApplicationsGrid />;
 
   return (
     <Box

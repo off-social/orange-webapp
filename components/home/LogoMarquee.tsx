@@ -9,6 +9,7 @@ const logos = [
   { name: "Twine", src: "/logos/twine.webp" },
   { name: "Homer", src: "/logos/Homer-2-1.webp" },
   { name: "Huntsman", src: "/logos/huntsman.webp" },
+  { name: "Reva", src: "/logos/reva.webp" },
 ];
 
 const allLogos = [...logos, ...logos, ...logos];

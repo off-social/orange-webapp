@@ -1,96 +1,86 @@
-import { Box, Typography } from "@mui/material";
-import { ResponsiveSlideImage } from "./HeroSlideImage";
+import { Box } from "@mui/material";
+import Link from "next/link";
 
 /**
- * Hero slide — "The Future of Industrial Textile Printing" (Rocket).
+ * Hero slide — "Rocket: The Future of Digital Textile Printing".
  *
- * `headingComponent` exists because the carousel clones slides to loop: the
- * real slide can be the page's `h1`, a clone of it cannot.
+ * The logo, headline and feature row (inline coating, up to 100 mtr/min,
+ * 50+ machines) are part of the artwork, one poster per width range, so the
+ * slide shows no text of its own. The whole slide links to the Rocket page.
+ *
+ * The home page's `h1` still lives here, visually hidden, carrying the
+ * poster's headline. `headingComponent` exists because the carousel clones
+ * slides to loop: the real slide can be the page's `h1`, a clone of it cannot.
+ * A clone also stays out of the tab order and the accessibility tree.
  */
 
-const ROCKET_IMAGES = [
-  { src: "/TheFutureofRocket-500.webp", display: { block: "0px", none: "601px" } },
-  {
-    src: "/TheFutureofRocket-768.webp",
-    display: { block: "601px", none: "1025px" },
-  },
-  {
-    src: "/TheFutureofRocket-1366.webp",
-    display: { block: "1025px", none: "1281px" },
-  },
-  {
-    src: "/TheFutureofRocket-1440.webp",
-    display: { block: "1281px", none: "1441px" },
-  },
-  { src: "/TheFutureofRocket.webp", display: { block: "1441px", none: "" } },
+const HEADING =
+  "Rocket: One of the World's Fastest Hybrid Single Pass Digital Textile Printing Machine";
+
+const ALT =
+  "Rocket — the future of digital textile printing. One of the world's fastest " +
+  "hybrid single pass printing machines, with inline coating to save labour " +
+  "cost, printing speed up to 100 mtr/min and 50+ machines running worldwide.";
+
+// Widest first: a <picture> uses the first <source> whose media matches.
+// Each cut matches the hero frame's aspect ratio for its range (see
+// HERO_ASPECT_RATIO); phones get the 500×768 portrait cut as the fallback.
+const SOURCES = [
+  { media: "(min-width: 1441px)", src: "/ROCKET-2560.webp" },
+  { media: "(min-width: 1281px)", src: "/ROCKET-1440.webp" },
+  { media: "(min-width: 1025px)", src: "/ROCKET-1336.webp" },
+  { media: "(min-width: 601px)", src: "/ROCKET-768.webp" },
 ];
+const FALLBACK = "/ROCKET-500.webp";
+
+const VISUALLY_HIDDEN = {
+  position: "absolute",
+  width: "1px",
+  height: "1px",
+  p: 0,
+  m: "-1px",
+  overflow: "hidden",
+  clip: "rect(0 0 0 0)",
+  whiteSpace: "nowrap",
+  border: 0,
+} as const;
 
 export default function SlideRocket({
   headingComponent = "p",
 }: {
   headingComponent?: "h1" | "p";
 }) {
+  const isClone = headingComponent !== "h1";
   return (
-    <>
-      {ROCKET_IMAGES.map((img) => (
-        <ResponsiveSlideImage
-          key={img.src}
-          src={img.src}
-          alt="The Future of Rocket — Industrial Textile Printing"
-          showFrom={img.display.block}
-          hideFrom={img.display.none}
-        />
-      ))}
-
-      {/* Text overlay — bottom-centred */}
-      <Box
-        sx={{
-          position: "absolute",
-          left: "50%",
-          transform: "translateX(-50%)",
-          bottom: { xs: "12%", sm: "8%", md: "9%", lg: "9%" },
-          width: "100%",
-          px: 2,
-          display: "flex",
-          flexDirection: "column",
-          alignItems: "center",
-          textAlign: "center",
-          gap: { xs: "10px", sm: "12px", md: "15px", lg: "18px" },
-        }}
-      >
-        <Box
-          sx={{ display: "flex", flexDirection: "column", alignItems: "center" }}
-        >
-          <Typography
-            component={headingComponent}
-            sx={{
-              m: 0,
-              color: "#FFF",
-              fontFamily: "Inter, sans-serif",
-              fontWeight: 300,
-              textTransform: "uppercase",
-              letterSpacing: "-0.23px",
-              fontSize: { xs: "22px", sm: "22px", md: "26px", lg: "26px" },
-              lineHeight: { xs: "30px", sm: "30px", md: "35px", lg: "35px" },
-            }}
-          >
-            Digital Textile Printing Machine for Industrial Production
-          </Typography>
-        </Box>
-        <Typography
-          sx={{
-            color: "#A3A3A3",
-            fontFamily: "Inter, sans-serif",
-            fontWeight: 300,
-            letterSpacing: "-0.23px",
-            maxWidth: { xs: "88%", sm: "70%", md: "760px", lg: "820px" },
-            fontSize: { xs: "14px", sm: "13px", md: "16px", lg: "16px" },
-            lineHeight: { xs: "20px", sm: "18px", md: "23px", lg: "23px" },
-          }}
-        >
-          Digital textile printing machine engineered for high-volume production with single-pass technology, versatile printing capabilities, exceptional colour precision and output of up to 70,000 linear metres per day.
-        </Typography>
+    <Box
+      component={Link}
+      href="/product-details/rocket-single-pass-digital-textile-printer/"
+      tabIndex={isClone ? -1 : undefined}
+      aria-hidden={isClone || undefined}
+      sx={{ position: "absolute", inset: 0, display: "block" }}
+    >
+      <Box component={headingComponent} sx={VISUALLY_HIDDEN}>
+        {HEADING}
       </Box>
-    </>
+      <picture>
+        {SOURCES.map((s) => (
+          <source key={s.media} media={s.media} srcSet={s.src} />
+        ))}
+        <img
+          src={FALLBACK}
+          alt={ALT}
+          loading="lazy"
+          decoding="async"
+          style={{
+            position: "absolute",
+            inset: 0,
+            width: "100%",
+            height: "100%",
+            objectFit: "cover",
+            objectPosition: "center center",
+          }}
+        />
+      </picture>
+    </Box>
   );
 }

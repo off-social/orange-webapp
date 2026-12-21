@@ -7,8 +7,8 @@ import SlideRocket from "@/components/hero/SlideRocket";
 
 /**
  * Home page hero: a poster carousel at the shared hero size, cycling the
- * Position Pro, Rocket and FabPro 2i slides. The Position Pro poster carries
- * its own copy in the artwork and links to the product page.
+ * Position Pro, Rocket and FabPro 2i slides. Each poster carries its own copy
+ * in the artwork and links to its product page.
  */
 export default function HomeHero() {
   const slides: HeroSlide[] = [
@@ -20,7 +20,7 @@ export default function HomeHero() {
         <SlideRocket headingComponent={isClone ? "p" : "h1"} />
       ),
     },
-    { render: () => <SlideFabpro2i /> },
+    { render: ({ isClone }) => <SlideFabpro2i isClone={isClone} /> },
   ];
 
   return <HeroCarousel slides={slides} />;

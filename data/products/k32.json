@@ -23,7 +23,7 @@
         { "label": "Max Output", "value": "Up to 570 lm/hr" }
       ],
       [
-        { "label": "Max Resolution", "value": "1200 dpi" },
+        { "label": "Max Resolution", "value": "1800 dpi" },
         { "label": "Ink Colors", "value": "8 (C + M + Y + K + O + R + B + G)" }
       ],
       [
@@ -36,7 +36,7 @@
       ],
       [
         { "label": "Positioning", "value": "Designed for scalable operations, delivering a combination of speed, stability, and automation" },
-        { "label": "Performance", "value": "570 Lm/hr at 600×600 dpi (1 pass); 375 Lm/hr at 508×1200 dpi (2 pass); 265 Lm/hr at 600×1200 dpi (2 pass)" }
+        { "label": "Performance", "value": "570 Lm/hr at 600×600 dpi (1 pass); 375 Lm/hr at 508×1200 dpi (2 pass); 265 Lm/hr at 508×1800 dpi (3 pass); 200 Lm/hr at 508×2400 dpi (4 pass)" }
       ],
       [
         { "label": "Evolution of Printing Capacity", "value": "Capable of printing up to 7,500 LM/day" },
@@ -114,43 +114,19 @@
     ]
   },
   "idealFor": {
-    "description": "Perfectly suited for a wide range of textile applications, delivering exceptional print quality, color vibrancy, and production efficiency across diverse fabric categories.",
-    "fabrics": [
-      {
-        "image": "/Sequin1.webp",
-        "title": "Lace & Sequin",
-        "desc": "Delicate positioning on open-weave and embellished structures"
-      },
-      {
-        "image": "/Jacquard1.webp",
-        "title": "Jacquard",
-        "desc": "High-resolution pattern printing on textured jacquard fabrics for fashion and home textiles"
-      },
-      {
-        "image": "/Embroidery1.webp",
-        "title": "Embroidery",
-        "desc": "Precise print registration on raised, textured embroidered surfaces"
-      },
-      {
-        "image": "/Silk1.webp",
-        "title": "Silk & Luxury Fabrics",
-        "desc": "Acid ink printing on silk, viscose, and modal for boutique fashion and premium garment producers"
-      }
-    ],
-    "industryApplications": {
-      "description": "From fashion and home textiles to technical and specialty fabrics, our printing solutions are designed to meet the evolving demands of modern textile industries with precision, flexibility, and reliable performance.",
+    "description": "Built for every fabric, from performance sportswear to home furnishing.",
+    "fabrics": [],
+    "applicationsGrid": {
       "items": [
-        {
-          "image": "/FashionTextile.webp",
-          "title": "Fashion Textile",
-          "desc": "Dress fabrics, sarees, scarves, and apparel yardage printed to order for fashion labels and boutique studios."
-        },
-        {
-          "image": "/HomeFurniture.webp",
-          "title": "Home Furniture",
-          "desc": "Upholstery, cushion covers, curtains, and soft furnishing panels on natural and blended fabrics."
-        }
-      ]
+        { "image": "/Fashion-Apparel.webp", "label": "Sports Wear" },
+        { "image": "/Garments.webp", "label": "Garments" },
+        { "image": "/HomeFurnishings.webp", "label": "Home Furnishing" },
+        { "image": "/FashionApparel.webp", "label": "Fashion Wear" }
+      ],
+      "card": {
+        "title": "Built for every fabric",
+        "desc": "From performance sportswear to everyday garments, home furnishing and fashion, K32 delivers vibrant, consistent prints across every textile application."
+      }
     }
   },
   "productionCapacity": {
@@ -159,7 +135,8 @@
     "regularMode": [
       { "res": "600×600 dpi", "pass": "1 pass", "speed": 570, "label": "Up to 570 lm/hr" },
       { "res": "508×1200 dpi", "pass": "2 pass", "speed": 375, "label": "Up to 375 lm/hr" },
-      { "res": "600×1200 dpi", "pass": "2 pass", "speed": 265, "label": "Up to 265 lm/hr" }
+      { "res": "508×1800 dpi", "pass": "3 pass", "speed": 265, "label": "Up to 265 lm/hr" },
+      { "res": "508×2400 dpi", "pass": "4 pass", "speed": 200, "label": "Up to 200 lm/hr" }
     ]
   },
   "globalComponents": {
@@ -258,9 +235,14 @@
             "Everyday production"
           ],
           [
-            "600×1200 dpi, 2 pass",
+            "508×1800 dpi, 3 pass",
             "265 lm/hr",
             "Fine detail and premium prints"
+          ],
+          [
+            "508×2400 dpi, 4 pass",
+            "200 lm/hr",
+            "Highest detail on demanding designs"
           ]
         ]
       },
@@ -281,7 +263,7 @@
         },
         {
           "q": "How fast is K32?",
-          "a": "K32 prints up to 570 lm/hr in 1-pass mode, 375 lm/hr at 508×1200 dpi and 265 lm/hr at 600×1200 dpi. Daily capacity is up to 7,500 linear metres."
+          "a": "K32 prints up to 570 lm/hr in 1-pass mode, 375 lm/hr at 508×1200 dpi, 265 lm/hr at 508×1800 dpi and 200 lm/hr at 508×2400 dpi. Daily capacity is up to 7,500 linear metres."
         },
         {
           "q": "Which RIP software does K32 support?",

@@ -24,14 +24,14 @@
       ],
       [
         { "label": "Max Resolution", "value": "1800 dpi" },
-        { "label": "Ink Colors", "value": "4 / 6 / 7 / 8 (C + M + Y + K + up to 4 extended colors)" }
+        { "label": "Supporting Color Mode", "value": "4, 6, 7, 8 Colors" }
       ],
       [
         { "label": "Standard Speed", "value": "Up to 700 lm/hr" },
         { "label": "Max Print Width", "value": "1800 mm" }
       ],
       [
-        { "label": "Ink Types", "value": "Reactive · Acid · Pigment · Disperse · Latex" },
+        { "label": "Ink Types", "value": "Reactive · Acid · Pigment · Disperse" },
         { "label": "Fabrics", "value": "All types incl. elastic and new fibre" }
       ],
       [
@@ -49,8 +49,7 @@
       { "name": "Reactive", "fabrics": "Cotton · Linen · Viscose · Natural Cellulose Fibres" },
       { "name": "Acid", "fabrics": "Silk · Nylon · Protein Fibres" },
       { "name": "Pigment", "fabrics": "All fabrics, low water usage" },
-      { "name": "Disperse", "fabrics": "Polyester · Synthetic Blends" },
-      { "name": "Latex", "fabrics": "Coated and specialty fabrics" }
+      { "name": "Disperse", "fabrics": "Polyester · Synthetic Blends" }
     ],
     "colors": [
       { "name": "Cyan", "short": "C", "hex": "#28BEFE" },
@@ -104,7 +103,7 @@
       {
         "icon": "/AdvancedIcon.svg",
         "title": "Multiple Ink Type Compatibility",
-        "desc": "Compatible with reactive, acid, pigment, disperse, and latex inks, making the K64 one of the most versatile ink platforms available in the high-speed industrial segment."
+        "desc": "Compatible with reactive, acid, pigment, and disperse inks, making the K64 one of the most versatile ink platforms available in the high-speed industrial segment."
       },
       {
         "icon": "/One-touch-maintenance.svg",
@@ -241,7 +240,7 @@
         "type": "text",
         "heading": "Ink Supply Monitoring and Refill Management",
         "paragraphs": [
-          "A 64-head printer uses ink fast. Good ink management includes level sensing, low-ink alerts before a colour runs out, refilling without stopping the job, and filtration and degassing before ink reaches the heads. Check levels every shift, estimate ink for heavy designs and keep buffer stock on site. K64 supports reactive, acid, pigment, disperse and latex inks. Group jobs by ink type, since switching chemistries needs a system flush."
+          "A 64-head printer uses ink fast. Good ink management includes level sensing, low-ink alerts before a colour runs out, refilling without stopping the job, and filtration and degassing before ink reaches the heads. Check levels every shift, estimate ink for heavy designs and keep buffer stock on site. K64 supports reactive, acid, pigment and disperse inks. Group jobs by ink type, since switching chemistries needs a system flush."
         ]
       },
       {
@@ -262,7 +261,7 @@
         "type": "text",
         "heading": "Reducing Waste in Digital Textile Printing",
         "paragraphs": [
-          "Waste hides in strike-offs, colour mismatches, restarted jobs, nozzle defects, banding, over-inking and unused print width. Cut it by getting colour right the first time with saved profiles, resuming jobs instead of restarting, calibrating on schedule, setting proper ink limits and nesting designs across the 1,800 mm width. K64’s head chilling and misting control reduce rejects on long runs, and pigment and latex inks skip washing on suitable fabrics."
+          "Waste hides in strike-offs, colour mismatches, restarted jobs, nozzle defects, banding, over-inking and unused print width. Cut it by getting colour right the first time with saved profiles, resuming jobs instead of restarting, calibrating on schedule, setting proper ink limits and nesting designs across the 1,800 mm width. K64’s head chilling and misting control reduce rejects on long runs, and pigment inks skip washing on suitable fabrics."
         ]
       }
     ],
@@ -279,7 +278,7 @@
         },
         {
           "q": "Which inks does K64 support?",
-          "a": "K64 supports five ink types: reactive, acid, pigment, disperse and latex."
+          "a": "K64 supports four ink types: reactive, acid, pigment and disperse."
         },
         {
           "q": "How does K64 keep colour consistent on long runs?",

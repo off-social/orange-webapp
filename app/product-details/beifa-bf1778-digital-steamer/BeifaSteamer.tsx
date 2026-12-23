@@ -4,11 +4,13 @@ import KeySpecification from "@/components/product-details/KeySpecification";
 import ProcessCompatibility, {
   type ProcessStep,
 } from "@/components/product-details/ProcessCompatibility";
+import ProductSeoContent from "@/components/product-details/ProductSeoContent";
 import EngineeringFeatures from "@/components/textile-processing/EngineeringFeatures";
 import GlobalComponents from "@/components/textile-processing/GlobalComponents";
 import IdealFor from "@/components/textile-processing/IdealFor";
 import TextileMachinePage from "@/components/textile-processing/TextileMachinePage";
 import type { Product } from "@/data/product.types";
+import { BEIFA_SEO_CONTENT } from "./seo-content";
 import { BEIFA_KEY_SPECIFICATION } from "./specs";
 import { Box, Typography } from "@mui/material";
 
@@ -252,21 +254,29 @@ function CapacityPanel() {
 export default function BeifaSteamer() {
   return (
     <TextileMachinePage
-      machineName="BEIFA Intelligent All-in-One Steamer"
-      tagline="Anti-Staining Digital Textile Steamer for Reactive, Disperse and Acid Printing"
+      machineName="Beifa BF1778 Digital Textile Steamer"
+      tagline="Intelligent Anti-Staining Textile Steamer for Digital Printing"
       supportingLine="Engineered for cleaner steaming. Built for better production. Brought to India by Orange O Tec in partnership with Beifa."
       productName={BEIFA_PRODUCT_NAME}
       brochure={{ url: "/brochures/BEIFA.pdf", fileName: "BEIFA-Brochure.pdf" }}
       image={{
         src: "/BeifaBF1778.webp",
-        alt: "BEIFA BF1778 intelligent all-in-one digital loop steamer",
+        alt: "Beifa BF1778 Digital Textile Steamer by Orange O Tec",
         aspectRatio: "2170 / 725",
         fit: "contain",
       }}
       tabs={[
         {
           label: "Key Specification",
-          panel: <KeySpecification data={BEIFA_KEY_SPECIFICATION} />,
+          panel: (
+            <>
+              <KeySpecification data={BEIFA_KEY_SPECIFICATION} />
+              <ProductSeoContent
+                data={BEIFA_SEO_CONTENT}
+                name="Beifa BF1778"
+              />
+            </>
+          ),
         },
         {
           label: "Process Compatibility",

@@ -97,6 +97,8 @@ export type SeoBlock =
       headingIsPageH1?: boolean;
       /** Desktop font size of `heading` in px, in place of the level's size. */
       headingFontSize?: number;
+      /** Left-align the paragraphs, e.g. to line up with a list. Default false. */
+      leftAlign?: boolean;
       paragraphs: (string | SeoList)[];
     }
   | ({

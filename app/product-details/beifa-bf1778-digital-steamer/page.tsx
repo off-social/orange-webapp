@@ -15,7 +15,7 @@ export default function BeifaPage() {
           so the brand is Beifa's. */}
       <JsonLd
         data={productSchema({
-          name: "BEIFA Intelligent All-in-One Steamer",
+          name: "Beifa BF1778 Digital Textile Steamer",
           description: productSeo.beifa.description,
           path: "/product-details/beifa-bf1778-digital-steamer/",
           images: ["/BeifaBF1778.webp"],

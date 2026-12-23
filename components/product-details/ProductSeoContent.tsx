@@ -1,14 +1,14 @@
 "use client";
 
-import { useProduct } from "@/data/ProductContext";
+import { useOptionalProduct } from "@/data/ProductContext";
 import ShowcaseTable from "@/components/product-details/ShowcaseTable";
-import type { QA, SeoBlock, SeoList } from "@/data/product.types";
+import type { Product, QA, SeoBlock, SeoList } from "@/data/product.types";
 import { Box, Typography } from "@mui/material";
 import { Fragment } from "react";
 
 const FONT = "Inter, sans-serif";
 
-/** Body copy aligned with a list's left edge, for its intro and footnote. */
+/** Body copy aligned with a list's left edge: its intro, footnote and `leftAlign` text. */
 const leftCopy = {
   width: "100%",
   maxWidth: "730px",
@@ -296,7 +296,13 @@ function Block({
         {block.type === "text" &&
           block.paragraphs.map((p, i) =>
             typeof p === "string" ? (
-              <Paragraph key={p}>{p}</Paragraph>
+              block.leftAlign ? (
+                <Typography key={p} sx={leftCopy}>
+                  {p}
+                </Typography>
+              ) : (
+                <Paragraph key={p}>{p}</Paragraph>
+              )
             ) : (
               <List key={i} {...p} />
             ),
@@ -434,8 +440,18 @@ function FAQ({ heading, items }: { heading: string; items: QA[] }) {
   );
 }
 
-export default function ProductSeoContent() {
-  const { name, seoContent } = useProduct();
+/** Both props override ProductContext; pass them on pages outside a provider. */
+export default function ProductSeoContent({
+  data,
+  name: nameProp,
+}: {
+  data?: Product["seoContent"];
+  /** Product name, used to label the tables for screen readers. */
+  name?: string;
+}) {
+  const fromContext = useOptionalProduct();
+  const seoContent = data ?? fromContext?.seoContent;
+  const name = nameProp ?? fromContext?.name ?? "";
   if (!seoContent) return null;
 
   const faqJsonLd = seoContent.faq && {

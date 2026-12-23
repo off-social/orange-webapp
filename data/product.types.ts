@@ -12,7 +12,8 @@ export type FeatureItem = {
   /** Path to an icon under /public (e.g. "/AdvancedIcon.svg"). Omit to hide the icon. */
   icon?: string;
   title: string;
-  desc: string;
+  /** Omit to show the title alone. */
+  desc?: string;
 };
 
 export type Fabric = {
@@ -146,6 +147,8 @@ export interface Product {
     description: string;
     inkTypes: InkType[];
     colors: InkColor[];
+    /** Count shown in the spectrum heading, e.g. "4-6 Colors"; defaults to the number of `colors`. */
+    colorsLabel?: string;
   };
 
   features: {

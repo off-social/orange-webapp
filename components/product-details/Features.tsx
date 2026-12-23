@@ -129,18 +129,20 @@ export default function Features() {
                 >
                   {feature.title}
                 </Typography>
-                <Typography
-                  sx={{
-                    color: "#707070",
-                    textAlign: "center",
-                    fontFamily: "Inter, sans-serif",
-                    fontSize: "12px",
-                    fontWeight: 500,
-                    lineHeight: "19.2px",
-                  }}
-                >
-                  {feature.desc}
-                </Typography>
+                {feature.desc && (
+                  <Typography
+                    sx={{
+                      color: "#707070",
+                      textAlign: "center",
+                      fontFamily: "Inter, sans-serif",
+                      fontSize: "12px",
+                      fontWeight: 500,
+                      lineHeight: "19.2px",
+                    }}
+                  >
+                    {feature.desc}
+                  </Typography>
+                )}
               </Box>
             </Box>
           ))}
@@ -217,18 +219,20 @@ export default function Features() {
                 >
                   {feature.title}
                 </Typography>
-                <Typography
-                  sx={{
-                    color: "#707070",
-                    textAlign: "center",
-                    fontFamily: "Inter, sans-serif",
-                    fontSize: "12px",
-                    fontWeight: 500,
-                    lineHeight: "19.2px",
-                  }}
-                >
-                  {feature.desc}
-                </Typography>
+                {feature.desc && (
+                  <Typography
+                    sx={{
+                      color: "#707070",
+                      textAlign: "center",
+                      fontFamily: "Inter, sans-serif",
+                      fontSize: "12px",
+                      fontWeight: 500,
+                      lineHeight: "19.2px",
+                    }}
+                  >
+                    {feature.desc}
+                  </Typography>
+                )}
               </Box>
             </Box>
           ))}

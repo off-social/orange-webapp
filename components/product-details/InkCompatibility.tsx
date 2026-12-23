@@ -97,7 +97,8 @@ export default function InkCompatibility() {
           sx={{
             display: "grid",
             gridTemplateColumns: {
-              xs: "repeat(2, minmax(0, 1fr))",
+              // A lone card spans the full width instead of half a row
+              xs: `repeat(${Math.min(INK_TYPES.length, 2)}, minmax(0, 1fr))`,
               md: `repeat(${INK_TYPES.length}, minmax(0, 1fr))`,
             },
             alignSelf: "stretch",
@@ -120,12 +121,18 @@ export default function InkCompatibility() {
                 minWidth: 0,
                 boxSizing: "border-box",
                 borderRight: {
-                  xs: index % 2 === 0 ? "1px solid #E0E0E0" : "none",
+                  xs:
+                    INK_TYPES.length > 1 && index % 2 === 0
+                      ? "1px solid #E0E0E0"
+                      : "none",
                   md:
                     index < INK_TYPES.length - 1 ? "1px solid #E0E0E0" : "none",
                 },
                 borderBottom: {
-                  xs: index < 2 ? "1px solid #E0E0E0" : "none",
+                  xs:
+                    INK_TYPES.length > 2 && index < 2
+                      ? "1px solid #E0E0E0"
+                      : "none",
                   md: "none",
                 },
                 transition: "background 0.15s",
@@ -196,7 +203,8 @@ export default function InkCompatibility() {
                 textTransform: "uppercase",
               }}
             >
-              Color Spectrum - {COLORS.length} Colors
+              Color Spectrum -{" "}
+              {inkCompatibility.colorsLabel ?? `${COLORS.length} Colors`}
             </Typography>
           </Box>
 

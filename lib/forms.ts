@@ -57,4 +57,10 @@ export async function submitForm<T extends object>(
   if (!result.success) {
     throw new Error(result.error || "Apps Script reported a failure");
   }
+
+  // Only the form's name goes to Meta, never what the visitor typed. Job
+  // applications are not sales leads, so they are left out of the ad numbers.
+  if (kind !== "career") {
+    window.fbq?.("track", "Lead", { content_name: kind });
+  }
 }

@@ -16,13 +16,13 @@ type Brand = { name: string; logo?: string; products: Product[] };
 
 const BRANDS: Brand[] = [
   {
-    name: "FOUND",
-    logo: "/fIcon.webp",
+    name: "REVA",
+    logo: "/reva/logo.webp",
     products: [
       {
-        src: "/MgSeries.webp",
-        name: "FOUND Textile Processing Range",
-        desc: "Pretreatment, Washing, and Finishing Machinery for Knit and Woven Fabrics.",
+        src: "/reva/washing-range.webp",
+        name: "REVA Textile Processing Range",
+        desc: "Washing, Bleaching, Mercerizing, and Finishing Machinery for Textile Processing.",
       },
     ],
   },

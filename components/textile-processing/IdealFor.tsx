@@ -14,10 +14,13 @@ export type UseCase = {
 
 /** "Ideal for" tab panel: optional intro, a 3-column card grid, optional footnote. */
 export default function IdealFor({
+  title = "Ideal for",
   description,
   useCases,
   footnote,
 }: {
+  /** Section heading. Lets the same card grid serve other lists. */
+  title?: string;
   description?: string;
   /** Cards fill a 3-column grid in author order. */
   useCases: UseCase[];
@@ -68,7 +71,7 @@ export default function IdealFor({
             m: 0,
           }}
         >
-          Ideal for
+          {title}
         </Typography>
 
         {description && (

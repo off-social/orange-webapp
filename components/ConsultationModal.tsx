@@ -29,8 +29,7 @@ const PRINTERS = [
   "K32",
   "K64",
   "Rocket",
-  "JP7",
-  "JPK EVO",
+  "MP5000",
   "MiniLaRIO",
   "LaRIO",
   "FoilJet 8 Head",
@@ -47,13 +46,13 @@ const PRINTERS = [
   "MAS Digital Textile Printer",
   "MAS Vertical",
   "MAS Twelve",
-  "FOUND Textile Processing Range",
+  "REVA Textile Processing Range",
   "BEIFA Digital Textile Steamer"
 ];
 
 /**
  * Maps any product name (short like "Position Pro" or long/descriptive like
- * "JPK Evo Industrial Digital Textile Printer") to the matching dropdown entry.
+ * "Minilario Industrial Digital Textile Printer") to the matching dropdown entry.
  * Case-insensitive, word-boundary aware, picks the longest match so
  * "Alpha III ..." resolves to "Alpha III" and not "Alpha II". Returns "" if none.
  */

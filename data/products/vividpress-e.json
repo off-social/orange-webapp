@@ -17,7 +17,7 @@
     "description": "Advanced single-pass digital inkjet technology designed to maximize productivity, ensure sharp duplex output, and support diverse book, magazine, and publication applications.",
     "rows": [
       [
-        { "label": "Models", "value": "VividPress 440C / VividPress 6600" },
+        { "label": "Models", "value": "VividPress 440C / VividPress 660C" },
         { "label": "Technology", "value": "Single Pass, Piezoelectric Inkjet" }
       ],
       [
@@ -29,8 +29,8 @@
         { "label": "Ink Type", "value": "Water-based Pigment" }
       ],
       [
-        { "label": "Max Media Width", "value": "440C — 440 mm / 6600 — 660 mm" },
-        { "label": "Max Printing Width", "value": "440C — 429 mm / 6600 — 645 mm" }
+        { "label": "Max Media Width", "value": "440C — 440 mm / 660C — 660 mm" },
+        { "label": "Max Printing Width", "value": "440C — 429 mm / 660C — 645 mm" }
       ],
       [
         { "label": "Max Media Diameter", "value": "1270 mm" },
@@ -41,7 +41,7 @@
         { "label": "Drying Method", "value": "Infrared Drying (Auto Energy Saving)" }
       ],
       [
-        { "label": "Transportation", "value": "Roll to Roll / Roll to Sheet (Optional)" },
+        { "label": "Transportation", "value": "Roll to Sheet / Roll to Roll (Optional)" },
         { "label": "Machine Dimensions", "value": "13,440 × 4,800 × 2,500 mm" }
       ]
     ]
@@ -51,7 +51,7 @@
     "inkTypes": [
       { "name": "Water-Based Pigment Ink", "fabrics": "Inkjet-treated paper · Standard coated offset media · Uncoated offset media · Other papers subject to testing" },
       { "name": "Duplex CMYK", "fabrics": "Full-colour double-sided printing in a single pass for books, magazines, transactional documents, and high-volume publication applications" },
-      { "name": "Media Compatibility", "fabrics": "Inkjet treated and standard coated and uncoated offset papers from 45 to 160 gsm across both VividPress 440C and 6600 configurations" }
+      { "name": "Media Compatibility", "fabrics": "Inkjet treated and standard coated and uncoated offset papers from 45 to 160 gsm across both VividPress 440C and 660C configurations" }
     ],
     "colors": [
       { "name": "Cyan", "short": "C", "hex": "#28BEFE" },
@@ -91,7 +91,7 @@
       {
         "icon": "/Energy-efficient-design.svg",
         "title": "Flexible Media Handling System",
-        "desc": "Supports multiple paper types and weights from 45 to 160 gsm with roll-to-roll and optional roll-to-sheet output configurations, giving publishers and print houses the flexibility to serve diverse job requirements."
+        "desc": "Supports multiple paper types and weights from 45 to 160 gsm with roll-to-sheet and optional roll-to-roll output configurations, giving publishers and print houses the flexibility to serve diverse job requirements."
       },
       {
         "icon": "/Proprietaryvisionsystem.svg",
@@ -159,7 +159,7 @@
         "desc": "Clean, durable pigment inks delivering sharp text and high-quality image reproduction across coated and uncoated offset media from 45 to 160 gsm"
       },
       {
-        "title": "Roll-to-Roll and Roll-to-Sheet Output System",
+        "title": "Roll-to-Sheet and Roll-to-Roll Output System",
         "desc": "Flexible output configuration supporting both roll and cut-sheet delivery for diverse publishing and transactional print applications"
       },
       {
@@ -189,7 +189,7 @@
     "keySpecificationOnly": true,
     "headingIsPageH1": true,
     "heading": "Digital Inkjet Printing Machine for Books and Magazines",
-    "description": "High-speed single-pass digital inkjet for books and magazines. Two models (440C and 6600), up to 100 m/min duplex output, 1200 x 600 dpi, water-based pigment inks, infrared drying, and end-to-end digital workflow management built for educational publishers, commercial book printers, transactional operations, and newspaper production."
+    "description": "High-speed single-pass digital inkjet for books and magazines. Two models (440C and 660C), up to 100 m/min duplex output, 1200 x 600 dpi, water-based pigment inks, infrared drying, and end-to-end digital workflow management built for educational publishers, commercial book printers, transactional operations, and newspaper production."
   },
   "seoContent": {
     "sections": [
@@ -233,8 +233,8 @@
           "VividPress-E prints on paper rolls. How output moves into finishing depends on your setup:",
           {
             "list": [
-              "Roll-to-roll: printed paper is rewound onto a roll and taken to separate finishing equipment. The press and finishing run independently, so neither waits for the other.",
-              "Roll-to-sheet (optional): an inline sheeter cuts the printed web into flat sheets, ready for folding, gathering and binding on sheet-fed equipment.",
+              "Roll-to-sheet: an inline sheeter cuts the printed web into flat sheets, ready for folding, gathering and binding on sheet-fed equipment.",
+              "Roll-to-roll (optional): printed paper is rewound onto a roll and taken to separate finishing equipment. The press and finishing run independently, so neither waits for the other.",
               "Roll-to-fold: the printed web can feed into a folding line that produces folded signatures, ready for gathering and binding into books or magazines."
             ]
           },
@@ -244,7 +244,7 @@
       {
         "type": "table",
         "heading": "Paper and Substrate Compatibility Guide",
-        "intro": "VividPress-E runs paper from 45 to 160 gsm, with media widths of 440 mm (440C) or 660 mm (6600).",
+        "intro": "VividPress-E runs paper from 45 to 160 gsm, with media widths of 440 mm (440C) or 660 mm (660C).",
         "columns": [
           "Paper Type",
           "Weight",
@@ -301,7 +301,7 @@
         },
         {
           "q": "What models and widths are available?",
-          "a": "The VividPress 440C handles 440 mm media with a 429 mm print width. The VividPress 6600 handles 660 mm media with a 645 mm print width."
+          "a": "The VividPress 440C handles 440 mm media with a 429 mm print width. The VividPress 660C handles 660 mm media with a 645 mm print width."
         },
         {
           "q": "Is it suitable for short runs and print-on-demand?",

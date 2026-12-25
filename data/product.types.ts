@@ -125,6 +125,10 @@ export interface Product {
   /** Hero heading text in place of `name`, e.g. a keyword-rich H1. */
   heroTitle?: string;
   tagline: string;
+  /** Optional bold line in the hero, under the tagline. */
+  heroHighlight?: string;
+  /** Optional short copy in the hero, under `heroHighlight`. */
+  heroDescription?: string;
 
   heroImage: {
     desktop: string;
@@ -149,6 +153,8 @@ export interface Product {
     colors: InkColor[];
     /** Count shown in the spectrum heading, e.g. "4-6 Colors"; defaults to the number of `colors`. */
     colorsLabel?: string;
+    /** Optional printhead/colour configuration table below the colours. */
+    configTable?: ShowcaseTableData;
   };
 
   features: {

@@ -10,8 +10,6 @@ import fabPro2i from "./fabpro-2i.json";
 import foilJet8 from "./foiljet-8.json";
 import foilJet16 from "./foiljet-16.json";
 import jetixLab from "./jetixlab.json";
-import jp7 from "./jp7.json";
-import jpkEvo from "./jpk-evo.json";
 import k24 from "./k24.json";
 import k32 from "./k32.json";
 import k64 from "./k64.json";
@@ -19,6 +17,7 @@ import lario from "./lario.json";
 import masTwelve from "./mas-twelve.json";
 import masVertical from "./mas-vertical.json";
 import minilario from "./minilario.json";
+import mp5000 from "./mp5000.json";
 import pengda from "./pengda.json";
 import positionPro from "./position-pro.json";
 import rocket from "./rocket.json";
@@ -41,8 +40,7 @@ export const products: Record<string, Product> = {
   "k32-head-digital-textile-printer": k32 as Product,
   "64-head-digital-textile-printer": k64 as Product,
   "rocket-single-pass-digital-textile-printer": rocket as Product,
-  jp7: jp7 as Product,
-  "jpk-evo": jpkEvo as Product,
+  "mp5000-digital-textile-printing-machine": mp5000 as Product,
   minilario: minilario as Product,
   lario: lario as Product,
   "foiljet-8": foilJet8 as Product,
@@ -78,6 +76,7 @@ const SLUG_OVERRIDES: Record<string, string> = {
   k32: "k32-head-digital-textile-printer",
   k64: "64-head-digital-textile-printer",
   rocket: "rocket-single-pass-digital-textile-printer",
+  mp5000: "mp5000-digital-textile-printing-machine",
   "vividpress-e": "vividpress-e-digital-inkjet-printing-machine",
 };
 
@@ -129,12 +128,12 @@ export function productSlug(name: string): string {
  * shared `Product` template. Keyed by the exact catalog name used in the
  * section components, mapped to the route that page lives at.
  *
- * FOUND and BEIFA are processing machinery (washing, steaming), so they have
+ * REVA and BEIFA are processing machinery (washing, steaming), so they have
  * none of the printer-shaped data the template needs — ink compatibility,
  * printheads, LM/day speed tables — and get their own pages.
  */
 const CUSTOM_PRODUCT_PAGES: Record<string, string> = {
-  "FOUND Textile Processing Range": "/product-details/found/",
+  "REVA Textile Processing Range": "/product-details/reva/",
   "BEIFA Digital Textile Steamer":
     "/product-details/beifa-bf1778-digital-steamer/",
 };
@@ -212,7 +211,7 @@ export function allProductLinks(): ProductLinkGroup[] {
     {
       title: "Textile Processing",
       links: [
-        { name: "FOUND Textile Processing", href: "/product-details/found/" },
+        { name: "REVA Textile Processing", href: "/product-details/reva/" },
         {
           name: "BEIFA Digital Textile Steamer",
           href: "/product-details/beifa-bf1778-digital-steamer/",

@@ -20,7 +20,7 @@ const FAMILIES: string[][] = [
   // Rado
   ["alpha-ii", "alpha-iii", "alpha-15", "alpha-16", "foiljet-8", "foiljet-16"],
   // MS + Pengda
-  ["jp7", "jpk-evo", "minilario", "lario", "pengda"],
+  ["mp5000-digital-textile-printing-machine", "minilario", "lario", "pengda"],
   // Label + publication
   [
     "jetixlab-hybrid-digital-label-printer",
@@ -28,6 +28,16 @@ const FAMILIES: string[][] = [
     "vividpress-e-digital-inkjet-printing-machine",
   ],
 ];
+
+/** Hand-picked related products, used in place of the family order. */
+const RELATED_OVERRIDES: Record<string, string[]> = {
+  "mp5000-digital-textile-printing-machine": [
+    "position-printing-machine",
+    "fabpro-1i",
+    "fabpro-2i",
+    "subpro-ii",
+  ],
+};
 
 export type RelatedProduct = {
   name: string;
@@ -50,7 +60,7 @@ export function getRelatedProducts(slug: string, limit = 4): RelatedProduct[] {
     .concat(all.slice(0, Math.max(start, 0)));
 
   const picks: string[] = [];
-  for (const s of [...family, ...rest]) {
+  for (const s of [...(RELATED_OVERRIDES[slug] ?? []), ...family, ...rest]) {
     if (s !== slug && products[s] && !picks.includes(s)) picks.push(s);
     if (picks.length === limit) break;
   }

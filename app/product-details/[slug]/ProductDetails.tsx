@@ -125,6 +125,45 @@ export default function ProductDetails({ product }: { product: Product }) {
             {product.tagline}
           </Typography>
 
+          {(product.heroHighlight || product.heroDescription) && (
+            <Box
+              sx={{
+                display: "flex",
+                flexDirection: "column",
+                gap: "8px",
+                maxWidth: "730px",
+                textAlign: "center",
+              }}
+            >
+              {product.heroHighlight && (
+                <Typography
+                  sx={{
+                    color: "#333",
+                    fontFamily: "Inter, sans-serif",
+                    fontSize: { xs: "16px", md: "20px" },
+                    fontWeight: 600,
+                    lineHeight: { xs: "25.6px", md: "26px" },
+                  }}
+                >
+                  {product.heroHighlight}
+                </Typography>
+              )}
+              {product.heroDescription && (
+                <Typography
+                  sx={{
+                    color: "#707070",
+                    fontFamily: "Inter, sans-serif",
+                    fontSize: { xs: "14px", md: "16px" },
+                    fontWeight: 400,
+                    lineHeight: { xs: "22.4px", md: "25.6px" },
+                  }}
+                >
+                  {product.heroDescription}
+                </Typography>
+              )}
+            </Box>
+          )}
+
           <Box
             sx={{
               display: "flex",

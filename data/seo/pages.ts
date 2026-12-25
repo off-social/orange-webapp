@@ -55,7 +55,7 @@ export const productSeo = {
   "carpet-printing-machine": {
     title: "Digital Carpet Printing Machine for Rugs & Thick Fabrics",
     description:
-      "HYPER JET industrial digital carpet printing machine for rugs, mats, blankets and fleece. 3 m and 4 m widths, up to 1600 DPI, StarFire SG1024 printheads.",
+      "HYPER JET industrial digital carpet printing machine for rugs, mats, blankets and fleece. 3.2 m print width, up to 1600 DPI, StarFire SG1024 printheads.",
     keywords: [
       "carpet printing machine",
       "digital carpet printer",
@@ -113,13 +113,6 @@ export const productSeo = {
       "Vividpress E is a digital inkjet printing machine designed for efficient textile production with precise printing and consistent output.",
     keywords: "Digital Book Printing Machine",
     path: "/product-details/vividpress-e-digital-inkjet-printing-machine/",
-  },
-  jp7: {
-    title: "Fabric Printing Machine for Fabric and Paper Printing",
-    description:
-      "JP7 is a fabric printing machine designed for textile and paper applications, providing a single printing solution for diverse media requirements.",
-    keywords: "Fabric Printing Machine",
-    path: "/product-details/jp7/",
   },
   pengda: {
     title: "Sublimation Printing Machine with Oil Heating for Transfer",
@@ -205,12 +198,12 @@ export const productSeo = {
     keywords: "dye sublimation printing machine",
     path: "/product-details/alpha-16/",
   },
-  "jpk-evo": {
-    title: "Large Format Textile Printer for Fabric & Paper Printing",
+  "mp5000-digital-textile-printing-machine": {
+    title: "MP5000 Digital Textile Printing Machine - Orange O Tec",
     description:
-      "The JPK EVO large format textile printer is designed for industrial fabric and paper printing, delivering dependable performance for high-volume production.",
-    keywords: "large format textile printer",
-    path: "/product-details/jpk-evo/",
+      "MP5000 multi-pass digital textile printing machine with up to 16 Kyocera Katana heads, 390 m/hr speed and 1800 mm width. Book a consultation.",
+    keywords: "digital textile printing machine",
+    path: "/product-details/mp5000-digital-textile-printing-machine/",
   },
   minilario: {
     title: "Digital Fabric Printer for High-Speed Textile Production",
@@ -219,12 +212,12 @@ export const productSeo = {
     keywords: "digital fabric printer",
     path: "/product-details/minilario/",
   },
-  found: {
-    title: "Textile Washing Machine for Fabric Processing & Finishing",
+  reva: {
+    title: "Reva Textile Washing Machine for Washing After Printing",
     description:
-      "Textile washing machine designed for fabric processing, deoiling, and pre-shrinking applications with consistent performance for textile production.",
+      "Reva open cum rope textile washing machine for fabric after printing, with 3 nozzles per compartment and a drum designed for efficient open-width washing.",
     keywords: "textile washing machine",
-    path: "/product-details/found/",
+    path: "/product-details/reva/",
   },
   beifa: {
     title: "Beifa BF1778 – Digital Textile Steamer | Orange O Tec",

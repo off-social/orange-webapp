@@ -1,5 +1,6 @@
 "use client";
 
+import ShowcaseTable from "@/components/product-details/ShowcaseTable";
 import { useProduct } from "@/data/ProductContext";
 import PaletteOutlinedIcon from "@mui/icons-material/PaletteOutlined";
 import { Box, Typography } from "@mui/material";
@@ -17,7 +18,7 @@ function getFlexGrow(i: number, active: number | null): number {
 }
 
 export default function InkCompatibility() {
-  const { inkCompatibility } = useProduct();
+  const { inkCompatibility, name } = useProduct();
   const INK_TYPES = inkCompatibility.inkTypes;
   const COLORS = inkCompatibility.colors;
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
@@ -321,6 +322,10 @@ export default function InkCompatibility() {
             })}
           </Box>
         </Box>
+
+        {inkCompatibility.configTable && (
+          <ShowcaseTable name={name} table={inkCompatibility.configTable} />
+        )}
       </Box>
     </Box>
   );

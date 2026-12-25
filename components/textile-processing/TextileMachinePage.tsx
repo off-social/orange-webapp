@@ -16,7 +16,7 @@ export type TextileMachineTab = { label: string; panel: ReactNode };
 export type TextileMachinePageProps = {
   /** H1. */
   machineName: string;
-  /** Grey line under the H1, e.g. "(MAGIC WASHER K)". */
+  /** Grey line under the H1, e.g. a model number. */
   machineModel?: string;
   tagline: string;
   /** Optional smaller line under the tagline. */
@@ -39,7 +39,7 @@ export type TextileMachinePageProps = {
 };
 
 /**
- * Details page for a textile processing machine (FOUND, BEIFA, …). These have
+ * Details page for a textile processing machine (REVA, BEIFA, …). These have
  * none of the printer-shaped data the shared `Product` template needs, so each
  * machine passes its own hero copy and tab panels instead.
  */

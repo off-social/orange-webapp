@@ -109,10 +109,10 @@
     "fabrics": [],
     "applicationsGrid": {
       "items": [
-        { "image": "/Fashion-Apparel.webp", "label": "Sports Wear" },
-        { "image": "/Garments.webp", "label": "Garments" },
-        { "image": "/HomeFurnishings.webp", "label": "Home Furnishing" },
-        { "image": "/FashionApparel.webp", "label": "Fashion Wear" }
+        { "image": "/Sequin1.webp", "label": "Lace & Sequin" },
+        { "image": "/Jacquard1.webp", "label": "Jacquard" },
+        { "image": "/Embroidery1.webp", "label": "Embroidery" },
+        { "image": "/Silk1.webp", "label": "Silk & Luxury Fabrics" }
       ],
       "card": {
         "title": "Built for every fabric",

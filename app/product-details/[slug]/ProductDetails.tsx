@@ -27,7 +27,8 @@ export default function ProductDetails({ product }: { product: Product }) {
   const [activeTab, setActiveTab] = useState(0);
 
   // "Ideal for" is dropped entirely when a product has no ideal-application
-  // cards (e.g. Rocket) — the tab would otherwise open onto a bare heading.
+  // cards and no applications grid (e.g. Rocket) — the tab would otherwise
+  // open onto a bare heading.
   const hasShowcase = product.showcase !== undefined;
   const showcaseInKeySpec = product.showcase?.keySpecificationOnly === true;
   // Only honoured inside the tab: the tab opens by default, so the H1 is in
@@ -48,7 +49,7 @@ export default function ProductDetails({ product }: { product: Product }) {
     },
     { label: "Ink Compatibility", content: <InkCompatibility /> },
     { label: "Features", content: <Features /> },
-    ...(product.idealFor.fabrics.length > 0
+    ...(product.idealFor.fabrics.length > 0 || product.idealFor.applicationsGrid
       ? [{ label: "Ideal for", content: <IdealFor /> }]
       : []),
     { label: "Production Capacity", content: <ProductionCapacity /> },

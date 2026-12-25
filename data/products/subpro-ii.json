@@ -8,110 +8,64 @@
   },
   "sidebar": {
     "bullets": [
-      "24× Epson S3200-A1 printheads",
-      "Up to 19,500 lm/day",
-      "360 × 1200 dpi"
+      "16× Kyocera KJ4B printheads",
+      "Up to 715 m/hr",
+      "600 × 1200 dpi"
     ]
   },
   "keySpecification": {
     "description": "Advanced industrial textile printing technology designed to maximize productivity, ensure superior color accuracy, and support diverse fabric applications.",
     "rows": [
       [
-        { "label": "Print Heads", "value": "24× Epson S3200-A1" },
-        { "label": "Max Output", "value": "Up to 19,500 lm/day" }
+        { "label": "Print Heads", "value": "16 Heads | Industrial Grade Piezoelectric Printhead" },
+        { "label": "Max Resolution", "value": "600 × 1200 dpi" }
       ],
       [
-        { "label": "Max Resolution", "value": "360 × 1200 dpi" },
-        { "label": "Ink Colors", "value": "6 colors" }
-      ],
-      [
-        { "label": "Printing Mode", "value": "Roll-to-Roll Dye Sublimation (1-pass)" },
-        { "label": "Max Print Width", "value": "2000 mm" }
+        { "label": "Ink Colors", "value": "CMYK + Spot Colors" },
+        { "label": "Max Print Width", "value": "1800 mm" }
       ],
       [
         { "label": "Ink Types", "value": "Sublimation" },
-        { "label": "Media", "value": "Transfer Paper (incl. ultra-thin) · Polyester Fabric" }
+        { "label": "Maximum Media Format", "value": "1900 mm" }
       ],
       [
-        { "label": "Printhead Maintenance", "value": "Automatic cleaning and moisturizing" },
-        { "label": "Cartridge Capacity", "value": "10L per colour" }
+        { "label": "Media", "value": "Transfer paper · Titanium dioxide paper · Wallpaper · Film" },
+        { "label": "Ink Capacity", "value": "15L" }
       ],
       [
-        { "label": "Ink Supply Mode", "value": "Automatic degassing, automatic negative pressure, and ink circulation" },
-        { "label": "Maximum Media Format", "value": "2050 mm" }
+        { "label": "Printing Mode", "value": "Roll-to-Roll Dye Sublimation (1-pass and 2-pass)" },
+        { "label": "Printhead Maintenance", "value": "Automatic cleaning and moisturizing" }
+      ],
+      [
+        { "label": "Ink Supply Mode", "value": "Automatic degassing, automatic negative pressure, and ink circulation" }
       ]
     ]
   },
   "inkCompatibility": {
-    "description": "Designed to support multiple ink technologies, offering flexibility for various fabric types while maintaining exceptional print quality and durability.",
+    "description": "Designed for sublimation printing, offering flexibility for various fabric types while maintaining exceptional print quality and durability.",
     "inkTypes": [
-      { "name": "Sublimation", "fabrics": "Polyester · Synthetic Blends · Transfer Paper for heat press transfer to polyester fabrics" },
-      { "name": "Pigment", "fabrics": "Heat transfer paper, wood grain paper, corrugated paper, film and similar media (minimum weight 31 g)" }
+      { "name": "Sublimation", "fabrics": "Polyester · Synthetic Blends · Transfer Paper for heat press transfer to polyester fabrics" }
     ],
+    "colorsLabel": "4-6 Colors",
     "colors": [
       { "name": "Cyan", "short": "C", "hex": "#28BEFE" },
       { "name": "Magenta", "short": "M", "hex": "#FB2680" },
       { "name": "Yellow", "short": "Y", "hex": "#FEE622" },
       { "name": "Black", "short": "K", "hex": "#111111" },
-      { "name": "Orange", "short": "O", "hex": "#FC7017" },
-      { "name": "Red", "short": "R", "hex": "#D9423B" },
-      { "name": "Blue", "short": "B", "hex": "#2065BF" },
-      { "name": "Green", "short": "G", "hex": "#3B933D" }
+      { "name": "Spot 1", "short": "S1", "hex": "#FC7017" },
+      { "name": "Spot 2", "short": "S2", "hex": "#7B3FF2" }
     ]
   },
   "features": {
     "description": "Engineered with smart automation and precision technology for reliable, efficient, and high-performance textile printing",
     "items": [
-      {
-        "icon": "/Proprietaryvisionsystem.svg",
-        "title": "24 Epson S3200-A1 Printheads",
-        "desc": "Twenty-four industrial Epson S3200-A1 heads deliver up to 19,500 lm/day, making the SubPro II the highest-output sublimation printer in the SubPro series for non-stop industrial-scale production."
-      },
-      {
-        "icon": "/AdvancedIcon.svg",
-        "title": "High-Speed 1-Pass Architecture",
-        "desc": "Single-pass configuration eliminates multi-pass carriage return delays, enabling continuous, uninterrupted sublimation output at maximum daily volumes across both transfer paper and direct polyester fabric."
-      },
-      {
-        "icon": "/One-touch-maintenance.svg",
-        "title": "Maglev Linear Motor Carriage System",
-        "desc": "Magnetic levitation linear motor drives the 24-head carriage with ultra-smooth, vibration-free movement, maintaining consistent ink placement accuracy and registration across the full print width at production speed."
-      },
-      {
-        "icon": "/Professional-color-management.svg",
-        "title": "Multi-Stage Intelligent Drying System",
-        "desc": "Advanced multi-zone drying with real-time temperature management ensures rapid, uniform ink fixation at all production speeds, preventing underdrying and maintaining consistent transfer quality on every metre."
-      },
-      {
-        "icon": "/Precision-ink-mixing.svg",
-        "title": "Ultra-Thin Paper Compatibility",
-        "desc": "Engineered media handling system supports lightweight and ultra-thin sublimation transfer papers, reducing per-metre media cost without compromising colour accuracy, transfer quality, or feeding stability."
-      },
-      {
-        "icon": "/Energy-efficient-design.svg",
-        "title": "Jumbo Roll Unwinding and Winding System",
-        "desc": "High-capacity roll support enables extended non-stop production batches, minimising roll change frequency and operator intervention during sustained high-volume shifts."
-      },
-      {
-        "icon": "/Proprietaryvisionsystem.svg",
-        "title": "Automated Printhead Moisture and Cleaning System",
-        "desc": "Sealed automated cleaning and moisture control maintains consistent nozzle performance across all 24 heads throughout long production shifts without manual intervention between jobs."
-      },
-      {
-        "icon": "/AdvancedIcon.svg",
-        "title": "Precision Servo-Controlled Media Transport",
-        "desc": "Industrial servo-driven feed and take-up system with tension management delivers stable, wrinkle-free media transport and accurate winding at all production speeds across different paper weights."
-      },
-      {
-        "icon": "/Energy-efficient-design.svg",
-        "title": "Low Operating Cost",
-        "desc": "Supports a wide range of materials with low ink consumption and a low maintenance rate, keeping overall running cost down across high-volume production."
-      },
-      {
-        "icon": "/AdvancedIcon.svg",
-        "title": "Integrated Systems",
-        "desc": "Built-in media transmission, material drier, auto-clean functionality, rewind and unwind system, ink circulation, and intelligent control in a single platform."
-      }
+      { "icon": "/subpro/faster-output.svg", "title": "Doubles Output for Faster Turnaround Times" },
+      { "icon": "/subpro/rugged-frame.svg", "title": "Rugged Wallboard Frame Engineered for Continuous Production" },
+      { "icon": "/subpro/direct-drive.svg", "title": "Zero-Backlash Direct Drive Maximizes Stepping Precision" },
+      { "icon": "/subpro/ink-recirculation.svg", "title": "Full-Recirculation Ink System Prevents Nozzle Clogging" },
+      { "icon": "/subpro/pressure-control.svg", "title": "Automatic Circulating Pressure Control Prevents Ink Starvation" },
+      { "icon": "/subpro/light-paper.svg", "title": "Handles Transfer Paper Down to 29g for Higher Margins" },
+      { "icon": "/subpro/easy-maintenance.svg", "title": "Modern Design for Easier Maintenance and Higher Yield Rates" }
     ]
   },
   "idealFor": {
@@ -147,17 +101,32 @@
   },
   "productionCapacity": {
     "description": "Choose the ideal speed and resolution combination to optimize production output and print performance.",
-    "maxSpeed": 19500,
+    "maxSpeed": 715,
+    "regularModeLabel": "1.8 m Width",
     "regularMode": [
-      { "res": "360 × 1200 dpi", "pass": "1 pass, standard", "speed": 19500, "label": "Up to 19,500 lm/day" },
-      { "res": "360 × 1200 dpi", "pass": "1 pass, high-quality", "speed": 14000, "label": "12,000–14,000 lm/day" }
-    ]
+      { "res": "508 × 600 dpi", "pass": "1 pass", "speed": 685, "label": "Up to 685 m/hr" },
+      { "res": "600 × 600 dpi", "pass": "1 pass", "speed": 636, "label": "Up to 636 m/hr" },
+      { "res": "508 × 1200 dpi", "pass": "2 pass", "speed": 393, "label": "Up to 393 m/hr" },
+      { "res": "600 × 1200 dpi", "pass": "2 pass", "speed": 363, "label": "Up to 363 m/hr" }
+    ],
+    "extraModes": [
+      {
+        "label": "1.6 m Width",
+        "rows": [
+          { "res": "508 × 600 dpi", "pass": "1 pass", "speed": 715, "label": "Up to 715 m/hr" },
+          { "res": "600 × 600 dpi", "pass": "1 pass", "speed": 664, "label": "Up to 664 m/hr" },
+          { "res": "508 × 1200 dpi", "pass": "2 pass", "speed": 414, "label": "Up to 414 m/hr" },
+          { "res": "600 × 1200 dpi", "pass": "2 pass", "speed": 381, "label": "Up to 381 m/hr" }
+        ]
+      }
+    ],
+    "notes": ["No feathering, measured in 4-color mode"]
   },
   "globalComponents": {
     "description": "Built using premium international components that deliver superior accuracy, durability, and consistent production efficiency.",
     "largeCard": {
-      "title": "Epson S3200-A1 (Japan)",
-      "desc": "24× industrial inkjet printheads delivering up to 19,500 lm/day sublimation output at 360 x 1200 dpi in 1-pass configuration"
+      "title": "Kyocera KJ4B",
+      "desc": "16 × Kyocera KJ4B Katana RC Industrial-Grade Piezoelectric Printheads"
     },
     "smallCards": [
       {
@@ -178,7 +147,7 @@
       },
       {
         "title": "Automated Moisture and Cleaning System",
-        "desc": "Sealed automated printhead moisture control and cleaning for consistent 24-head nozzle performance throughout long production shifts"
+        "desc": "Sealed automated printhead moisture control and cleaning for consistent 16-head nozzle performance throughout long production shifts"
       },
       {
         "title": "Ultra-Thin Paper Media Handling System",
@@ -214,7 +183,7 @@
   },
   "showcase": {
     "heading": "SubPro II Showcase",
-    "description": "The highest-output SubPro sublimation printer. 24 Epson S3200-A1 heads, up to 19,500 lm/day in 1-pass mode, Maglev carriage, multi-stage intelligent drying, ultra-thin paper compatibility, and jumbo roll support built for maximum-volume polyester and transfer paper sublimation production.",
+    "description": "The highest-output SubPro sublimation printer. 16 Kyocera KJ4B heads, up to 715 m/hr in 1-pass mode, Maglev carriage, multi-stage intelligent drying, ultra-thin paper compatibility, and jumbo roll support built for maximum-volume transfer paper sublimation production.",
     "leftItems": [
       "Throughput limits at maximum volumes",
       "Carriage vibration at high speeds",
@@ -222,7 +191,7 @@
       "Feeding errors on ultra-thin paper"
     ],
     "rightItems": [
-      "24 heads for up to 19,500 lm/day",
+      "16 heads for up to 715 m/hr",
       "Maglev linear motor carriage",
       "Multi-stage intelligent drying",
       "Ultra-thin paper media handling"

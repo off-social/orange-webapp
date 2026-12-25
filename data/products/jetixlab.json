@@ -23,7 +23,7 @@
       ],
       [
         { "label": "Max Resolution", "value": "1200 × 600 dpi" },
-        { "label": "Color Configuration", "value": "4 to 7 Colors (White + C + M + Y + K + up to 2 Spot)" }
+        { "label": "Color Configuration", "value": "4 to 8 Colors" }
       ],
       [
         { "label": "Max Printing Width", "value": "350 mm" },
@@ -51,17 +51,18 @@
     "inkTypes": [
       { "name": "UV Ink G7 Certified", "fabrics": "Standard configuration with White + CMYK for consistent, colour-accurate output across all supported label substrates" },
       { "name": "Spot Color (Optional)", "fabrics": "Up to 2 sets of optional spot color channels for Pantone-matched brand colour reproduction on premium label applications" },
-      { "name": "Extended 7-Color Configuration", "fabrics": "Up to 7-color setup achieves 90 percent or higher colour gamut coverage for demanding brand colour accuracy requirements" },
+      { "name": "Extended 8-Color Configuration", "fabrics": "Up to 8-color setup achieves 90 percent or higher colour gamut coverage for demanding brand colour accuracy requirements" },
       { "name": "Substrate Compatibility", "fabrics": "PET · PVC · PP · PE · BOPP · Mono Film · Synthetic Paper · Coated Paper · Aluminium Foil · Special Materials" }
     ],
     "colors": [
-      { "name": "White", "short": "W", "hex": "#ECECEC" },
       { "name": "Cyan", "short": "C", "hex": "#28BEFE" },
       { "name": "Magenta", "short": "M", "hex": "#FB2680" },
       { "name": "Yellow", "short": "Y", "hex": "#FEE622" },
       { "name": "Black", "short": "K", "hex": "#111111" },
-      { "name": "Spot 1", "short": "S1", "hex": "#FC7017" },
-      { "name": "Spot 2", "short": "S2", "hex": "#7B3FF2" }
+      { "name": "White", "short": "W", "hex": "#ECECEC" },
+      { "name": "Orange", "short": "O", "hex": "#FC7017" },
+      { "name": "Green", "short": "G", "hex": "#3B933D" },
+      { "name": "Violet", "short": "V", "hex": "#7B3FF2" }
     ]
   },
   "features": {
@@ -84,8 +85,8 @@
       },
       {
         "icon": "/Professional-color-management.svg",
-        "title": "7-Color System for 90 Percent Colour Gamut",
-        "desc": "Up to 7-color ink configuration extends the printable colour gamut beyond standard CMYK, achieving 90 percent or higher colour accuracy for brands requiring precise colour matching on shelf-facing labels."
+        "title": "8-Color System for 90 Percent Colour Gamut",
+        "desc": "Up to 8-color ink configuration extends the printable colour gamut beyond standard CMYK, achieving 90 percent or higher colour accuracy for brands requiring precise colour matching on shelf-facing labels."
       },
       {
         "icon": "/Precision-ink-mixing.svg",
@@ -120,7 +121,7 @@
       {
         "image": "/Jacquard.webp",
         "title": "Food and Beverage Labels",
-        "desc": "Vibrant 7-color output, cold foil capability, and multi-substrate support suit premium food and beverage label production for brands competing on shelf visibility and packaging quality."
+        "desc": "Vibrant 8-color output, cold foil capability, and multi-substrate support suit premium food and beverage label production for brands competing on shelf visibility and packaging quality."
       },
       {
         "image": "/Embroidery.webp",
@@ -198,7 +199,7 @@
     "keySpecificationOnly": true,
     "headingIsPageH1": true,
     "heading": "Hybrid Digital Label Printer",
-    "description": "All-in-one hybrid digital label press combining digital inkjet, flexo, and cold foil in a single modular system. Epson S3200 printhead, up to 50 m/min, 7-color G7 certified UV inks, automated camera inspection, and self-developed MES built for pharmaceutical, food, beverage, cosmetics, and premium label production.",
+    "description": "All-in-one hybrid digital label press combining digital inkjet, flexo, and cold foil in a single modular system. Epson S3200 printhead, up to 50 m/min, 8-color G7 certified UV inks, automated camera inspection, and self-developed MES built for pharmaceutical, food, beverage, cosmetics, and premium label production.",
     "table": {
       "heading": "Substrate and Application Guide",
       "columns": ["Substrate", "Typical Applications"],
@@ -249,7 +250,7 @@
       "items": [
         { "q": "What is a hybrid digital label printer?", "a": "A hybrid digital label printer combines digital inkjet printing with conventional processes like flexo and cold foil on one press. JetixLab prints, coats and embellishes labels in a single pass." },
         { "q": "How fast is JetixLab?", "a": "JetixLab prints at up to 50 metres per minute, at a resolution of up to 1200 × 600 dpi." },
-        { "q": "What colours can JetixLab print?", "a": "It prints up to 7 colours: White, Cyan, Magenta, Yellow, Black and up to 2 spot colours. Its UV inks are G7-certified for consistent colour." },
+        { "q": "What colours can JetixLab print?", "a": "It prints up to 8 colours: Cyan, Magenta, Yellow, Black, White, Orange, Green and Violet. Its UV inks are G7-certified for consistent colour." },
         { "q": "What is the maximum label width and repeat length?", "a": "JetixLab handles webs up to 360 mm wide, with a print width of 350 mm and a repeat length from 203.2 mm to 635 mm." },
         { "q": "Does JetixLab check print quality automatically?", "a": "Yes. An automated inline camera inspects labels during the run, so defects are caught while the job is printing rather than after it's finished." },
         { "q": "Which industries use JetixLab?", "a": "It's used for pharmaceutical, food, beverage, cosmetics and premium labels, where short runs, frequent design changes and consistent colour matter." },

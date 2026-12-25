@@ -1,0 +1,484 @@
+{
+  "slug": "mp5000-digital-textile-printing-machine",
+  "name": "MP5000",
+  "tagline": "Multi-Pass Direct-to-Fabric Digital Printing Machine",
+  "heroHighlight": "More Metres. Less Water. One Compact Machine.",
+  "heroDescription": "MP5000 by MS Printing Solutions prints directly on fabric with up to 16 Kyocera Katana printheads. It reaches 390 metres an hour, handles four ink types, and fits a compact production footprint.",
+  "heroImage": {
+    "desktop": "/MP5000.webp",
+    "mobile": "/MP5000.webp",
+    "alt": "MP5000 multi-pass direct-to-fabric digital printing machine"
+  },
+  "sidebar": {
+    "bullets": [
+      "8–16 Kyocera Katana printheads (5–24 pl)",
+      "Up to 390 m/hr (1 pass)",
+      "1800 mm print width"
+    ]
+  },
+  "keySpecification": {
+    "description": "Built for mills that need faster output, consistent colour and the freedom to print on many fabrics.",
+    "rows": [
+      [
+        {
+          "label": "Printing Technology",
+          "value": "Multi-pass, direct-to-fabric"
+        },
+        {
+          "label": "Print Heads",
+          "value": "Kyocera KJ4B-600EX (Katana) × 8 to 16"
+        }
+      ],
+      [
+        {
+          "label": "Max Speed",
+          "value": "390 m/hr (1 pass)"
+        },
+        {
+          "label": "Print Resolution",
+          "value": "600 dpi"
+        }
+      ],
+      [
+        {
+          "label": "Max Print Width",
+          "value": "1800 mm"
+        },
+        {
+          "label": "Ink Colours",
+          "value": "4 to 8"
+        }
+      ],
+      [
+        {
+          "label": "Ink Types",
+          "value": "Reactive, Acid, Pigment, Disperse"
+        },
+        {
+          "label": "Drop Size",
+          "value": "5–24 pl, 16 grey levels"
+        }
+      ],
+      [
+        {
+          "label": "Print Belt",
+          "value": "Thermoplastic glue belt with integrated washing unit"
+        },
+        {
+          "label": "Printer Dimensions (W × L × H)",
+          "value": "4560 × 3000 × 2400 mm"
+        }
+      ]
+    ]
+  },
+  "inkCompatibility": {
+    "description": "Prints with reactive, acid, pigment and disperse inks, in 4-colour or 8-colour configurations.",
+    "inkTypes": [
+      {
+        "name": "Reactive",
+        "fabrics": "Cotton · Viscose · Linen · Silk"
+      },
+      {
+        "name": "Acid",
+        "fabrics": "Silk · Wool · Nylon"
+      },
+      {
+        "name": "Pigment",
+        "fabrics": "Cotton · Blends"
+      },
+      {
+        "name": "Disperse",
+        "fabrics": "Polyester · Polyester Blends"
+      }
+    ],
+    "colors": [
+      {
+        "name": "Cyan",
+        "short": "C",
+        "hex": "#28BEFE"
+      },
+      {
+        "name": "Magenta",
+        "short": "M",
+        "hex": "#FB2680"
+      },
+      {
+        "name": "Yellow",
+        "short": "Y",
+        "hex": "#FEE622"
+      },
+      {
+        "name": "Black",
+        "short": "K",
+        "hex": "#111111"
+      },
+      {
+        "name": "Orange",
+        "short": "O",
+        "hex": "#FC7017"
+      },
+      {
+        "name": "Red",
+        "short": "R",
+        "hex": "#D9423B"
+      },
+      {
+        "name": "Blue",
+        "short": "B",
+        "hex": "#2065BF"
+      },
+      {
+        "name": "Green",
+        "short": "G",
+        "hex": "#3B933D"
+      }
+    ],
+    "configTable": {
+      "columns": [
+        "Print heads",
+        "Layout",
+        "4 colours",
+        "8 colours"
+      ],
+      "rows": [
+        [
+          "8",
+          "1 row",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "4 + 4",
+          "2 rows",
+          "Yes",
+          "Not available"
+        ],
+        [
+          "16",
+          "2 rows",
+          "Yes",
+          "Yes"
+        ]
+      ],
+      "hideCheckIcon": true
+    }
+  },
+  "features": {
+    "description": "Built for higher productivity, easier operation and consistent print quality.",
+    "items": [
+      {
+        "icon": "/AdvancedIcon.svg",
+        "title": "Up to 35% Extra Productivity",
+        "desc": "Updated printing modes raise the maximum carriage speed from 1.693 m/s to 2.4 m/s, giving up to 35% additional productivity."
+      },
+      {
+        "icon": "/Proprietaryvisionsystem.svg",
+        "title": "Kyocera Katana Printheads",
+        "desc": "KJ4B-600EX (Katana) printheads support stable, continuous printing with improved uniformity in image quality."
+      },
+      {
+        "icon": "/Energy-efficient-design.svg",
+        "title": "Compact Design",
+        "desc": "Reduced size and height, a transparent window over the printing area and a compact 1-chamber dryer give better visibility and more flexibility in plant layout."
+      },
+      {
+        "icon": "/One-touch-maintenance.svg",
+        "title": "Torque-Controlled Unwinder",
+        "desc": "Keeps fabric tension and alignment steady, preventing wrinkles."
+      },
+      {
+        "icon": "/One-touch-maintenance.svg",
+        "title": "Easy and Fast Loading and Unloading",
+        "desc": "The easy media-loading system reduces machine setup time and minimizes downtime."
+      },
+      {
+        "icon": "/AdvancedIcon.svg",
+        "title": "Touch Dashboard",
+        "desc": "An intuitive dashboard for managing machine parameters."
+      },
+      {
+        "icon": "/Professional-color-management.svg",
+        "title": "Two Head Crash Sensors",
+        "desc": "Protect the printheads from uneven fabric."
+      },
+      {
+        "icon": "/Precision-ink-mixing.svg",
+        "title": "Built-In Automatic Belt Washing",
+        "desc": "The integrated belt washing system keeps the belt clean, protecting the media and the print quality."
+      },
+      {
+        "icon": "/Precision-ink-mixing.svg",
+        "title": "Nozzle Shooting System",
+        "desc": "A configurable function, active on standby and during printing, that helps prevent unused nozzles from drying out and extends printhead life."
+      },
+      {
+        "icon": "/One-touch-maintenance.svg",
+        "title": "Teflon-Coated Plate",
+        "desc": "Cleans quickly, reducing the downtime needed to clean the heads."
+      },
+      {
+        "icon": "/AdvancedIcon.svg",
+        "title": "MS-Bridge",
+        "desc": "Remote diagnostic software for the MP5000."
+      },
+      {
+        "icon": "/Energy-efficient-design.svg",
+        "title": "Zero-Wastewater Recirculation System (Optional)",
+        "desc": "Reuses water within a specialized tank, reducing the water needed for belt cleaning by 90%."
+      },
+      {
+        "icon": "/Energy-efficient-design.svg",
+        "title": "Ink Dust Exhauster (Optional)",
+        "desc": "Removes the water vapors and dust generated during printing, which can affect the machine and print quality."
+      },
+      {
+        "icon": "/AdvancedIcon.svg",
+        "title": "QWizard (Optional)",
+        "desc": "Print queue software that manages print queues and archives printing jobs."
+      },
+      {
+        "icon": "/Professional-color-management.svg",
+        "title": "Color Pack (Optional)",
+        "desc": "Colour calibration and management software."
+      }
+    ]
+  },
+  "idealFor": {
+    "description": "Fashion, home décor, automotive textiles, accessories, technical textiles and wall coverings.",
+    "fabrics": [
+      {
+        "image": "/FashionTextile.webp",
+        "title": "Fashion",
+        "desc": "Seasonal collections, short runs and quick repeats."
+      },
+      {
+        "image": "/HomeFurniture.webp",
+        "title": "Home Décor",
+        "desc": "Curtains, cushions, bed linen and upholstery."
+      },
+      {
+        "image": "/Wallpaper.webp",
+        "title": "Accessories and Wall Coverings",
+        "desc": "Scarves, bags and decorative fabric surfaces."
+      }
+    ]
+  },
+  "productionCapacity": {
+    "description": "Choose the number of passes that suits your balance of output and print quality.",
+    "maxSpeed": 585,
+    "regularModeLabel": "Printing Modes",
+    "regularMode": [
+      {
+        "res": "Max Speed",
+        "pass": "1 pass · 390 m/hr",
+        "speed": 585,
+        "label": "585 m²/hr"
+      },
+      {
+        "res": "Production",
+        "pass": "2 passes · 220 m/hr",
+        "speed": 332,
+        "label": "332 m²/hr"
+      },
+      {
+        "res": "High Quality",
+        "pass": "4 passes · 134 m/hr",
+        "speed": 201,
+        "label": "201 m²/hr"
+      }
+    ]
+  },
+  "globalComponents": {
+    "description": "Printheads, drying and fabric handling components of the MP5000.",
+    "largeCard": {
+      "title": "Print Heads: Kyocera KJ4B-600EX (Katana)",
+      "desc": "8 to 16 printheads at 600 dpi with 16 grey levels and a 5–24 pl drop size"
+    },
+    "smallCards": [
+      {
+        "title": "Drying System",
+        "desc": "Gradus dryer with 1 or 2 chambers, or the compact integrated Curve-D electric dryer"
+      },
+      {
+        "title": "Winder and Unwinder",
+        "desc": "Ø 300 mm, Big Roll Ø 1000 mm, or Big Roll Ø 1000 mm with folding"
+      },
+      {
+        "title": "Cold Pressure Roll",
+        "desc": "Gives the fabric better adhesion to the printing belt"
+      },
+      {
+        "title": "Heated Driven Pressure Roll",
+        "desc": "Smooths the fabric onto the belt"
+      }
+    ]
+  },
+  "resources": {
+    "heading": "Resources",
+    "description": "Access the brochure and technical information for the MP5000",
+    "brochure": {
+      "title": "Product Brochure",
+      "desc": "Technical specifications, available configurations, speed modes and technical highlights of the MP5000.",
+      "coverImage": "/ProductBrochure.webp",
+      "brochureUrl": "/brochures/MP5000.pdf"
+    }
+  },
+  "showcase": {
+    "keySpecificationOnly": true,
+    "headingIsPageH1": true,
+    "heading": "Digital Textile Printing Machine",
+    "description": "Short runs, frequent design changes and tight delivery dates put pressure on every textile printer. MP5000 is a multi-pass digital textile printing machine that answers with speed, stable print quality and simple daily operation."
+  },
+  "seoContent": {
+    "sections": [
+      {
+        "type": "text",
+        "heading": "How a Multi-Pass Digital Textile Printer Works",
+        "paragraphs": [
+          "The fabric unwinds under controlled tension and is pressed onto an adhesive print belt, which holds it flat. The belt moves the fabric forward in steps while the carriage travels across the width, laying down ink directly from the digital file.",
+          "More passes give finer results; fewer passes give higher speed. MP5000 lets you choose 1, 2 or 4 passes to suit the job. The printed fabric then moves through the dryer to the winder, while the belt is washed automatically for the next cycle."
+        ]
+      },
+      {
+        "type": "table",
+        "heading": "What the Technology Means for Your Production",
+        "columns": [
+          "Feature",
+          "Business Impact"
+        ],
+        "rows": [
+          [
+            "Up to 16 Katana printheads",
+            "Stable, continuous printing with uniform image quality"
+          ],
+          [
+            "Carriage speed up to 2.4 m/s",
+            "Up to 35% extra productivity and faster delivery"
+          ],
+          [
+            "Torque-controlled unwinder",
+            "Fewer wrinkles, less wasted fabric"
+          ],
+          [
+            "Head crash sensors",
+            "Lower risk of printhead damage and replacement cost"
+          ],
+          [
+            "Zero-Wastewater Recirculation (optional)",
+            "90% less water used for belt cleaning"
+          ],
+          [
+            "Self-diagnosis and remote diagnostics",
+            "Faults found sooner, less downtime"
+          ],
+          [
+            "Compact design",
+            "Easier to fit into an existing plant layout"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "heading": "Three Ways MP5000 Adds Value",
+        "paragraphs": [
+          {
+            "list": [
+              "Faster time to market: Print straight from the design file, with no screens to prepare. New designs, colourways and repeat orders reach production sooner.",
+              "One machine, many fabrics: With reactive, acid, pigment and disperse ink options, you can configure MP5000 for cotton, silk, nylon, polyester and more.",
+              "Lower running effort: The simple dashboard shortens operator training. Easy fabric loading, automatic belt washing and a quick-clean plate keep the machine printing for longer."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "qa",
+        "heading": "Buyer's Questions, Answered",
+        "items": [
+          {
+            "q": "Which configuration should I choose?",
+            "a": "Choose 8 heads to start digital production or run moderate volumes. Choose 16 heads when output is the priority. Both are available with 4 or 8 colours; 8 colours widen the range of shades you can print."
+          },
+          {
+            "q": "Which ink should I use?",
+            "a": "Let your main fabric decide. Use reactive for cotton, viscose, linen and silk, acid for silk, wool and nylon, pigment for cotton and blends, and disperse for polyester."
+          }
+        ],
+        "subsections": [
+          {
+            "type": "text",
+            "heading": "How does the workflow run?",
+            "paragraphs": [
+              {
+                "ordered": true,
+                "list": [
+                  "Pretreat the fabric if the ink process needs it.",
+                  "Load the roll and select the print job.",
+                  "Set the passes, colours and machine parameters on the dashboard.",
+                  "Print, dry and wind the fabric.",
+                  "Fix the print, then wash and finish as the ink requires."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "heading": "Where MP5000 Pays Off",
+        "paragraphs": [
+          {
+            "list": [
+              "Fashion: seasonal collections, short runs and quick repeats",
+              "Home décor: curtains, cushions, bed linen and upholstery",
+              "Automotive and technical textiles: printed fabrics for specialised uses",
+              "Accessories and wall coverings: scarves, bags and decorative fabric surfaces"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": {
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "What is the MP5000?",
+          "a": "MP5000 is a multi-pass digital textile printing machine from MS Printing Solutions. It prints directly on fabric using up to 16 Kyocera Katana printheads."
+        },
+        {
+          "q": "How fast is the MP5000?",
+          "a": "It prints up to 390 m/hr in 1 pass, 220 m/hr in 2 passes and 134 m/hr in 4 passes."
+        },
+        {
+          "q": "Which fabrics can it print on?",
+          "a": "It prints on a wide range of fabrics, including cotton, viscose, silk, wool, nylon, polyester and blends. The right choice depends on the ink type you select."
+        },
+        {
+          "q": "What ink types does the MP5000 support?",
+          "a": "Reactive, acid, pigment and disperse inks."
+        },
+        {
+          "q": "What is the maximum print width?",
+          "a": "The maximum print width is 1800 mm."
+        },
+        {
+          "q": "How does it reduce water use?",
+          "a": "The optional Zero-Wastewater Recirculation System reuses water in a dedicated tank. It cuts the water needed for belt cleaning by 90%."
+        },
+        {
+          "q": "What is the price of the MP5000 in India?",
+          "a": "The price depends on the number of printheads, colours, dryer and optional systems. Contact Orange O Tec for a quote based on your production needs."
+        },
+        {
+          "q": "Does Orange O Tec provide installation and service?",
+          "a": "Yes. Orange O Tec is based in Surat, with 750+ installations and 85+ engineers across India to support installation, training and service."
+        }
+      ]
+    }
+  },
+  "contactCTA": {
+    "headingTop": "Ready to print more",
+    "headingBottom": "with the MP5000?",
+    "description": "Our specialists help you pick the right printhead, colour and ink configuration for your fabric range.",
+    "phone": "+91 74900 43336"
+  }
+}

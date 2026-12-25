@@ -9,9 +9,9 @@
   },
   "sidebar": {
     "bullets": [
-      "StarFire SG1024 industrial printheads",
-      "Up to 300 lm/hr",
-      "Up to 1600 dpi"
+      "StarFire SG1024 printheads (16 or 32 heads)",
+      "Up to 290 m/hr",
+      "3.2 m print width"
     ]
   },
   "keySpecification": {
@@ -24,13 +24,13 @@
         },
         {
           "label": "Head Arrangement",
-          "value": "7×5 / 7×10 and 10×5 / 10×10"
+          "value": "StarFire SG1024: 4×4 (16 heads) / 4×8 (32 heads)"
         }
       ],
       [
         {
           "label": "Print Width",
-          "value": "3 m and 4 m models"
+          "value": "3.2 m"
         },
         {
           "label": "Max Resolution",
@@ -40,7 +40,7 @@
       [
         {
           "label": "Production Speed",
-          "value": "Up to 300 lm/hr (1 pass), up to 170 lm/hr (2 pass)"
+          "value": "Up to 290 m/hr (1 pass), up to 146 m/hr (2 pass), 32 heads at 400×800 DPI"
         },
         {
           "label": "Media",
@@ -70,7 +70,7 @@
     ]
   },
   "inkCompatibility": {
-    "description": "CMYK for the 50-head machine; CMYK + orange, red, blue and green (8 colours) for the 70-head machine. Light magenta, light cyan and light black can be added for softer skin tones and gradients.",
+    "description": "Prints in CMYK plus orange, red, blue and green. Light magenta, light cyan and light black can be added for softer skin tones and gradients.",
     "inkTypes": [
       {
         "name": "High-temperature disperse",
@@ -158,7 +158,7 @@
       {
         "icon": "/hyperjet/print-distance.svg",
         "title": "6 mm print distance",
-        "desc": "High drop velocity lets ink reach into deep pile and thick fabric without smudging."
+        "desc": "High drop velocity lets ink reach into deep pile and thick fabric."
       },
       {
         "icon": "/hyperjet/versadrop.svg",
@@ -196,80 +196,89 @@
     "description": "Built for manufacturers who print on carpets, rugs, mats, blankets and other thick, deep-pile textiles.",
     "fabrics": [
       {
-        "image": "/hyperjet/ideal-carpet-photo.webp",
+        "image": "/hyperjet/ideal-nylon-carpet.webp",
         "title": "Nylon carpets",
         "desc": "Nylon carpets and commercial flooring"
       },
       {
-        "image": "/hyperjet/ideal-rug-photo.webp",
+        "image": "/hyperjet/ideal-coral-fleece.webp",
+        "title": "Coral fleece",
+        "desc": "Coral, flannel and sherpa fleece"
+      },
+      {
+        "image": "/hyperjet/ideal-blankets.webp",
+        "title": "Blankets",
+        "desc": "Raschel and fleece blankets"
+      },
+      {
+        "image": "/hyperjet/ideal-rugs.webp",
         "title": "Rugs",
         "desc": "Area rugs and custom rugs"
       },
       {
-        "image": "/hyperjet/ideal-mat-photo.webp",
-        "title": "Mats",
-        "desc": "Door mats and bath mats"
+        "image": "/hyperjet/ideal-door-mats.webp",
+        "title": "Door mats",
+        "desc": "Door mats and logo mats"
       },
       {
-        "image": "/hyperjet/ideal-blanket-photo.webp",
-        "title": "Blankets",
-        "desc": "Coral fleece, flannel fleece and sherpa blankets"
-      },
-      {
-        "image": "/hyperjet/ideal-upholstery-photo.webp",
-        "title": "Faux fur and upholstery",
-        "desc": "Faux fur and upholstery fabrics"
-      },
-      {
-        "image": "/hyperjet/ideal-hospitality-photo.webp",
-        "title": "Hospitality projects",
-        "desc": "Hotel carpets, corridor runners and logo mats"
+        "image": "/hyperjet/ideal-bath-mats.webp",
+        "title": "Bath mats",
+        "desc": "Cotton and viscose bath mats"
       }
     ]
   },
   "productionCapacity": {
-    "description": "Choose single-pass speed for volume or two-pass for finer detail. Designed for 24×7 continuous production.",
-    "maxSpeed": 300,
+    "description": "Choose single-pass speed for volume or two-pass for finer detail. Speeds are for the 3.2 m, 32-head machine.",
+    "maxSpeed": 290,
+    "regularModeLabel": "3.2 m, 32 heads, 400×400 DPI",
     "regularMode": [
       {
-        "res": "3 m and 4 m models",
+        "res": "400×400 DPI",
         "pass": "1 pass",
-        "speed": 300,
-        "label": "Up to 300 Lm/hr"
+        "speed": 164,
+        "label": "164 m/hr"
       },
       {
-        "res": "3 m and 4 m models",
+        "res": "400×400 DPI",
         "pass": "2 pass",
-        "speed": 170,
-        "label": "Up to 170 Lm/hr"
+        "speed": 82,
+        "label": "82 m/hr"
+      }
+    ],
+    "extraModes": [
+      {
+        "label": "3.2 m, 32 heads, 400×800 DPI",
+        "rows": [
+          {
+            "res": "400×800 DPI",
+            "pass": "1 pass",
+            "speed": 290,
+            "label": "290 m/hr"
+          },
+          {
+            "res": "400×800 DPI",
+            "pass": "2 pass",
+            "speed": 146,
+            "label": "146 m/hr"
+          }
+        ]
       }
     ],
     "notes": [
+      "Speed may vary depending on the number of heads configured.",
       "Designed for 24×7 continuous production."
     ]
   },
   "globalComponents": {
-    "description": "Built with industrial printheads, professional RIP software and a heavy-duty frame for continuous production.",
+    "description": "Built with industrial printheads and professional RIP software.",
     "largeCard": {
       "title": "StarFire SG1024",
-      "desc": "Industrial printheads"
+      "desc": "Industrial printheads with a coated, abrasion-resistant metal nozzle plate"
     },
     "smallCards": [
       {
         "title": "RIP Software",
         "desc": "NeoStampa"
-      },
-      {
-        "title": "Power and Air",
-        "desc": "Printing 20 kW, heating 20–80 kW · Air 0.6–0.8 MPa"
-      },
-      {
-        "title": "Operating Environment",
-        "desc": "25–30°C, 60–80% humidity"
-      },
-      {
-        "title": "Frame",
-        "desc": "Industrial heavy-duty frame built for 24×7 use"
       }
     ]
   },
@@ -294,7 +303,7 @@
         "type": "text",
         "heading": "How a Digital Carpet Printing Machine Works",
         "paragraphs": [
-          "Thick fabrics are harder to print than flat textiles. The pile is deep, the surface is uneven, and ink has to travel down into the fibre instead of sitting on top. HYPER JET handles this in four ways: a 6 mm print distance and high drop velocity push ink into the pile, greyscale drops control how much ink lands in each spot, constant ink recirculation keeps every nozzle firing, and a rigid frame keeps the carriage steady on wide 3 m and 4 m fabric. After printing, the fabric moves through drying and hot-air fixing to lock in the colour."
+          "Thick fabrics are harder to print than flat textiles. The pile is deep, the surface is uneven, and ink has to travel down into the fibre instead of sitting on top. HYPER JET handles this in four ways: a 6 mm print distance and high drop velocity push ink into the pile, greyscale drops control how much ink lands in each spot, constant ink recirculation keeps every nozzle firing, and a rigid frame keeps the carriage steady on fabric up to 3.2 m wide. After printing, the fabric moves through drying and hot-air fixing to lock in the colour."
         ]
       },
       {
@@ -432,11 +441,11 @@
         },
         {
           "q": "What print widths are available?",
-          "a": "3 m and 4 m models."
+          "a": "The maximum print width is 3.2 m."
         },
         {
           "q": "What is its production capacity?",
-          "a": "Up to 300 lm/hr in 1 pass and up to 170 lm/hr in 2 pass, at up to 1600 DPI."
+          "a": "With 32 heads at 400×800 DPI, up to 290 m/hr in 1 pass and 146 m/hr in 2 pass. At 400×400 DPI, 164 m/hr in 1 pass and 82 m/hr in 2 pass."
         },
         {
           "q": "What is the price in India?",

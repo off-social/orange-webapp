@@ -38,7 +38,7 @@ const BRANDS: Brand[] = [
         desc: "High-Speed Precision Textile Printing.",
       },
       {
-        src: "/radoimgA1.webp",
+        src: "/SubProII-colorix.webp",
         name: "SubPro II Industrial Sublimation Printer",
         desc: "Designed to Handle Demanding Production with Ease.",
       },
@@ -123,14 +123,9 @@ const BRANDS: Brand[] = [
     image: "/ms.webp",
     products: [
       {
-        src: "/JP701.webp",
-        name: "JP7 Industrial Digital Textile Printer",
-        desc: "Intelligent Printing for Demanding Production Environments.",
-      },
-      {
-        src: "/JPK-Evo01.webp",
-        name: "JPK Evo Industrial Digital Textile Printer",
-        desc: "Engineered for Long-Run Performance and Uninterrupted Productivity.",
+        src: "/MP5000.webp",
+        name: "MP5000 Industrial Digital Textile Printer",
+        desc: "Multi-Pass Direct-to-Fabric Printing at up to 585 m²/hr.",
       },
       {
         src: "/Minilario01.webp",

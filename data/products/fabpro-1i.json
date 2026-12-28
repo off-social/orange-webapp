@@ -77,62 +77,62 @@
       {
         "icon": "/Precision-ink-mixing.svg",
         "title": "Efficient Ink Supply System",
-        "desc": "Ensures consistent ink flow to printheads at all times, preventing ink starvation and maintaining uninterrupted production across long print runs."
+        "desc": "Sufficient ink supply to prevent ink starvation."
       },
       {
         "icon": "/AdvancedIcon.svg",
         "title": "Head Crash Protective System",
-        "desc": "Sensor-based protection system safeguards printheads from fabric obstructions during carriage movement, reducing damage risk and extending printhead lifespan."
-      },
-      {
-        "icon": "/Proprietaryvisionsystem.svg",
-        "title": "Wrinkle Controller System",
-        "desc": "High-precision sensor controls detect and correct fabric surface irregularities in real time, ensuring smooth, uniform media conveying for flawless output."
-      },
-      {
-        "icon": "/One-touch-maintenance.svg",
-        "title": "5-Stage Belt Squeeze System",
-        "desc": "Advanced water-resistant squeeze system prevents lint and dust blockage — engineered specifically for high-lint textile production environments, reducing cleaning downtime significantly."
-      },
-      {
-        "icon": "/Professional-color-management.svg",
-        "title": "Linear Motor Precision System",
-        "desc": "Linear motor drives carriage movement with smooth acceleration and positioning accuracy, maintaining ±0.1mm registration across the full 1800mm print width even at production speeds."
-      },
-      {
-        "icon": "/Energy-efficient-design.svg",
-        "title": "Automatic Capping & Wiping System",
-        "desc": "Keeps printheads clean between runs, preventing ink from drying on nozzles and reducing ink wastage — extending printhead life and ensuring consistent first-drop quality."
-      },
-      {
-        "icon": "/Proprietaryvisionsystem.svg",
-        "title": "Customizable Drying System",
-        "desc": "Integrated belt + fins heater with adjustable temperature control, optimised for different fabric types — from lightweight silk to heavy cotton and upholstery fabrics."
+        "desc": "To help protect the head from any obstruction during carriage movement."
       },
       {
         "icon": "/AdvancedIcon.svg",
         "title": "Higher Mechanical Precision",
-        "desc": "Tighter mechanical tolerances improve overall print accuracy and registration for sharper, repeatable output."
+        "desc": "The FabPro 1i achieves higher levels of mechanical precision compared to its predecessors."
+      },
+      {
+        "icon": "/One-touch-maintenance.svg",
+        "title": "5 Stage Squeeze System For Water Resistant",
+        "desc": "For easy belt wash & jet cleaning, with no blockage due to lint or dust."
       },
       {
         "icon": "/Energy-efficient-design.svg",
         "title": "Integrated Feeding System",
-        "desc": "Built-in feeding system supports roll diameters of up to 400 mm for smooth, continuous media handling."
-      },
-      {
-        "icon": "/Professional-color-management.svg",
-        "title": "Precise X-Motion Guideway System",
-        "desc": "Maintains accurate carriage positioning across the full print width for consistent registration."
+        "desc": "It can support up to 400 mm diameter roller."
       },
       {
         "icon": "/Eight-heads-eight-colours.svg",
         "title": "Equipped With 8 Heads & 8 Colours",
-        "desc": "Eight Ricoh Gen 6 printheads in an eight-colour configuration for a wide colour gamut and consistent output."
+        "desc": "Comes with 8 heads with 8 colours configuration."
+      },
+      {
+        "icon": "/Proprietaryvisionsystem.svg",
+        "title": "Wrinkle Controller System",
+        "desc": "High-precision sensors prevent wrinkles coming from the feeder system."
+      },
+      {
+        "icon": "/Professional-color-management.svg",
+        "title": "Linear Motor",
+        "desc": "For precise ink jetting at high speeds & smooth carriage movement."
+      },
+      {
+        "icon": "/Energy-efficient-design.svg",
+        "title": "Capping & Wiping System Used",
+        "desc": "To keep inks from drying in the print head & remove wastages."
+      },
+      {
+        "icon": "/Proprietaryvisionsystem.svg",
+        "title": "Dryer",
+        "desc": "The dryer unit offers customizable temperature control system."
+      },
+      {
+        "icon": "/Professional-color-management.svg",
+        "title": "Precise X Motion",
+        "desc": "High precision guideway gives smooth running to the carriage without noise."
       },
       {
         "icon": "/Lapp-wire.svg",
         "title": "Lapp Wire",
-        "desc": "Lapp industrial wiring is used throughout the control panel for safe, reliable and long-lasting electrical performance."
+        "desc": "The Lapp wire is being used in the complete control panel in printer."
       }
     ]
   },

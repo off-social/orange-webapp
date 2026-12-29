@@ -27,7 +27,8 @@ export default async function sitemap(props: {
   const base = getSiteUrl();
 
   return posts.map((post) => ({
-    url: `${base}/blogs/${post.slug}/`,
+    // Next writes <loc> unescaped, so a raw "&" would make the XML invalid
+    url: `${base}/blogs/${post.slug.replace(/&/g, "&amp;")}/`,
     lastModified: post.updatedAt,
   }));
 }

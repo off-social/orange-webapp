@@ -53,6 +53,15 @@ export async function getFeaturedPost(): Promise<BlogPostListItem | null> {
   return getFeaturedPostBySection("insights");
 }
 
+/** Route params arrive URL-encoded ("&" as "%26"); Sanity stores the raw slug. */
+function decodeSlug(slug: string): string {
+  try {
+    return decodeURIComponent(slug);
+  } catch {
+    return slug;
+  }
+}
+
 export async function getPostBySlug(
   slug: string,
   section?: PostSection,
@@ -66,7 +75,7 @@ export async function getPostBySlug(
       metaDescription,
       body
     }`,
-    { slug },
+    { slug: decodeSlug(slug) },
   );
 }
 

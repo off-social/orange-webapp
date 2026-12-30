@@ -96,7 +96,7 @@ function ProductGroup({
 }
 
 type FooterProps = {
-  /** Every product details page by group; passed from the server layout. */
+  /** Product details pages by group; passed from the server layout. */
   productGroups: ProductLinkGroup[];
 };
 
@@ -422,7 +422,7 @@ const Footer = ({ productGroups }: FooterProps) => {
         </Box>
       </Box>
 
-      {/* ── Site links: every product page and section, crawlable from
+      {/* ── Site links: product pages and sections, crawlable from
           every page ── */}
       <Box
         component="nav"

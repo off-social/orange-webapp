@@ -192,7 +192,13 @@ const PUBLICATION_SLUGS = new Set([
 ]);
 
 /**
- * Every product details page as { name, href }, grouped the way the home
+ * Products left out of the footer for now. Their details pages stay live;
+ * remove a slug from this list to bring its footer link back.
+ */
+const FOOTER_HIDDEN_SLUGS = new Set(["foiljet-8", "foiljet-16", "pengda"]);
+
+/**
+ * Product details pages (minus FOOTER_HIDDEN_SLUGS) as { name, href }, grouped the way the home
  * page's Digital Printing Ecosystem tabs group them, for site-wide crawlable
  * links (the footer). Server-side only: it reads the full registry.
  */
@@ -201,6 +207,7 @@ export function allProductLinks(): ProductLinkGroup[] {
   const label: ProductLink[] = [];
   const publication: ProductLink[] = [];
   for (const [slug, p] of Object.entries(products)) {
+    if (FOOTER_HIDDEN_SLUGS.has(slug)) continue;
     const link = { name: p.name, href: `/product-details/${slug}/` };
     if (LABEL_SLUGS.has(slug)) label.push(link);
     else if (PUBLICATION_SLUGS.has(slug)) publication.push(link);

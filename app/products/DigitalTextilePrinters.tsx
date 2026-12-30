@@ -129,17 +129,18 @@ const brands: BrandItem[] = [
       },
     ],
   },
-  {
-    name: "Pengda",
-    image: "/pengda.webp",
-    previewImage: [
-      {
-        src: "/Pengda1.webp",
-        name: "Pengda Industrial Sublimation Machine",
-        desc: "Delivering Reliable Performance for High-Volume Textile Applications.",
-      },
-    ],
-  },
+  // Pengda hidden for now. Backup: uncomment this block to restore it.
+  // {
+  //   name: "Pengda",
+  //   image: "/pengda.webp",
+  //   previewImage: [
+  //     {
+  //       src: "/Pengda1.webp",
+  //       name: "Pengda Industrial Sublimation Machine",
+  //       desc: "Delivering Reliable Performance for High-Volume Textile Applications.",
+  //     },
+  //   ],
+  // },
   {
     name: "MS",
     image: "/ms.webp",

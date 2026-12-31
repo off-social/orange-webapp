@@ -99,7 +99,7 @@ const PRODUCTS: Product[] = [
     alt: "K32",
     name: "K32",
     description:
-      "The K132 is a high-speed industrial digital textile printer built for large-scale, precision-driven production. With 32 Kyocera printheads, intelligent automation, and vibrant multi-color ink capabilities, it delivers consistent quality and impressive throughput for demanding textile businesses.",
+      "The K32 is a high-speed industrial digital textile printer built for large-scale, precision-driven production. With 32 Kyocera printheads, intelligent automation, and vibrant multi-color ink capabilities, it delivers consistent quality and impressive throughput for demanding textile businesses.",
     specs: [
       { label: "Head technology", value: "Water-based Kyocera print head" },
       {

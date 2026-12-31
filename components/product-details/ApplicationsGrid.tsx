@@ -43,7 +43,8 @@ function Photo({
         alt={label}
         fill
         sizes="(min-width: 900px) 365px, 100vw"
-        style={{ objectFit: "cover" }}
+        // Portrait photos of people keep their faces when cropped
+        style={{ objectFit: "cover", objectPosition: "center top" }}
       />
       <Box
         sx={{
@@ -118,7 +119,7 @@ export default function ApplicationsGrid() {
             display: "grid",
             gap: "16px",
             gridTemplateColumns: { xs: "1fr", md: "1fr 1fr" },
-            gridTemplateRows: { md: "repeat(6, 92px)" },
+            gridTemplateRows: { md: "repeat(6, 126px)" },
             gridTemplateAreas: {
               md: `"a b" "a b" "a c" "d c" "d e" "d e"`,
             },

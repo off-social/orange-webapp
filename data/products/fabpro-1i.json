@@ -75,62 +75,62 @@
     "description": "Engineered with smart automation and precision technology for reliable, efficient, and high-performance textile printing",
     "items": [
       {
-        "icon": "/Precision-ink-mixing.svg",
+        "icon": "/fabpro-features/ink-supply.svg",
         "title": "Efficient Ink Supply System",
         "desc": "Sufficient ink supply to prevent ink starvation."
       },
       {
-        "icon": "/AdvancedIcon.svg",
+        "icon": "/fabpro-features/head-crash.svg",
         "title": "Head Crash Protective System",
         "desc": "To help protect the head from any obstruction during carriage movement."
       },
       {
-        "icon": "/AdvancedIcon.svg",
+        "icon": "/fabpro-features/mechanical-precision.svg",
         "title": "Higher Mechanical Precision",
         "desc": "The FabPro 1i achieves higher levels of mechanical precision compared to its predecessors."
       },
       {
-        "icon": "/One-touch-maintenance.svg",
+        "icon": "/fabpro-features/squeeze-system.svg",
         "title": "5 Stage Squeeze System For Water Resistant",
         "desc": "For easy belt wash & jet cleaning, with no blockage due to lint or dust."
       },
       {
-        "icon": "/Energy-efficient-design.svg",
+        "icon": "/fabpro-features/feeding-system.svg",
         "title": "Integrated Feeding System",
         "desc": "It can support up to 400 mm diameter roller."
       },
       {
-        "icon": "/Eight-heads-eight-colours.svg",
+        "icon": "/fabpro-features/heads-colours.svg",
         "title": "Equipped With 8 Heads & 8 Colours",
         "desc": "Comes with 8 heads with 8 colours configuration."
       },
       {
-        "icon": "/Proprietaryvisionsystem.svg",
+        "icon": "/fabpro-features/wrinkle-controller.svg",
         "title": "Wrinkle Controller System",
         "desc": "High-precision sensors prevent wrinkles coming from the feeder system."
       },
       {
-        "icon": "/Professional-color-management.svg",
+        "icon": "/fabpro-features/linear-motor.svg",
         "title": "Linear Motor",
         "desc": "For precise ink jetting at high speeds & smooth carriage movement."
       },
       {
-        "icon": "/Energy-efficient-design.svg",
+        "icon": "/fabpro-features/capping-wiping.svg",
         "title": "Capping & Wiping System Used",
         "desc": "To keep inks from drying in the print head & remove wastages."
       },
       {
-        "icon": "/Proprietaryvisionsystem.svg",
+        "icon": "/fabpro-features/dryer.svg",
         "title": "Dryer",
         "desc": "The dryer unit offers customizable temperature control system."
       },
       {
-        "icon": "/Professional-color-management.svg",
+        "icon": "/fabpro-features/x-motion.svg",
         "title": "Precise X Motion",
         "desc": "High precision guideway gives smooth running to the carriage without noise."
       },
       {
-        "icon": "/Lapp-wire.svg",
+        "icon": "/fabpro-features/lapp-wire.svg",
         "title": "Lapp Wire",
         "desc": "The Lapp wire is being used in the complete control panel in printer."
       }

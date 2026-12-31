@@ -1,0 +1,6 @@
+<svg width="64" height="64" viewBox="17 13 334 334" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#F6891F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="184" cy="180" r="162"/>
+<rect x="106" y="100" width="36" height="58" rx="3"/><rect x="112" y="158" width="24" height="20" rx="2"/><path d="M106 138H142M117 100V118M131 100V118"/><rect x="232" y="142" width="36" height="58" rx="3"/><rect x="238" y="200" width="24" height="20" rx="2"/><path d="M232 180H268M243 142V160M257 142V160"/><mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="370" height="370"><rect width="370" height="370" fill="#fff" stroke="none"/><g fill="#000" stroke="#000"><path d="M124 180V226A22 22 0 0 0 168 226V146A21 21 0 0 1 210 146V226A20 20 0 0 0 250 226V220" fill="none" stroke-width="9" stroke-linecap="square"/></g></mask><path d="M124 180V226A22 22 0 0 0 168 226V146A21 21 0 0 1 210 146V226A20 20 0 0 0 250 226V220" stroke-width="23" stroke-linecap="butt" mask="url(#m)"/>
+</g>
+</svg>

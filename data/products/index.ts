@@ -18,6 +18,7 @@ import masTwelve from "./mas-twelve.json";
 import masVertical from "./mas-vertical.json";
 import minilario from "./minilario.json";
 import mp5000 from "./mp5000.json";
+import ovionJet from "./ovion-jet.json";
 import pengda from "./pengda.json";
 import positionPro from "./position-pro.json";
 import rocket from "./rocket.json";
@@ -35,6 +36,7 @@ export const products: Record<string, Product> = {
   "position-printing-machine": positionPro as Product,
   "carpet-printing-machine": hyperJet as Product,
   "fabpro-1i": fabPro1i as Product,
+  "ovion-jet-hybrid-digital-textile-printer": ovionJet as Product,
   "fabpro-2i": fabPro2i as Product,
   "k24-head-digital-textile-printer": k24 as Product,
   "k32-head-digital-textile-printer": k32 as Product,
@@ -72,6 +74,8 @@ const SLUG_OVERRIDES: Record<string, string> = {
   jetixlab: "jetixlab-hybrid-digital-label-printer",
   dataviq: "dataviq-variable-data-printing-machine",
   "dataviq-industrial-variable-data": "dataviq-variable-data-printing-machine",
+  "ovion-jet": "ovion-jet-hybrid-digital-textile-printer",
+  "ovion-jet-hybrid": "ovion-jet-hybrid-digital-textile-printer",
   k24: "k24-head-digital-textile-printer",
   k32: "k32-head-digital-textile-printer",
   k64: "64-head-digital-textile-printer",

@@ -1,0 +1,455 @@
+{
+  "slug": "ovion-jet-hybrid-digital-textile-printer",
+  "name": "Ovion Jet",
+  "tagline": "Hybrid Digital Textile Printer",
+  "heroHighlight": "Built for Apparel. Driven by Innovation.",
+  "heroImage": {
+    "desktop": "/OvionJet-colorix.webp",
+    "mobile": "/OvionJet-mobile.webp",
+    "alt": "Ovion Jet hybrid digital textile printer by Colorix"
+  },
+  "sidebar": {
+    "bullets": [
+      "8× Kyocera industrial printheads",
+      "Up to 300 A4 pcs/h on dark fabric",
+      "600 × 1800 dpi"
+    ]
+  },
+  "keySpecification": {
+    "description": "High-volume hybrid digital textile printer for oval screen printing lines. *Specifications are subject to change without notice. Actual performance depends on the final configuration.",
+    "rows": [
+      [
+        {
+          "label": "Model",
+          "value": "PRO"
+        },
+        {
+          "label": "Type",
+          "value": "High-volume hybrid digital textile printer"
+        }
+      ],
+      [
+        {
+          "label": "Print Heads",
+          "value": "Kyocera industrial printheads, 8 heads"
+        },
+        {
+          "label": "Max Output",
+          "value": "300 pcs/h at A4 size (dark fabric)"
+        }
+      ],
+      [
+        {
+          "label": "Max Resolution",
+          "value": "600 × 1800 dpi (Quality mode, 3 pass)"
+        },
+        {
+          "label": "Standard Speed",
+          "value": "600 × 600 dpi, 1 pass (High-speed mode)"
+        }
+      ],
+      [
+        {
+          "label": "Max Print Area",
+          "value": "500 × 700 mm (per oval flatbed)"
+        },
+        {
+          "label": "Screen Plate Correction",
+          "value": "Automatic screen system (optional visual alignment system)"
+        }
+      ],
+      [
+        {
+          "label": "Fabrics",
+          "value": "Cotton, polyester, poly-cotton, Lycra, rayon, silk, leather, denim, flax, wool, elastic fabrics and new fibres"
+        },
+        {
+          "label": "Ink Colours",
+          "value": "8 (C, M, Y, K, OR, R, B, G)"
+        }
+      ],
+      [
+        {
+          "label": "Ink Type",
+          "value": "Pigment ink"
+        },
+        {
+          "label": "RIP System",
+          "value": "DTG RIP (dedicated hybrid digital printer)"
+        }
+      ],
+      [
+        {
+          "label": "Drying Option",
+          "value": "Tunnel dryer"
+        },
+        {
+          "label": "Weight",
+          "value": "1100 kg"
+        }
+      ],
+      [
+        {
+          "label": "Power Consumption",
+          "value": "Printer ≤ 10 kW"
+        },
+        {
+          "label": "Power Supply",
+          "value": "AC 380 V, three-phase five-wire, 10 A (5 kW), 50/60 Hz"
+        }
+      ],
+      [
+        {
+          "label": "Compressed Air",
+          "value": "0.6 MPa, 1 m³/h (dry, no oil or water vapour)"
+        },
+        {
+          "label": "Operating Conditions",
+          "value": "20–30 °C, 55–75% RH (non-condensing)"
+        }
+      ],
+      [
+        {
+          "label": "Certification",
+          "value": "OEKO-TEX, AATCC, CE"
+        }
+      ]
+    ]
+  },
+  "inkCompatibility": {
+    "description": "CMYK plus orange, red, blue and green widens the colour range for brand colours and skin tones.",
+    "inkTypes": [
+      {
+        "name": "Ink Type",
+        "fabrics": "Pigment ink"
+      },
+      {
+        "name": "Ink Colours",
+        "fabrics": "8 colours: CMYK + Orange, Red, Blue, Green"
+      },
+      {
+        "name": "Ink Supply",
+        "fabrics": "Secondary ink supply with low-ink alarm"
+      },
+      {
+        "name": "Certification",
+        "fabrics": "OEKO-TEX, AATCC, CE"
+      }
+    ],
+    "colors": [
+      {
+        "name": "Cyan",
+        "short": "C",
+        "hex": "#28BEFE"
+      },
+      {
+        "name": "Magenta",
+        "short": "M",
+        "hex": "#FB2680"
+      },
+      {
+        "name": "Yellow",
+        "short": "Y",
+        "hex": "#FEE622"
+      },
+      {
+        "name": "Black",
+        "short": "K",
+        "hex": "#111111"
+      },
+      {
+        "name": "Orange",
+        "short": "OR",
+        "hex": "#FC7017"
+      },
+      {
+        "name": "Red",
+        "short": "R",
+        "hex": "#D9423B"
+      },
+      {
+        "name": "Blue",
+        "short": "B",
+        "hex": "#2065BF"
+      },
+      {
+        "name": "Green",
+        "short": "G",
+        "hex": "#3B933D"
+      }
+    ]
+  },
+  "features": {
+    "description": "Digital colour that runs inside your oval screen printing line, from the print bay to maintenance.",
+    "items": [
+      {
+        "icon": "/AdvancedIcon.svg",
+        "title": "Digital station on the oval",
+        "desc": "Works as a digital station on an oval screen printing machine."
+      },
+      {
+        "icon": "/Eight-heads-eight-colours.svg",
+        "title": "8 Kyocera industrial printheads",
+        "desc": "Eight industrial heads working in an enclosed print bay."
+      },
+      {
+        "icon": "/Precision-ink-mixing.svg",
+        "title": "8-colour pigment ink set",
+        "desc": "CMYK plus orange, red, blue and green."
+      },
+      {
+        "icon": "/Energy-efficient-design.svg",
+        "title": "Three print modes",
+        "desc": "High-speed, General and Quality, so you pick speed or detail per job."
+      },
+      {
+        "icon": "/Professional-color-management.svg",
+        "title": "Digital white under digital colour",
+        "desc": "Bright, vivid prints on dark garments."
+      },
+      {
+        "icon": "/Proprietaryvisionsystem.svg",
+        "title": "Upgraded print control",
+        "desc": "Upgraded ink-drop control, print detection and fabric control."
+      },
+      {
+        "icon": "/Proprietaryvisionsystem.svg",
+        "title": "Automatic screen system",
+        "desc": "Faster, more accurate screen alignment, with an optional visual alignment system."
+      },
+      {
+        "icon": "/AdvancedIcon.svg",
+        "title": "Touchscreen control",
+        "desc": "Touchscreen controller with signal tower and emergency stop."
+      },
+      {
+        "icon": "/One-touch-maintenance.svg",
+        "title": "Less downtime, shift after shift",
+        "desc": "Intelligent drying, auto head cleaning and low-ink alarm."
+      }
+    ]
+  },
+  "idealFor": {
+    "title": "Ideal for Production",
+    "description": "T-shirts and everyday apparel, dark and coloured garments, screen print + digital hybrid designs, multi-colour and photographic artwork, short runs with frequent design changes, and high-volume apparel printing units.",
+    "fabrics": [
+      {
+        "title": "T-Shirts & Casual Wear",
+        "desc": "Full-colour, photographic designs on everyday apparel at production speed."
+      },
+      {
+        "title": "Dark Garments",
+        "desc": "Digital white underbase with vivid colour on top for bright prints on black and coloured fabric."
+      },
+      {
+        "title": "Fashion & Brand Merchandise",
+        "desc": "Accurate brand colours and fine detail with the 8-colour ink set."
+      },
+      {
+        "title": "Hybrid Screen + Digital Designs",
+        "desc": "Screen-printed special effects combined with digital colour in one run."
+      },
+      {
+        "title": "Short Runs & Sampling",
+        "desc": "New designs straight from the file, with no screen making for digital colour."
+      },
+      {
+        "title": "Mixed Fabrics",
+        "desc": "Cotton, blends, Lycra, denim, silk, wool and more on the same line."
+      }
+    ]
+  },
+  "productionCapacity": {
+    "description": "Three resolution modes, so you can pick speed or detail per job.",
+    "maxSpeed": 300,
+    "regularModeLabel": "Max output, A4 size on dark fabric",
+    "regularMode": [
+      {
+        "res": "600 × 600 dpi",
+        "pass": "High-speed, 1 pass",
+        "speed": 300,
+        "label": "300 pcs/h"
+      }
+    ],
+    "notes": [
+      "High-speed: 600 × 600 dpi, 1 pass",
+      "General: 600 × 1200 dpi, 2 pass",
+      "Quality: 600 × 1800 dpi, 3 pass",
+      "300 pcs/h works out to about 2,400 pieces in an 8-hour shift"
+    ]
+  },
+  "globalComponents": {
+    "description": "Industrial printheads, certified inks and dedicated RIP software, assembled in Surat.",
+    "largeCard": {
+      "title": "Kyocera",
+      "desc": "Industrial printheads (8 heads)"
+    },
+    "smallCards": [
+      {
+        "title": "Certified Pigment Inks",
+        "desc": "OEKO-TEX, AATCC, CE"
+      },
+      {
+        "title": "DTG RIP Software",
+        "desc": "For hybrid digital printing"
+      },
+      {
+        "title": "Touchscreen Controller",
+        "desc": "With signal tower and E-stop"
+      },
+      {
+        "title": "Make in India Aligned",
+        "desc": "Designed and assembled by Orange O Tec in Surat, Gujarat"
+      }
+    ]
+  },
+  "resources": {
+    "heading": "Resources",
+    "description": "Access product videos, brochures, and technical information to explore the full capabilities of Ovion Jet",
+    "brochure": {
+      "title": "Product Brochure",
+      "desc": "Full technical specifications, print modes, ink details and site requirements for Ovion Jet."
+    }
+  },
+  "showcase": {
+    "keySpecificationOnly": true,
+    "heading": "Screen-Print Volume. Digital-Print Freedom.",
+    "description": "Ovion Jet brings plate-free digital colour to the oval screen printing line. It works as a digital station on your oval, so screen, digital white and digital colour run together in a single loop. Eight industrial Kyocera heads print up to 300 A4 garments an hour on dark fabric, and every new design goes straight from the file to the garment, with no screen making for the digital colour."
+  },
+  "seoContent": {
+    "sections": [
+      {
+        "type": "text",
+        "heading": "How Ovion Jet Works",
+        "paragraphs": [
+          "On a conventional oval screen printing line, every colour needs its own screen. A detailed or photographic design can mean many screens, long set-up and costly sampling, which makes short runs and frequent design changes hard to justify.",
+          "Ovion Jet fits into the oval as a digital station. Pallets index from the screen heads to the digital station and back again. You can screen-print a base or special effect, flash cure it, then let the eight Kyocera heads add digital white and full-colour detail straight from the file. One machine completes a multi-process print in a single loop, and a tunnel dryer finishes the garment."
+        ]
+      },
+      {
+        "type": "table",
+        "heading": "What Ovion Jet Means for Your Production",
+        "columns": [
+          "Feature",
+          "Business Impact"
+        ],
+        "rows": [
+          [
+            "Digital station on the oval line",
+            "Adds digital capability to your existing screen-printing set-up"
+          ],
+          [
+            "No plates for digital colour",
+            "New designs go to production without waiting for screens"
+          ],
+          [
+            "300 A4 pcs/h on dark fabric",
+            "Screen-print volume with digital flexibility"
+          ],
+          [
+            "8 pigment colours (CMYK + OR, R, B, G)",
+            "Wider colour range for brand colours and skin tones"
+          ],
+          [
+            "Three resolution modes",
+            "Pick speed or detail per job"
+          ],
+          [
+            "Digital white + colour",
+            "Bright, vivid prints on dark garments"
+          ],
+          [
+            "Automatic screen system",
+            "Faster, more accurate screen alignment"
+          ],
+          [
+            "Auto head cleaning, low-ink alarm, secondary ink supply",
+            "Less downtime and easier maintenance, shift after shift"
+          ],
+          [
+            "OEKO-TEX, AATCC, CE certified",
+            "Meets buyer and export quality expectations"
+          ]
+        ]
+      },
+      {
+        "type": "text",
+        "heading": "Three Ways Ovion Jet Adds Value",
+        "paragraphs": [
+          {
+            "list": [
+              "Screen + Digital: Screen-print a base or a special effect, then add full-colour detail digitally in the same run. You keep the strengths of screen printing and add the freedom of digital.",
+              "White + Colour Digital: A digital white layer goes under digital colour for bright prints on dark garments, with no white screen to prepare.",
+              "Multi-Colour, One Pass: Complete multi-colour designs in one loop without slowing the line, even for photographic artwork that would need many screens."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "qa",
+        "heading": "Buyer's Questions, Answered",
+        "items": [
+          {
+            "q": "Does Ovion Jet replace my oval screen printing machine?",
+            "a": "No. It works with it. Ovion Jet runs as a digital station on the oval, so screen and digital printing happen on the same machine in the same loop."
+          },
+          {
+            "q": "How many garments can it print per hour?",
+            "a": "Up to 300 pieces an hour at A4 size on dark fabric, in High-speed mode."
+          },
+          {
+            "q": "Which fabrics can I print on?",
+            "a": "Cotton, polyester, poly-cotton, Lycra, rayon, silk, leather, denim, flax, wool, elastic fabrics and new fibres."
+          },
+          {
+            "q": "What does the site need?",
+            "a": "A 380 V three-phase supply, compressed air at 0.6 MPa (1 m³/h, dry), and an operating environment of 20–30 °C at 55–75% humidity. The printer weighs 1100 kg."
+          }
+        ]
+      }
+    ],
+    "faq": {
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "What is Ovion Jet?",
+          "a": "Ovion Jet is a high-volume hybrid digital textile printer by Colorix, an Orange O Tec company. It adds plate-free digital colour to the oval screen printing line."
+        },
+        {
+          "q": "What is the maximum print area?",
+          "a": "500 × 700 mm per oval flatbed."
+        },
+        {
+          "q": "Which printheads does Ovion Jet use?",
+          "a": "Eight Kyocera industrial printheads."
+        },
+        {
+          "q": "What ink does it use?",
+          "a": "Pigment ink in 8 colours: C, M, Y, K, Orange, Red, Blue and Green. The inks are OEKO-TEX, AATCC and CE certified."
+        },
+        {
+          "q": "What resolutions are available?",
+          "a": "High-speed 600 × 600 dpi (1 pass), General 600 × 1200 dpi (2 pass) and Quality 600 × 1800 dpi (3 pass)."
+        },
+        {
+          "q": "Can it print on dark garments?",
+          "a": "Yes. A digital white layer goes under the colour for bright prints on dark fabric, and output is rated at 300 A4 pieces an hour on dark fabric."
+        },
+        {
+          "q": "What is the price of the Ovion Jet machine?",
+          "a": "Price depends on configuration and your oval line set-up. Contact our team with your garment and production details for a quotation."
+        },
+        {
+          "q": "Do you provide installation and service support?",
+          "a": "Yes. Orange O Tec has in-house assembly in Surat and a nationwide service network of 85+ service engineers, supporting installation, training and after-sales service across India."
+        }
+      ]
+    }
+  },
+  "contactCTA": {
+    "headingTop": "Screen-print volume with",
+    "headingBottom": "Digital-print freedom",
+    "description": "Tell us about your oval line and your garments, and we will show you what Ovion Jet can add.",
+    "phone": "+91 74900 43336"
+  }
+}

@@ -24,6 +24,7 @@ const PRINTERS = [
   "Position Pro",
   "HYPER JET Carpet Printing Machine",
   "FabPro 1i",
+  "Ovion Jet",
   "FabPro 2i",
   "K24",
   "K32",

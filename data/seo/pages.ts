@@ -156,6 +156,19 @@ export const productSeo = {
     keywords: "direct to fabric printer",
     path: "/product-details/fabpro-1i/",
   },
+  "ovion-jet-hybrid-digital-textile-printer": {
+    title: "Ovion Jet Hybrid Digital Textile Printer for Oval Screen Lines | Orange O Tec",
+    description:
+      "Ovion Jet adds plate-free digital colour to your oval screen printing line. 8 Kyocera heads, 8 pigment colours, up to 300 A4 garments an hour. Made in India.",
+    keywords: [
+      "hybrid digital textile printer",
+      "oval screen printing digital",
+      "hybrid garment printing machine",
+      "digital t-shirt printing machine",
+      "Kyocera textile printer",
+    ],
+    path: "/product-details/ovion-jet-hybrid-digital-textile-printer/",
+  },
   "fabpro-2i": {
     title: "Direct to Fabric Printer – FabPro 2i | Orange O Tec",
     description:

@@ -33,6 +33,11 @@ const BRANDS: Brand[] = [
         desc: "Engineered for Vibrant Prints, Faster Production & Superior Quality",
       },
       {
+        src: "/OvionJet-colorix.webp",
+        name: "Ovion Jet Hybrid Digital Textile Printer",
+        desc: "Built for Apparel. Driven by Innovation.",
+      },
+      {
         src: "/FabPro2i-colorix.webp",
         name: "FabPro 2i Digital Textile Printer (Made in India)",
         desc: "High-Speed Precision Textile Printing.",

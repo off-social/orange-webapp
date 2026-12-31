@@ -14,6 +14,7 @@ const CATEGORY_BY_SLUG: Record<string, string> = {
   "alpha-ii": "Industrial Sublimation Transfer Printer",
   "alpha-iii": "Industrial Sublimation Transfer Printer",
   "subpro-ii": "Industrial Sublimation Transfer Printer",
+  "ovion-jet-hybrid-digital-textile-printer": "Hybrid Digital Textile Printer",
   pengda: "Rotary Sublimation Transfer Machine",
   "carpet-printing-machine": "Carpet Printing Machine",
   "jetixlab-hybrid-digital-label-printer": "Digital Label Printer",

@@ -11,7 +11,7 @@
   "sidebar": {
     "bullets": [
       "32 / 48 / 56 / 64× piezoelectric printheads",
-      "Up to 1,020 lm/hr",
+      "Up to 1,100 lm/hr",
       "1800 dpi"
     ]
   },
@@ -20,7 +20,7 @@
     "rows": [
       [
         { "label": "Print Heads", "value": "32 / 48 / 56 / 64× Industrial Piezoelectric" },
-        { "label": "Max Output", "value": "Up to 1,020 lm/hr" }
+        { "label": "Max Output", "value": "Up to 1,100 lm/hr" }
       ],
       [
         { "label": "Max Resolution", "value": "1800 dpi" },
@@ -36,7 +36,7 @@
       ],
       [
         { "label": "Positioning", "value": "Engineered for large-scale textile manufacturing with industrial-grade performance and advanced automation" },
-        { "label": "Performance", "value": "1020 Lm/h at 600×600 dpi (1 pass); 700 Lm/h at 508×1200 dpi (2 pass); 600 Lm/h at 600×1200 dpi (2 pass)" }
+        { "label": "Performance", "value": "1100 Lm/h at 600×600 dpi (1 pass); 700 Lm/h at 508×1200 dpi (2 pass); 600 Lm/h at 600×1200 dpi (2 pass)" }
       ],
       [
         { "label": "Evolution of Printing Capacity", "value": "Up to 15,000 LM/day" }
@@ -121,24 +121,28 @@
     "description": "Perfectly suited for a wide range of textile applications, delivering exceptional print quality, color vibrancy, and production efficiency across diverse fabric categories.",
     "fabrics": [
       {
-        "image": "/Sequin1.webp",
-        "title": "Lace & Sequin",
-        "desc": "Delicate positioning on open-weave and embellished structures"
+        "title": "Cotton Satin",
+        "desc": ""
       },
       {
-        "image": "/Jacquard1.webp",
-        "title": "Jacquard",
-        "desc": "High-resolution pattern printing on textured jacquard fabrics for fashion and home textiles"
+        "title": "Cambric Pigment",
+        "desc": ""
       },
       {
-        "image": "/Embroidery1.webp",
-        "title": "Embroidery",
-        "desc": "Precise print registration on raised, textured embroidered surfaces"
+        "title": "Pashmina",
+        "desc": ""
       },
       {
-        "image": "/Silk1.webp",
-        "title": "Silk & Luxury Fabrics",
-        "desc": "Acid ink printing on silk, viscose, and modal for boutique fashion and premium garment producers"
+        "title": "Reyon",
+        "desc": ""
+      },
+      {
+        "title": "Popline",
+        "desc": ""
+      },
+      {
+        "title": "Silk Crape",
+        "desc": ""
       }
     ],
     "industryApplications": {
@@ -159,9 +163,9 @@
   },
   "productionCapacity": {
     "description": "Choose the ideal speed and resolution combination to optimize production output and print performance.",
-    "maxSpeed": 1020,
+    "maxSpeed": 1100,
     "regularMode": [
-      { "res": "600×600 dpi", "pass": "1 pass", "speed": 1020, "label": "Up to 1,020 lm/hr" },
+      { "res": "600×600 dpi", "pass": "1 pass", "speed": 1100, "label": "Up to 1,100 lm/hr" },
       { "res": "508×1200 dpi", "pass": "2 pass", "speed": 700, "label": "Up to 700 lm/hr" },
       { "res": "600×1200 dpi", "pass": "2 pass", "speed": 600, "label": "Up to 600 lm/hr" }
     ]
@@ -233,7 +237,7 @@
         "headingIsPageH1": true,
         "headingFontSize": 36,
         "paragraphs": [
-          "On a machine running up to 15,000 metres a day, stops happen: a roll ends, ink runs low or a nozzle check is needed. With a print resume function, the software records where the job stopped, the operator fixes the cause, runs a nozzle check and continues from that point instead of restarting. At 1,020 lm/hr, avoiding even a 10-minute restart saves around 170 metres."
+          "On a machine running up to 15,000 metres a day, stops happen: a roll ends, ink runs low or a nozzle check is needed. With a print resume function, the software records where the job stopped, the operator fixes the cause, runs a nozzle check and continues from that point instead of restarting. At 1,100 lm/hr, avoiding even a 10-minute restart saves around 180 metres."
         ]
       },
       {
@@ -274,7 +278,7 @@
         },
         {
           "q": "How fast is K64?",
-          "a": "K64 prints up to 1,020 lm/hr in 1-pass mode, 700 lm/hr at 508×1200 dpi and 600 lm/hr at 600×1200 dpi. Daily capacity is up to 15,000 linear metres."
+          "a": "K64 prints up to 1,100 lm/hr in 1-pass mode, 700 lm/hr at 508×1200 dpi and 600 lm/hr at 600×1200 dpi. Daily capacity is up to 15,000 linear metres."
         },
         {
           "q": "Which inks does K64 support?",

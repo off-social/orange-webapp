@@ -90,7 +90,7 @@ const PRODUCTS: Product[] = [
         value: "S1 pass – up to 1100 linear meters/hr",
       },
       { label: "Max Printing Width", value: "1800 mm" },
-      { label: "Weight", value: "CMYK + 4 Other Colors" },
+      { label: "Supporting Color Mode", value: "4, 6, 7, 8 Colors" },
     ],
   },
   {
